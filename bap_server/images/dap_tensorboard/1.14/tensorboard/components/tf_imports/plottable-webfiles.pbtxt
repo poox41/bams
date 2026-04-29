@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:plottable"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/plottable.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_imports/plottable.d.ts"
+  webpath: "/tf-imports/plottable.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/plottable.html"
+  path: "tensorboard/components/tf_imports/plottable.html"
+  webpath: "/tf-imports/plottable.html"
+}

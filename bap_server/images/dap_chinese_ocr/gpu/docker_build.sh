@@ -1,0 +1,1 @@
+docker build -t daocloud.io/daocloud/dap_chinese_ocr_gpu:latest .

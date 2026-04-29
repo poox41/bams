@@ -1,0 +1,24 @@
+hashids:
+  length: 12
+  secret: 6ab6122836cfef95f8db
+language:
+  local: zh-cn
+mail:
+  host: smtp.163.com
+  pass: ""
+  port: 465
+  to: ""
+  user: ""
+mysql:
+  base:
+    connmaxlifetime: 60
+    maxidleconn: 10
+    maxopenconn: 1
+  writeDSN: root:dangerous@tcp(10.50.120.5:30972)/dap?charset=utf8&parseTime=True&loc=Local
+etcd_url: 10.50.120.5:31178
+nginx_path: /Users/a/Desktop/gitlab/dap-gateway/assets/templates/nginx.conf
+serve_host: 127.0.0.1:8001
+kubedns: coredns-coredns-second
+p8s: prometheus-service
+v1: dap-server
+predict_proxy: dap-predict-proxy

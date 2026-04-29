@@ -1,0 +1,14 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/profile/memory_viewer/mv_line_chart:mv_line_chart"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/d3-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/plottable_js_css-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/plottable-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/webcomponentsjs-webfiles.pbtxt"
+manifest: "org_polymer_webcomponentsjs/org_polymer_webcomponentsjs.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/polymer-webfiles.pbtxt"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv_line_chart-webfiles.pbtxt"

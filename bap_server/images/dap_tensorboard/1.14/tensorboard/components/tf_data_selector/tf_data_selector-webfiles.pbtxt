@@ -1,0 +1,121 @@
+label: "//tensorboard/components/tf_data_selector:tf_data_selector"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/experiment-selector.html"
+  path: "tensorboard/components/tf_data_selector/experiment-selector.html"
+  webpath: "/tf-data-selector/experiment-selector.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/experiment-selector.ts"
+  path: "tensorboard/components/tf_data_selector/experiment-selector.ts"
+  webpath: "/tf-data-selector/experiment-selector.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/experiment-selector.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/experiment-selector.js"
+  webpath: "/tf-data-selector/experiment-selector.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/experiment-selector.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/experiment-selector.d.ts"
+  webpath: "/tf-data-selector/experiment-selector.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/storage-utils.html"
+  path: "tensorboard/components/tf_data_selector/storage-utils.html"
+  webpath: "/tf-data-selector/storage-utils.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/storage-utils.ts"
+  path: "tensorboard/components/tf_data_selector/storage-utils.ts"
+  webpath: "/tf-data-selector/storage-utils.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/storage-utils.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/storage-utils.js"
+  webpath: "/tf-data-selector/storage-utils.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/storage-utils.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/storage-utils.d.ts"
+  webpath: "/tf-data-selector/storage-utils.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-collapsible-data-selector.html"
+  path: "tensorboard/components/tf_data_selector/tf-collapsible-data-selector.html"
+  webpath: "/tf-data-selector/tf-collapsible-data-selector.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-collapsible-data-selector.ts"
+  path: "tensorboard/components/tf_data_selector/tf-collapsible-data-selector.ts"
+  webpath: "/tf-data-selector/tf-collapsible-data-selector.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-collapsible-data-selector.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-collapsible-data-selector.js"
+  webpath: "/tf-data-selector/tf-collapsible-data-selector.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-collapsible-data-selector.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-collapsible-data-selector.d.ts"
+  webpath: "/tf-data-selector/tf-collapsible-data-selector.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-select-row.html"
+  path: "tensorboard/components/tf_data_selector/tf-data-select-row.html"
+  webpath: "/tf-data-selector/tf-data-select-row.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-select-row.ts"
+  path: "tensorboard/components/tf_data_selector/tf-data-select-row.ts"
+  webpath: "/tf-data-selector/tf-data-select-row.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-select-row.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-data-select-row.js"
+  webpath: "/tf-data-selector/tf-data-select-row.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-select-row.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-data-select-row.d.ts"
+  webpath: "/tf-data-selector/tf-data-select-row.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-advanced.html"
+  path: "tensorboard/components/tf_data_selector/tf-data-selector-advanced.html"
+  webpath: "/tf-data-selector/tf-data-selector-advanced.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-advanced.ts"
+  path: "tensorboard/components/tf_data_selector/tf-data-selector-advanced.ts"
+  webpath: "/tf-data-selector/tf-data-selector-advanced.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-advanced.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-data-selector-advanced.js"
+  webpath: "/tf-data-selector/tf-data-selector-advanced.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-advanced.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-data-selector-advanced.d.ts"
+  webpath: "/tf-data-selector/tf-data-selector-advanced.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-simple.html"
+  path: "tensorboard/components/tf_data_selector/tf-data-selector-simple.html"
+  webpath: "/tf-data-selector/tf-data-selector-simple.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-simple.ts"
+  path: "tensorboard/components/tf_data_selector/tf-data-selector-simple.ts"
+  webpath: "/tf-data-selector/tf-data-selector-simple.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-simple.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-data-selector-simple.js"
+  webpath: "/tf-data-selector/tf-data-selector-simple.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/tf-data-selector-simple.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/tf-data-selector-simple.d.ts"
+  webpath: "/tf-data-selector/tf-data-selector-simple.d.ts"
+}

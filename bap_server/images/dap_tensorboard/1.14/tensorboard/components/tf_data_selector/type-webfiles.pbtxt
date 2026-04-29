@@ -1,0 +1,21 @@
+label: "//tensorboard/components/tf_data_selector:type"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/type.html"
+  path: "tensorboard/components/tf_data_selector/type.html"
+  webpath: "/tf-data-selector/type.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/type.ts"
+  path: "tensorboard/components/tf_data_selector/type.ts"
+  webpath: "/tf-data-selector/type.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/type.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/type.js"
+  webpath: "/tf-data-selector/type.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_data_selector/type.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_data_selector/type.d.ts"
+  webpath: "/tf-data-selector/type.d.ts"
+}

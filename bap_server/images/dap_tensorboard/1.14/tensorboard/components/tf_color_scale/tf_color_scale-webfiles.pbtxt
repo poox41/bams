@@ -1,0 +1,36 @@
+label: "//tensorboard/components/tf_color_scale:tf_color_scale"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/colorScale.ts"
+  path: "tensorboard/components/tf_color_scale/colorScale.ts"
+  webpath: "/tf-color-scale/colorScale.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/colorScale.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_color_scale/colorScale.js"
+  webpath: "/tf-color-scale/colorScale.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/colorScale.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_color_scale/colorScale.d.ts"
+  webpath: "/tf-color-scale/colorScale.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/palettes.ts"
+  path: "tensorboard/components/tf_color_scale/palettes.ts"
+  webpath: "/tf-color-scale/palettes.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/palettes.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_color_scale/palettes.js"
+  webpath: "/tf-color-scale/palettes.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/palettes.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_color_scale/palettes.d.ts"
+  webpath: "/tf-color-scale/palettes.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_color_scale/tf-color-scale.html"
+  path: "tensorboard/components/tf_color_scale/tf-color-scale.html"
+  webpath: "/tf-color-scale/tf-color-scale.html"
+}

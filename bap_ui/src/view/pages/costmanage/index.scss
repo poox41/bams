@@ -1,0 +1,64 @@
+.costmanage_box{
+  width: 100%;
+  overflow: hidden;
+  .user_list{
+    width: 100%;
+    padding: 50px 44px;
+    box-sizing: border-box;
+    overflow: hidden;
+    .title{
+      width: 100%;
+      height: 30px;
+      line-height: 30px;
+      font-size: 22px;
+      color: #000;
+      .text{
+        float: left;
+      }
+      .gray{
+        color: rgba($color: #000000, $alpha: 0.4);
+      }
+      .right_box{
+        float: right;
+        .download_box{
+          display: block;
+          min-width: 70px;
+          height: 30px;
+          line-height: 30px;
+          font-size: 12px;
+          padding: 0 10px;
+          color: #18B073;
+          text-decoration: none;
+          border: 1px solid #18B073;
+          border-radius: 2px;
+          box-sizing: border-box;
+          overflow: hidden;
+          float: left;
+          margin-right: 20px;
+          &:last-child{
+            margin-right: 0;
+          }
+        }
+      }
+    }
+    .table_list{
+      width: 100%;
+      margin-top: 24px;
+      background-color: #fff;
+      color: rgba($color: #000000, $alpha: 0.8);
+      font-size: 14px;
+      box-shadow: 2px 0 4px 0 rgba($color: #ddd, $alpha: 0.5);
+      overflow: hidden;
+      th{
+        color: rgba($color: #000000, $alpha: 0.8);
+      }
+    }
+    .pagination{
+      width: 100%;
+      margin-top: 30px;
+      text-align: center;
+      overflow: hidden;
+    }
+  }
+
+}

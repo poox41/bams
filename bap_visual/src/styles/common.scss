@@ -1,0 +1,64 @@
+@import './variables.scss';
+%shadow {
+  box-shadow: 0 2px 8px 0 rgba(235, 235, 235, 1);
+}
+%flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+%box-shadow {
+  box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.15);
+}
+.toolbar-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  // border: 1px solid red;
+  .toolbar-container {
+    // border: 1px solid blue;
+    display: flex;
+    align-items: center;
+  }
+}
+
+
+
+/* ********** 状态 ********** */
+.status-success,
+.status-running {
+  color: #44B854;
+}
+
+.status-error,
+.status-danger,
+.status-stopped,
+.status-stop,
+.status-failed {
+  color: #FD6547;
+}
+
+.status-info,
+.status-init,
+.status-pending {
+  color: #55575d;
+}
+
+.status-icon {
+  font-size: 10px !important;
+}
+/* ********** 状态 end ********** */
+
+.padding20 {
+  padding: 20px;
+}
+.padding020 {
+  padding: 0 20px;
+}
+
+.width200 {
+  width: 200px;
+}
+.widthInitial {
+  width: initial;
+}

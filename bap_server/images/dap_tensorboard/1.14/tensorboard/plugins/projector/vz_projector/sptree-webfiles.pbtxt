@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/projector/vz_projector:sptree"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/sptree.ts"
+  path: "tensorboard/plugins/projector/vz_projector/sptree.ts"
+  webpath: "/vz-projector/sptree.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/sptree.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/sptree.js"
+  webpath: "/vz-projector/sptree.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/sptree.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/sptree.d.ts"
+  webpath: "/vz-projector/sptree.d.ts"
+}

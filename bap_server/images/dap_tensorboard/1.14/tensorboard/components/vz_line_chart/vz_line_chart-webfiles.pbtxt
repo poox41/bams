@@ -1,0 +1,21 @@
+label: "//tensorboard/components/vz_line_chart:vz_line_chart"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/vz-line-chart.html"
+  path: "tensorboard/components/vz_line_chart/vz-line-chart.html"
+  webpath: "/vz-line-chart/vz-line-chart.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/vz-line-chart.ts"
+  path: "tensorboard/components/vz_line_chart/vz-line-chart.ts"
+  webpath: "/vz-line-chart/vz-line-chart.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/vz-line-chart.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart/vz-line-chart.js"
+  webpath: "/vz-line-chart/vz-line-chart.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/vz-line-chart.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart/vz-line-chart.d.ts"
+  webpath: "/vz-line-chart/vz-line-chart.d.ts"
+}

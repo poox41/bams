@@ -1,0 +1,17 @@
+platform: "{{platform}}"
+max_batch_size: 0
+input [
+  {
+    name: "INPUT__0"
+    data_type: {{input_data_type}}
+    dims: {{input_dims}}
+  }
+]
+output [
+  {
+    name: "OUTPUT__0"
+    data_type: {{output_data_type}}
+    dims: {{output_dims}}
+    label_filename: "labels.txt"
+  }
+]

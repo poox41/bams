@@ -1,0 +1,21 @@
+label: "//tensorboard/plugins/profile/tf_profile_common:tf_profile_common"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_profile_common/tf-profile-common.html"
+  path: "tensorboard/plugins/profile/tf_profile_common/tf-profile-common.html"
+  webpath: "/tf-profile-common/tf-profile-common.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_profile_common/util.ts"
+  path: "tensorboard/plugins/profile/tf_profile_common/util.ts"
+  webpath: "/tf-profile-common/util.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_profile_common/util.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/tf_profile_common/util.js"
+  webpath: "/tf-profile-common/util.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_profile_common/util.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/tf_profile_common/util.d.ts"
+  webpath: "/tf-profile-common/util.d.ts"
+}

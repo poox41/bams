@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_imports:vaadin_grid"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/vaadin-grid.html"
+  path: "tensorboard/components/tf_imports/vaadin-grid.html"
+  webpath: "/tf-imports/vaadin-grid.html"
+}

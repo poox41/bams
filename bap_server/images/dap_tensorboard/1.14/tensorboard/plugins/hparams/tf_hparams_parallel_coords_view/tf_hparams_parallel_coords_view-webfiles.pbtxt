@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_parallel_coords_view:tf_hparams_parallel_coords_view"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_parallel_coords_view/tf-hparams-parallel-coords-view.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_parallel_coords_view/tf-hparams-parallel-coords-view.html"
+  webpath: "/tf-hparams-parallel-coords-view/tf-hparams-parallel-coords-view.html"
+}

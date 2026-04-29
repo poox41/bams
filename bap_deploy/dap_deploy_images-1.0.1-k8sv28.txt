@@ -1,0 +1,31 @@
+# 此版本的dap适配了k8sv28+ 以及增加了license授权功能
+# dap-com-batch-imgenhance:
+153.35.82.15:31500/dap-image/dap_dev_com_batch_imgenhance:12
+# dap-com-imgenhance:
+153.35.82.15:31500/dap-image/dap_dev_com_imgenhance:23
+# dap-com-mark:
+153.35.82.15:31500/dap-image/dap_dev_com_mark:32
+# dap-com-video-frame:
+153.35.82.15:31500/dap-image/dap_com_video_frame:6
+# dap-complat:
+153.35.82.15:31500/dap-image/dap_dev_complat:31
+# dap-console:
+153.35.82.15:31500/dap-image/dap-ui-console-test:latest
+# dap-gateway:
+153.35.82.15:31500/dap-image/dap-ui:main-1179839-20250731-212903
+# dap-license:
+153.35.82.15:31500/dap-image/dap-license:main-4613097-20250728-121141
+# dap-predict-proxy:
+153.35.82.15:31500/dap-image/dap-predict-proxy:5
+# dap-scheduler:
+153.35.82.15:31500/dap-image/dap-scheduler:latest
+# dap-server:
+153.35.82.15:31500/dap-image/dap-server:main-d6461d9-20250806-120332
+# dap-visual:
+153.35.82.15:31500/dap-image/dap_dev_visual:20
+# mysql:
+153.35.82.15:31500/dap-image/mysql:5.7.22-fix
+# prometheus-deployment:
+153.35.82.15:31500/dap-image/dap_prometheus:v2.7.1
+# cpu-node-exporter-daemonset:
+153.35.82.15:31500/dap-image/node-export:1.0

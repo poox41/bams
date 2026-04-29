@@ -1,0 +1,64 @@
+kind: Deployment
+apiVersion: apps/v1
+metadata:
+  name: {{ .Values.keycloak.name }}
+  labels:
+    app: {{ .Values.keycloak.name }}
+    dce.daocloud.io/app: {{ .Values.appName }}
+    app.kubernetes.io/managed-by: Helm
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: {{ .Values.keycloak.name }}
+  template:
+    metadata:
+      name: {{ .Values.keycloak.name }}
+      labels:
+        app: {{ .Values.keycloak.name }}
+        dce.daocloud.io/app: {{ .Values.appName }}
+        app.kubernetes.io/managed-by: Helm
+    spec:
+      volumes:
+        - name: themes
+          hostPath:
+            path: /nfs/keycloak/themes
+            type: Directory
+      containers:
+      - name: {{ .Values.keycloak.name }}
+        image: {{ .Values.keycloak.image }}
+        env:
+        - name: KEYCLOAK_USER
+          value: "admin"
+        - name: KEYCLOAK_PASSWORD
+          value: "{{ .Values.keycloak.initPassword }}"
+        - name: DB_ADDR
+          value: "{{ .Values.keycloak.dbAddr }}"
+        - name: DB_PORT
+          value: "{{ .Values.keycloak.dbPort }}"
+        - name: DB_DATABASE
+          value: "{{ .Values.keycloak.dbDatabase }}"
+        - name: DB_USER
+          value: "{{ .Values.keycloak.dbUser }}"
+        - name: DB_PASSWORD
+          value: "{{ .Values.keycloak.dbPassword }}"
+        - name: DB_VENDOR
+          value: "{{ .Values.keycloak.dbVendor }}"
+        - name: JDBC_PARAMS
+          value: useSSL=false
+        resources:
+          limits:
+            cpu: {{ .Values.keycloak.limitsCPU }}
+            memory: {{ .Values.keycloak.limitsMemory }}
+          requests:
+            cpu: {{ .Values.keycloak.requestsCPU }}
+            memory: {{ .Values.keycloak.requestsMemory }}
+        imagePullPolicy: Always
+        volumeMounts:
+            - name: themes
+              mountPath: /opt/jboss/keycloak/themes
+      restartPolicy: Always
+      terminationGracePeriodSeconds: 30
+      dnsPolicy: ClusterFirst
+      imagePullSecrets:
+      - name: {{ .Values.imagePullSecretName }}

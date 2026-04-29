@@ -1,0 +1,16 @@
+# image:tag
+#mysql:5.7.22
+#dap_pytorch_1.10.0:gpu
+#dap_pytorch_1.10.0:cpu
+#dap_tensorflow_2.7.1:gpu
+#dap_tensorflow_2.7.1:cpu
+#img-enhan-base:1.3
+#videoframe-base:1.0
+#triton:1.0
+#kaniko-executor:v1.7.0
+#dap-predict-proxy:5
+#dap_prometheus:v2.7.1
+#node-export:1.0
+#dap-exporter:1.0
+#dcgm-exporter:2.2.9
+#filemanager:2.0

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>DSM</title>
+    <g id="全局导航@" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="全局导航栏/-01文本" transform="translate(-16.000000, -12.000000)" fill-rule="nonzero">
+            <g id="DSM" transform="translate(16.000000, 12.000000)">
+                <rect id="矩形" fill="#AEAFAF" x="4.53111111" y="12.8455556" width="6.93777778" height="1.77777778"></rect>
+                <rect id="矩形" fill="#AEAFAF" x="4.53111111" y="1.37666667" width="6.93777778" height="1.77777778"></rect>
+                <rect id="矩形" fill="#AEAFAF" x="12.8455556" y="4.53111111" width="1.77777778" height="6.93777778"></rect>
+                <polygon id="路径" fill="#AEAFAF" points="11.4688889 4.53111111 11.4688889 3.29222222 11.4688889 3.27444444 3.27444444 11.4688889 3.29111111 11.4688889 4.53111111 11.4688889 4.53111111 12.7077778 4.53111111 12.7255556 12.7255556 4.53111111 12.7088889 4.53111111"></polygon>
+                <rect id="矩形" fill="#FFFFFF" x="0" y="0" width="4.53111111" height="4.53111111"></rect>
+                <polygon id="路径" fill="#FFFFFF" points="16 0 14.76 0 11.4688889 0 11.4688889 3.27444444 11.4688889 3.29222222 11.4688889 4.53111111 12.7088889 4.53111111 12.7255556 4.53111111 16 4.53111111 16 1.24 16 0"></polygon>
+                <polygon id="路径" fill="#FFFFFF" points="3.27444444 11.4688889 0 11.4688889 0 14.76 0 16 1.24 16 4.53111111 16 4.53111111 12.7255556 4.53111111 12.7077778 4.53111111 11.4688889 3.29111111 11.4688889"></polygon>
+                <rect id="矩形" fill="#FFFFFF" x="11.4688889" y="11.4688889" width="4.53111111" height="4.53111111"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

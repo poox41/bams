@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{applicationName}}
+  namespace: {{namespace}}
+  labels:
+    app: {{applicationName}}
+spec:
+  strategy:
+    type: Recreate
+  replicas: {{replicasCount}}
+  template:
+    metadata:
+      labels:
+        app: {{applicationName}}
+    spec:
+      containers:
+      - name: {{applicationName}}
+        image: tensorflow/tensorflow:latest-gpu
+        imagePullPolicy: IfNotPresent
+        resources:
+          requests:
+            cpu: {{requestCpu}}m
+            memory: {{requestMemory}}Mi
+            nvidia.com/gpu: {{requestGpu}}
+          limits:
+            cpu: {{limitCpu}}m
+            memory: {{limitMemory}}Mi
+            nvidia.com/gpu: {{limitGpu}}
+
+---
+kind: Service
+apiVersion: v1
+metadata:
+  labels:
+    app: {}
+  name: dadp-app
+spec:
+  type: NodePort
+  ports:
+  - port: 8000
+    targetPort: 8000
+  selector:
+    app: dadp-app

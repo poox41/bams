@@ -1,0 +1,21 @@
+label: "//tensorboard/components/tf_imports:threejs"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/threejs.html"
+  path: "tensorboard/components/tf_imports/threejs.html"
+  webpath: "/tf-imports/threejs.html"
+}
+src {
+  longpath: "org_definitelytyped/three.d.ts"
+  path: "external/org_definitelytyped/three.d.ts"
+  webpath: "/tf-imports/three.d.ts"
+}
+src {
+  longpath: "org_threejs/OrbitControls.js"
+  path: "external/org_threejs/OrbitControls.js"
+  webpath: "/tf-imports/OrbitControls.js"
+}
+src {
+  longpath: "org_threejs/three.js"
+  path: "external/org_threejs/three.js"
+  webpath: "/tf-imports/three.js"
+}

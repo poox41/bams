@@ -1,0 +1,31 @@
+label: "//tensorboard/components/tf_card_heading:tf_card_heading"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_card_heading/tf-card-heading.html"
+  path: "tensorboard/components/tf_card_heading/tf-card-heading.html"
+  webpath: "/tf-card-heading/tf-card-heading.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_card_heading/tf-card-heading-style.html"
+  path: "tensorboard/components/tf_card_heading/tf-card-heading-style.html"
+  webpath: "/tf-card-heading/tf-card-heading-style.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_card_heading/util.html"
+  path: "tensorboard/components/tf_card_heading/util.html"
+  webpath: "/tf-card-heading/util.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_card_heading/util.ts"
+  path: "tensorboard/components/tf_card_heading/util.ts"
+  webpath: "/tf-card-heading/util.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_card_heading/util.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_card_heading/util.js"
+  webpath: "/tf-card-heading/util.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_card_heading/util.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_card_heading/util.d.ts"
+  webpath: "/tf-card-heading/util.d.ts"
+}

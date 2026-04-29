@@ -1,0 +1,229 @@
+
+/********** el-tabs start *********/
+.el-tabs__nav-wrap:after {
+  height: 1px !important;
+}
+
+.el-tabs__content {
+  margin-top: 20px;
+}
+/********** el-tabs end *********/
+
+/********* el-table start *********/
+.el-table {
+  border: 1px solid #E4E7ED;
+  border-bottom: none;
+}
+.el-table th,
+.el-table td {
+  padding-left: 20px;
+}
+.el-table thead th .cell,
+.el-table tbody .cell {
+  line-height: 20px;
+}
+
+// tabel-header
+.el-table thead {
+  th {
+    background: #F1F3F7;
+    width: 100%;
+    font-weight: bold;
+    color: #333333;
+    padding: 10px 0px;
+    // &:not(:last-child) .cell {
+    //   border-right: 1px solid #E4E7ED;
+    // }
+  }
+  th.el-table-column--selection .cell {
+    padding-left: 16px;
+  }
+  th.el-table__expand-column .cell {
+    padding-left: 8px;
+  }
+}
+// body
+.el-table .el-table__body {
+  td:first-child .cell {
+    padding-left: 10px;
+  }
+  td:last-child .cell {
+    padding-right: 20px;
+  }
+  td.el-table-column--selection .cell {
+    padding-left: 16px;
+  }
+  td.el-table__expand-column .cell {
+    padding-left: 8px;
+  }
+  .el-table__row td {
+    padding: 10px 0;
+  }
+}
+/********* el-table end *********/
+
+/********* pagaination *********/
+.el-pagination.is-background .btn-prev {
+  padding: 0 14px !important;
+}
+
+.el-pagination.is-background .btn-next {
+  padding: 0 14px !important;
+}
+
+.el-pagination.is-background .btn-prev:disabled {
+  color: #A2A2A2 !important;
+}
+
+.el-pagination.is-background .btn-next:disabled {
+  color: #A2A2A2 !important;
+}
+
+.el-dialog {
+  .el-dialog__header {
+    padding: 12px 16px;
+    background-color: #F9F9F9;
+  }
+
+  .el-dialog__title {
+    font-size: 16px;
+    font-weight: 500;
+    color: rgba(51, 51, 51, 1);
+    line-height: 24px;
+  }
+
+  .el-dialog__headerbtn {
+    top: 16px;
+  }
+
+  .el-dialog__body {
+    padding: 20px 16px;
+  }
+
+  .el-dialog__footer {
+    padding: 12px 16px;
+  }
+}
+
+/********** input *********/
+.el-input,
+.el-input-group input,
+.el-select .el-input {
+  // width: 200px;
+}
+
+.el-input.is-disabled .el-input__inner {
+  color: #A2A2A2 !important;
+}
+
+.el-input__icon {
+  color: #A2A2A2 !important;
+}
+
+.el-input__inner {
+  &::placeholder {
+    color: #A2A2A2 !important;
+  }
+
+  &::-webkit-input-placeholder {
+    /* WebKit browsers 适配谷歌 */
+    color: #A2A2A2 !important;
+  }
+
+  &:-moz-placeholder {
+    /* Mozilla Firefox 4 to 18 适配火狐 */
+    color: #A2A2A2 !important;
+  }
+
+  &::-moz-placeholder {
+    /* Mozilla Firefox 19+ 适配火狐 */
+    color: #A2A2A2 !important;
+  }
+
+  &:-ms-input-placeholder {
+    /* Internet Explorer 10+  适配ie*/
+    color: #A2A2A2 !important;
+  }
+}
+
+
+
+//  select 清除icon
+/deep/ .el-select {
+  .el-select__caret {
+    &.el-icon-circle-close {
+      font-size: 20px;
+    }
+  }
+}
+
+.el-pagination {
+  float: right;
+  margin-top: 8px;
+}
+
+// fixed:tooltip content length is too long to overflow
+.el-tooltip__popper {
+  max-width: 400px !important;
+}
+// fixed: date picker input widht is equal global input widht
+.el-picker-panel .el-input {
+  width: initial;
+}
+
+.el-dialog__header,
+.el-dialog__footer {
+  background-color: #F5F7FA;
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid #CCD1D9;
+  padding: 8px 16px !important;
+}
+.el-dialog .el-dialog__headerbtn {
+  top: 12px;
+}
+
+.el-dialog__footer {
+  border-top: 1px solid #CCD1D9;
+  padding: 9px 16px !important;
+  text-align: right !important;
+}
+
+
+// messagebox
+.el-message-box__wrapper .el-message-box {
+  padding-bottom: 0;
+}
+.el-message-box__wrapper .el-message-box {
+  .el-message-box__header {
+    padding: 0;
+    background: #F5F7FA;
+    text-align: center;
+    border-bottom: 1px solid #CCD1D9;
+
+    .el-message-box__title {
+      height: 40px;
+      line-height: 40px;
+      font-size: 16px;
+    }
+    .el-message-box__headerbtn {
+      top: 12px;
+      right: 20px;
+    }
+  }
+  .el-message-box__content {
+    padding: 16px 20px;
+  }
+  .el-message-box__btns {
+    border-top: 1px solid #CCD1D9;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 20px;
+    background: #F5F7FA;
+  }
+}
+// button small
+.el-button--small {
+  padding: 6px 8px !important;
+}

@@ -1,0 +1,7 @@
+终端 1：后端 
+cd /root/xk/bams/bap_server
+source local-dev.env
+/root/miniconda3/envs/bap36/bin/python app/app_runner.py
+终端 2：前端
+cd /root/xk/bams/bap_ui
+npm run serve

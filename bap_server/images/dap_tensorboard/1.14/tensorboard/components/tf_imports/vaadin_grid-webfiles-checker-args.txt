@@ -1,0 +1,17 @@
+WebfilesValidator
+--dummy
+bazel-out/darwin-fastbuild/bin/tensorboard/components/tf_imports/vaadin_grid-webfiles.ignoreme
+--target
+bazel-out/darwin-fastbuild/bin/tensorboard/components/tf_imports/vaadin_grid-webfiles.pbtxt
+--direct_dep
+bazel-out/darwin-fastbuild/bin/external/vaadin_vaadin_grid/vaadin_vaadin_grid.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer/org_polymer.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer_iron_a11y_announcer/org_polymer_iron_a11y_announcer.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer_iron_a11y_keys_behavior/org_polymer_iron_a11y_keys_behavior.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer_iron_resizable_behavior/org_polymer_iron_resizable_behavior.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer_iron_scroll_target_behavior/org_polymer_iron_scroll_target_behavior.pbtxt

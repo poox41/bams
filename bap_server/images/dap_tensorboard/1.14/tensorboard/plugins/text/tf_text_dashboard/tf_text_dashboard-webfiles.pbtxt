@@ -1,0 +1,11 @@
+label: "//tensorboard/plugins/text/tf_text_dashboard:tf_text_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/text/tf_text_dashboard/tf-text-dashboard.html"
+  path: "tensorboard/plugins/text/tf_text_dashboard/tf-text-dashboard.html"
+  webpath: "/tf-text-dashboard/tf-text-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/text/tf_text_dashboard/tf-text-loader.html"
+  path: "tensorboard/plugins/text/tf_text_dashboard/tf-text-loader.html"
+  webpath: "/tf-text-dashboard/tf-text-loader.html"
+}

@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_runs_selector:tf_runs_selector"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_runs_selector/tf-runs-selector.html"
+  path: "tensorboard/components/tf_runs_selector/tf-runs-selector.html"
+  webpath: "/tf-runs-selector/tf-runs-selector.html"
+}

@@ -1,0 +1,322 @@
+@import './variables.scss';
+@import './mixin.scss';
+@import './transition.scss';
+@import './dao-ui.scss';
+@import './sidebar.scss';
+@import './btn.scss';
+@import './common.scss';
+@import './element-style.scss';
+
+body {
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Helvetica Neue, Helvetica, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif;
+}
+
+label {
+  font-weight: 700;
+}
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+#app {
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+.no-padding {
+  padding: 0px !important;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+// a:focus,
+// a:hover {
+//   text-decoration: underline;
+// }
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+
+
+div:focus {
+  outline: none;
+}
+
+.fr {
+  float: right;
+}
+
+.fl {
+  float: left;
+}
+
+.mt-5 {
+  margin-top: 5px;
+}
+
+.mt-8 {
+  margin-top: 8px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-15 {
+  margin-top: 15px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-21 {
+  margin-top: 21px;
+}
+
+.mt-22 {
+  margin-top: 22px;
+}
+
+.mt-23 {
+  margin-top: 23px;
+}
+
+.mt-24 {
+  margin-top: 24px;
+}
+
+.mt-25 {
+  margin-top: 25px;
+}
+
+
+.mt-26 {
+  margin-top: 26px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mt-36 {
+  margin-top: 36px;
+}
+
+.mr-5 {
+  margin-right: 5px;
+}
+
+.mr-8 {
+  margin-right: 8px;
+}
+
+.mr-10 {
+  margin-right: 10px;
+}
+
+.mr-20 {
+  margin-right: 20px;
+}
+
+.mr-30 {
+  margin-right: 30px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.mb-5 {
+  margin-bottom: 5px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mb-21 {
+  margin-bottom: 21px;
+}
+
+.pr-5 {
+  padding-right: 5px;
+}
+.pr-10 {
+  padding-right: 10px;
+}
+
+.pl-5 {
+  padding-left: 5px;
+}
+
+.block {
+  display: block;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.inlineBlock {
+  display: inline-block;
+}
+
+.clearfix {
+  &:after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: " ";
+    clear: both;
+    height: 0;
+  }
+}
+
+.blue {
+  color: #409eff;
+  cursor: pointer;
+}
+
+
+.text-center {
+  text-align: center
+}
+
+.text-right {
+  text-align: right
+}
+
+.sub-navbar {
+  height: 50px;
+  line-height: 50px;
+  position: relative;
+  width: 100%;
+  text-align: right;
+  padding-right: 20px;
+  transition: 600ms ease position;
+  background: linear-gradient(90deg, rgba(32, 182, 249, 1) 0%, rgba(32, 182, 249, 1) 0%, rgba(33, 120, 241, 1) 100%, rgba(33, 120, 241, 1) 100%);
+
+  .subtitle {
+    font-size: 20px;
+    color: #fff;
+  }
+
+  &.draft {
+    background: #d0d0d0;
+  }
+
+  &.deleted {
+    background: #d0d0d0;
+  }
+}
+
+// primary-link
+.link-type {
+  color: $primary !important;
+  cursor: pointer;
+}
+
+.delete-type:not([disabled]) {
+  color: #FD6548 !important;
+}
+.operate-type:not([disabled]) {
+  color: #4496FF !important;
+}
+
+
+.sm-cfg-header {
+  .sm-cfg-label {
+    width: 120px;
+    text-align: left;
+    font-size:14px;
+    font-weight:400;
+    color:rgba(51,51,51,1);
+    line-height:20px;
+  }
+}
+
+.sm-cfg-content {
+  margin-left: 15px;
+  .cfg-item {
+    margin-bottom: 8px;
+    .cfg-item-input {
+      width: 200px;
+    }
+    .cfg-item-label {
+      display: inline-block;
+      width: 38%;
+      font-size:14px;
+      font-weight:400;
+      color:rgba(51,51,51,1);
+      line-height:20px;
+      text-align: right;
+      margin-right: 16px;
+    }
+  }
+}
+
+// 解决safari上的样式问题
+body .el-table th.gutter {
+  display: table-cell !important;
+}
+
+body .el-table colgroup.gutter {
+  display: table-cell !important;
+}
+
+// iconfont 状态颜色
+body .icon-question{
+  color: #A1AAB5  !important;
+}
+body .icon-success {
+  color: #44B854 !important;
+}
+body .icon-success-external {
+  color: #3890FF !important;
+}
+body .icon-warning {
+  color: #F7B32B !important;
+}
+body .icon-error {
+  color: #ED473F !important;
+}
+body .icon-unknown {
+  color: #B9BEC6 !important;
+}
+body .icon-loading {
+  color: #A1AAB5;
+  display: inline-block!important;
+  animation: loading-spin 0.8s linear infinite;
+}
+body .icon-10px {
+  font-size: 10px !important;
+}
+body .icon-14px {
+  font-size: 14px !important;
+}
+@keyframes loading-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

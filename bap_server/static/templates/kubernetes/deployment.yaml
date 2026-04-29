@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {applicationName}
+  namespace: {namespace}
+spec:
+  selector:
+    matchLabels:
+      app: {applicationName}
+  strategy:
+    type: Recreate
+  replicas: {replicase_count}
+  template:
+    metadata:
+      labels:
+        app: {applicationName}
+    spec:
+      serviceAccountName: dap
+      affinity:
+        podAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+          - labelSelector:
+              matchExpressions:
+              - key: app
+                operator: In
+                values:
+                - {podAffinity}
+            topologyKey: kubernetes.io/hostname
+      initContainers:
+      - image: {REGISTRY}init_deployment:1.1
+        imagePullPolicy: IfNotPresent
+        name: inittest
+        resources:
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          limits:
+            cpu: 100m
+            memory: 128Mi
+        env:
+        - name: ADD_NODE_SELECTOR
+          value: "True"
+        - name: URL
+          value: {apiServerUrl}
+        - name: K8S_CONFIG_FILE
+          value: {k8sConfigFile}
+        - name: DEPLOYMENT_NAME
+          value: {applicationName}
+        - name: NAMESPACE
+          value: {namespace}
+      containers:
+      - name: {applicationName}
+        securityContext:
+          privileged: false
+        image: {image}
+        imagePullPolicy: IfNotPresent
+        resources:
+          requests:
+            cpu: {requestCpu}m
+            memory: {requestMemory}Mi
+            {gpuType}: {requestGpu}
+          limits:
+            cpu: {limitCpu}m
+            memory: {limitMemory}Mi
+            {gpuType}: {limitGpu}

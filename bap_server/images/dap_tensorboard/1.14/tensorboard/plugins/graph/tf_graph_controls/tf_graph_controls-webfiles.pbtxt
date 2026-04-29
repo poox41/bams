@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/graph/tf_graph_controls:tf_graph_controls"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_controls/tf-graph-controls.html"
+  path: "tensorboard/plugins/graph/tf_graph_controls/tf-graph-controls.html"
+  webpath: "/tf-graph-controls/tf-graph-controls.html"
+}

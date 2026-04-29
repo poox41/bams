@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/projector/vz_projector:heap"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/heap.ts"
+  path: "tensorboard/plugins/projector/vz_projector/heap.ts"
+  webpath: "/vz-projector/heap.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/heap.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/heap.js"
+  webpath: "/vz-projector/heap.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/heap.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/heap.d.ts"
+  webpath: "/vz-projector/heap.d.ts"
+}

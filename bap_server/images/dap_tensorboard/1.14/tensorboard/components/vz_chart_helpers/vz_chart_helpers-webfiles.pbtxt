@@ -1,0 +1,41 @@
+label: "//tensorboard/components/vz_chart_helpers:vz_chart_helpers"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-helpers.html"
+  path: "tensorboard/components/vz_chart_helpers/vz-chart-helpers.html"
+  webpath: "/vz-chart-helpers/vz-chart-helpers.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-helpers.ts"
+  path: "tensorboard/components/vz_chart_helpers/vz-chart-helpers.ts"
+  webpath: "/vz-chart-helpers/vz-chart-helpers.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-helpers.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_chart_helpers/vz-chart-helpers.js"
+  webpath: "/vz-chart-helpers/vz-chart-helpers.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-helpers.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_chart_helpers/vz-chart-helpers.d.ts"
+  webpath: "/vz-chart-helpers/vz-chart-helpers.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-tooltip.html"
+  path: "tensorboard/components/vz_chart_helpers/vz-chart-tooltip.html"
+  webpath: "/vz-chart-helpers/vz-chart-tooltip.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-tooltip.ts"
+  path: "tensorboard/components/vz_chart_helpers/vz-chart-tooltip.ts"
+  webpath: "/vz-chart-helpers/vz-chart-tooltip.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-tooltip.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_chart_helpers/vz-chart-tooltip.js"
+  webpath: "/vz-chart-helpers/vz-chart-tooltip.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz-chart-tooltip.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_chart_helpers/vz-chart-tooltip.d.ts"
+  webpath: "/vz-chart-helpers/vz-chart-tooltip.d.ts"
+}

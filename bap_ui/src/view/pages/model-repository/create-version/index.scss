@@ -1,0 +1,81 @@
+.model-create-version{
+  padding: 20px 20px 0;
+  /deep/ .upload-image-align .el-upload {
+    pointer-events: none !important;
+  }
+  .create-version-content {
+    background-color: #fff;
+    padding: 20px;
+    .content-title {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+    .upload-font {
+      margin-left: 5px;
+      font-size: 12px;
+    }
+    .el-upload__tip {
+      height: 14px;
+      line-height: 14px;
+    }
+    .operate-btn {
+      margin-top: 30px;
+    }
+    .el-upload__down {
+      font-size: 14px;
+      margin-left: 4px;
+      color: #1890FF;
+      cursor: pointer;
+    }
+    .upload-image .el-button--small {
+      padding: 6px 15px;
+    }
+    .uplaod-item-btn {
+      height: 30px;
+      margin-top: 4px;
+      margin-right: 10px;
+    }
+    .uplaod-item-align {
+      display: flex;
+    }
+    .upload-get-error {
+      font-size: 12px;
+      margin-right: 14px;
+      color: #F5222D;
+    }
+  }
+  .label-align {
+    display: flex;
+    align-items: center;
+    .icon-up {
+      margin-left:  3px;
+      margin-top: -1px;
+    }
+  }
+  /deep/ .form-item-align  .el-form-item__label {
+    display: flex;
+    align-items: center;
+  }
+  /deep/ .create-version-content .el-form-item__label {
+    font-size: 14px;
+    height: 14px;
+    line-height: 14px;
+    margin-bottom: 10px;
+    padding: 0;
+    font-weight: 500;
+    color: #000;
+  }
+  /deep/ .create-version-content .el-form-item {
+    margin-bottom: 20px;
+  }
+  /deep/ .create-version-content .el-select .el-input, /deep/ .create-version-content .el-input-number, /deep/ .create-version-content .el-input, /deep/ .create-version-content  .el-textarea {
+    width: 600px;
+  }
+  /deep/ .create-version-content .el-upload-list {
+    width: 600px;
+  }
+  /deep/ .create-version-content .uplaod-item-align .el-upload-list {
+    margin-left: -90px !important
+  }
+}

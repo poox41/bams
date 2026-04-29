@@ -1,0 +1,16 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name: {{ .Values.keycloak.name }}
+  labels:
+    dce.daocloud.io/app: {{ .Values.appName }}
+    app.kubernetes.io/managed-by: Helm
+spec:
+  ports:
+    - name: keycloak-server-default
+      protocol: TCP
+      port: {{ .Values.keycloak.port }}
+      targetPort: {{ .Values.keycloak.port }}
+  selector:
+    app: {{ .Values.keycloak.name }}
+  type: NodePort

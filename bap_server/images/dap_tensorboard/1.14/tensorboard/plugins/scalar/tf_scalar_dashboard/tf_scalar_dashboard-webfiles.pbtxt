@@ -1,0 +1,11 @@
+label: "//tensorboard/plugins/scalar/tf_scalar_dashboard:tf_scalar_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/scalar/tf_scalar_dashboard/tf-scalar-dashboard.html"
+  path: "tensorboard/plugins/scalar/tf_scalar_dashboard/tf-scalar-dashboard.html"
+  webpath: "/tf-scalar-dashboard/tf-scalar-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/scalar/tf_scalar_dashboard/tf-smoothing-input.html"
+  path: "tensorboard/plugins/scalar/tf_scalar_dashboard/tf-smoothing-input.html"
+  webpath: "/tf-scalar-dashboard/tf-smoothing-input.html"
+}

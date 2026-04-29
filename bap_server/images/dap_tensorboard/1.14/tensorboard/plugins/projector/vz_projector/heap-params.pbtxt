@@ -1,0 +1,7 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/projector/vz_projector:heap"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/heap-webfiles.pbtxt"

@@ -1,0 +1,26 @@
+name: dsp
+description: |
+  DSP
+category: container-tool
+url: http://guide.daocloud.io/dsp-1.1.1
+labels:
+  io.daocloud.dce.certified: DaoCloud
+arguments:
+  - id: DATABASE_MYSQL_URL
+    description: "DATABASE_MYSQL_URL"
+    name: "DATABASE_MYSQL_URL"
+    type: "string"
+    required: true
+    default: "root:dangerous@mysql:3306/csp"
+  - id: CELERY_BROKER_URL
+    description: "CELERY_BROKER_URL"
+    name: "CELERY_BROKER_URL"
+    type: "string"
+    required: true
+    default: "redis://127.0.0.1:6379/0"
+  - id: DSP_VERSION
+    description: "DSP_VERSION"
+    name: "DSP_VERSION"
+    type: "string"
+    required: true
+    default: "1.1.1"

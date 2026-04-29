@@ -1,0 +1,12 @@
+import './icon_add.svg';
+import './icon_algorithm.svg';
+import './icon_config.svg';
+import './icon_dataset.svg';
+import './icon_project.svg';
+import './icon_push.svg';
+import './icon_setting.svg';
+import './icon_success.svg';
+import './icon_tenant.svg';
+import './icon_user.svg';
+import './icon_workbench_red.svg';
+import './icon_workbench.svg';

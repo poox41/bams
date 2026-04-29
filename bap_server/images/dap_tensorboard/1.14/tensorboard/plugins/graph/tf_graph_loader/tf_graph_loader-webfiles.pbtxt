@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/graph/tf_graph_loader:tf_graph_loader"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_loader/tf-graph-loader.html"
+  path: "tensorboard/plugins/graph/tf_graph_loader/tf-graph-loader.html"
+  webpath: "/tf-graph-loader/tf-graph-loader.html"
+}

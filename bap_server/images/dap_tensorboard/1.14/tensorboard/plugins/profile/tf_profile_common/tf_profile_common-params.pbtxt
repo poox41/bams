@@ -1,0 +1,11 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/profile/tf_profile_common:tf_profile_common"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/webcomponentsjs-webfiles.pbtxt"
+manifest: "org_polymer_webcomponentsjs/org_polymer_webcomponentsjs.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/polymer-webfiles.pbtxt"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_profile_common/tf_profile_common-webfiles.pbtxt"

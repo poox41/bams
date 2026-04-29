@@ -1,0 +1,8 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/profile/memory_viewer/xla:xla"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/utils/utils-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/xla-webfiles.pbtxt"

@@ -1,0 +1,21 @@
+label: "//tensorboard/components/tf_tensorboard:registry"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/registry.html"
+  path: "tensorboard/components/tf_tensorboard/registry.html"
+  webpath: "/tf-tensorboard/registry.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/registry.ts"
+  path: "tensorboard/components/tf_tensorboard/registry.ts"
+  webpath: "/tf-tensorboard/registry.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/registry.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_tensorboard/registry.js"
+  webpath: "/tf-tensorboard/registry.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/registry.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_tensorboard/registry.d.ts"
+  webpath: "/tf-tensorboard/registry.d.ts"
+}

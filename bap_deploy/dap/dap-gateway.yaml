@@ -1,0 +1,74 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: dap-gateway
+  name: dap-gateway
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: dap-gateway
+  strategy:
+    type: Recreate # hostPost采用
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: dap-gateway
+    spec:
+      imagePullSecrets:
+        - name: harbor    
+      affinity:
+        nodeAffinity: # 保证服务的ip不会经常变
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: kubernetes.io/os
+                operator: In
+                values:
+                - linux
+      containers:
+      - image: 10.70.12.9/daocloud/dap-ui-test-chengdu:latest
+        imagePullPolicy: Always
+        name: dap
+        ports:
+        - containerPort: 8081
+          # hostPort: 8081
+          protocol: TCP
+        - containerPort: 8001
+          protocol: TCP
+        resources:
+          limits:
+            cpu: "1"
+            memory: 512Mi
+          requests:
+            cpu: "300m"
+            memory: 512Mi
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+      dnsPolicy: ClusterFirst
+      initContainers:
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      serviceAccount: dap
+      serviceAccountName: dap
+      terminationGracePeriodSeconds: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+ name: dap-gateway
+spec:
+ ports:
+ - name: dap-gateway
+   port: 8081
+   protocol: TCP
+   targetPort: 8081
+ selector:
+   app: dap-gateway
+ sessionAffinity: None
+ type: NodePort

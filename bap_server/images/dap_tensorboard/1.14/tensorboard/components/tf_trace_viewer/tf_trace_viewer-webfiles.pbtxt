@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_trace_viewer:tf_trace_viewer"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_trace_viewer/tf-trace-viewer.html"
+  path: "tensorboard/components/tf_trace_viewer/tf-trace-viewer.html"
+  webpath: "/tf-trace-viewer/tf-trace-viewer.html"
+}
+src {
+  longpath: "org_chromium_catapult_vulcanized_trace_viewer/trace_viewer_full.html"
+  path: "external/org_chromium_catapult_vulcanized_trace_viewer/trace_viewer_full.html"
+  webpath: "/tf-trace-viewer/trace_viewer_full.html"
+}

@@ -1,0 +1,58 @@
+FROM  daocloud.io/daocloud/dap-base:1.0 as backend_builder
+
+WORKDIR /usr/src/app
+ENV PYTHONPATH /usr/src/app
+
+#COPY Pipfile /usr/src/app/Pipfile
+#COPY Pipfile.lock /usr/src/app/Pipfile.lock
+
+#RUN pip install  -i https://mirrors.aliyun.com/pypi/simple --upgrade pip  pipenv ; pipenv install --pypi-mirror https://mirrors.aliyun.com/pypi/simple
+
+
+#RUN apt-get -y update
+#RUN apt-get install -y apt-utils
+#RUN apt-get install -y python-psutil python-pybabel apt-utils
+
+#RUN pip install  -i https://mirrors.aliyun.com/pypi/simple pip==19.0.1 virtualenv==16.1.0 virtualenv-clone==0.4.0 setuptools==39.0.1 && \
+#    pip install  -i https://mirrors.aliyun.com/pypi/simple pipenv
+#RUN pipenv install --pypi-mirror https://mirrors.aliyun.com/pypi/simple
+#RUN pipenv run pip install -i https://mirrors.aliyun.com/pypi/simple --no-use-pep517 pyinstaller
+
+COPY . /usr/src/app
+COPY contrib/pyinstaller_conf/*.spec /usr/src/app/
+
+RUN pipenv run pyinstaller --upx-dir=/usr/src/app/contrib/deploy --onefile app.spec
+
+
+#RUN pybabel compile -d static/i18n/
+
+
+FROM nginx:1.13
+
+RUN sed -i 's/deb.debian.org/mirrors.aliyun.com/g' /etc/apt/sources.list
+RUN apt-get update && apt-get install -y supervisor bash curl && rm -rf /var/lib/apt/lists/*
+
+# utf-8中文编码
+RUN apt-get update && apt-get install -y locales && \
+    sed -ie 's/# zh_CN.UTF-8 UTF-8/zh_CN.UTF-8 UTF-8/g' /etc/locale.gen && \
+    locale-gen
+ENV LANG zh_CN.UTF-8
+
+COPY contrib/deploy/nginx.conf /etc/nginx/nginx-base.conf
+COPY contrib/deploy/app.sh /usr/local/bin/app.sh
+
+RUN sed -i '30iserver_names_hash_bucket_size 1024;' /etc/nginx/nginx.conf && \
+    sed -i '30iclient_max_body_size 1024m;' /etc/nginx/nginx.conf && \
+    sed -i "s/user  nginx/user  root/g" /etc/nginx/nginx.conf
+
+COPY --from=frontend_builder /app/dist/ /usr/share/nginx/html/
+COPY --from=backend_builder /usr/src/app/dist/app /usr/local/bin/
+COPY --from=backend_builder /usr/src/app/static /usr/local/bin/static/
+
+
+ADD migration /usr/local/bin/migration
+
+WORKDIR /usr/local/bin
+
+ENTRYPOINT ["app.sh"]
+CMD ["ui app"]

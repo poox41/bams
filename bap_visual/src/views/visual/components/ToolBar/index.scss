@@ -1,0 +1,71 @@
+.bar {
+  width: 100%;
+  margin-left: 16px;
+  margin-right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .item {
+    border: none;
+    padding: 0;
+    margin-right: 2px;
+  }
+}
+.icon-list {
+  display: flex;
+  align-items: center;
+  h3 {
+    margin-right:10px;
+  }
+  .sign {
+    background: #FFFFFF;
+    background: rgba(19, 194, 194, 0.1);
+    border-radius: 4px;
+    border: 1px solid rgba(19, 194, 194, 0.45);
+    font-size: 12px;
+    font-weight: 400;
+    color: #13C2C2;
+    padding:5px 8px;
+  }
+  .el-button {
+    font-size: 16px;
+    width: 24px;
+    height: 24px;
+    padding:0;
+  }
+}
+.btn-list {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+  margin-left: 50px;
+  ::v-deep {
+    .el-input__inner {
+      border-radius: 4px;
+      width: 180px;
+      height: 24px;
+      line-height: 24px;
+    }
+    // .el-input--mini .el-input__inner
+    .el-button--small {
+      padding: 0px;
+    }
+    .item {
+      font-size:14px;
+      padding:0 10px;
+      .text {
+        color: rgba(0, 0, 0, 0.4);
+        margin-right: 10px;
+      }
+    }
+  }
+  .btn-save,
+  .btn-run {
+    height: 32px;
+    font-size: 14px;
+    border-radius: 4px;
+    font-weight: 400;
+    padding:0 20px;
+  }
+}

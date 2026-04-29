@@ -1,0 +1,21 @@
+label: "//tensorboard/components/tf_utils:tf_utils"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_utils/utils.ts"
+  path: "tensorboard/components/tf_utils/utils.ts"
+  webpath: "/tf-utils/utils.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_utils/utils.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_utils/utils.js"
+  webpath: "/tf-utils/utils.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_utils/utils.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_utils/utils.d.ts"
+  webpath: "/tf-utils/utils.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_utils/tf-utils.html"
+  path: "tensorboard/components/tf_utils/tf-utils.html"
+  webpath: "/tf-utils/tf-utils.html"
+}

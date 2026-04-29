@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_utils:tf_hparams_utils"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_utils/tf-hparams-utils.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_utils/tf-hparams-utils.html"
+  webpath: "/tf-hparams-utils/tf-hparams-utils.html"
+}

@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/graph/tf_graph_debugger_data_card:tf_graph_debugger_data_card"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_debugger_data_card/tf-graph-debugger-data-card.html"
+  path: "tensorboard/plugins/graph/tf_graph_debugger_data_card/tf-graph-debugger-data-card.html"
+  webpath: "/tf-graph-debugger-data-card/tf-graph-debugger-data-card.html"
+}

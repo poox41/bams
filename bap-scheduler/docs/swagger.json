@@ -1,0 +1,587 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "title": "任务调度服务",
+        "contact": {},
+        "license": {
+            "name": "MIT",
+            "url": "https://github.com/daocloud/dap-base/blob/master/LICENSE"
+        },
+        "version": "2.0"
+    },
+    "basePath": "/",
+    "paths": {
+        "/example": {
+            "post": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "回调服务样例",
+                "parameters": [
+                    {
+                        "description": "issue params",
+                        "name": "data",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/task.CallBackModel"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "成功后返回"
+                    }
+                }
+            }
+        },
+        "/task/deployment/create": {
+            "post": {
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "创建Deployment类型的任务",
+                "parameters": [
+                    {
+                        "description": "issue params",
+                        "name": "data",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/task.CreateDeploymentTask"
+                        }
+                    }
+                ],
+                "responses": {}
+            }
+        },
+        "/task/deployment/{taskId}/status": {
+            "get": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Deployment类型状态",
+                "responses": {
+                    "200": {
+                        "description": "成功后返回",
+                        "schema": {
+                            "$ref": "#/definitions/task.DeploymentStatusInfo"
+                        }
+                    }
+                }
+            }
+        },
+        "/task/job/create": {
+            "post": {
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "创建JOB类型的任务",
+                "parameters": [
+                    {
+                        "description": "issue params",
+                        "name": "data",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/task.CreateJobTask"
+                        }
+                    }
+                ],
+                "responses": {}
+            }
+        },
+        "/task/job/{taskId}/status": {
+            "get": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Job类型状态",
+                "responses": {
+                    "200": {
+                        "description": "成功后返回",
+                        "schema": {
+                            "$ref": "#/definitions/task.JobStatusInfo"
+                        }
+                    }
+                }
+            }
+        },
+        "/task/namespace/{namespace}/delete": {
+            "post": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "删除在制定namespace下的任务",
+                "responses": {}
+            }
+        },
+        "/task/{taskId}/cancel": {
+            "post": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "取消排队中的Task",
+                "responses": {}
+            }
+        },
+        "/task/{taskId}/delete": {
+            "post": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "删除在K8S中的资源",
+                "responses": {}
+            }
+        },
+        "/task/{taskId}/restart": {
+            "post": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "重启 停止 状态的Task",
+                "responses": {}
+            }
+        },
+        "/task/{taskId}/stop": {
+            "post": {
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "停止运行状态的Task",
+                "responses": {}
+            }
+        }
+    },
+    "definitions": {
+        "task.CallBackModel": {
+            "type": "object",
+            "properties": {
+                "newStatus": {
+                    "type": "string"
+                },
+                "oldStatus": {
+                    "type": "string"
+                },
+                "taskId": {
+                    "type": "string"
+                }
+            }
+        },
+        "task.ContainerCreateInfo": {
+            "type": "object",
+            "required": [
+                "image",
+                "mounts"
+            ],
+            "properties": {
+                "args": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "commands": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "envs": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.EnvInfo"
+                    }
+                },
+                "image": {
+                    "type": "string"
+                },
+                "mounts": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.VolumeMounts"
+                    }
+                },
+                "ports": {
+                    "type": "array",
+                    "items": {
+                        "type": "integer"
+                    }
+                },
+                "resource": {
+                    "$ref": "#/definitions/task.ResourceInfo"
+                },
+                "work_dir": {
+                    "type": "string"
+                }
+            }
+        },
+        "task.CreateDeploymentTask": {
+            "type": "object",
+            "required": [
+                "containers",
+                "meta_info",
+                "name",
+                "replicas"
+            ],
+            "properties": {
+                "containers": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.ContainerCreateInfo"
+                    }
+                },
+                "enable_secret": {
+                    "type": "boolean"
+                },
+                "enable_service": {
+                    "type": "boolean"
+                },
+                "init_container": {
+                    "$ref": "#/definitions/task.ContainerCreateInfo"
+                },
+                "meta_info": {
+                    "$ref": "#/definitions/task.MetaInfo"
+                },
+                "name": {
+                    "description": "Deployment名称",
+                    "type": "string"
+                },
+                "replicas": {
+                    "description": "副本数",
+                    "type": "integer"
+                },
+                "secret_info": {
+                    "$ref": "#/definitions/task.SecretCreateInfo"
+                },
+                "service_info": {
+                    "$ref": "#/definitions/task.ServiceCreateInfo"
+                },
+                "volumes": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.Volume"
+                    }
+                }
+            }
+        },
+        "task.CreateJobTask": {
+            "type": "object",
+            "required": [
+                "job_id",
+                "meta_info"
+            ],
+            "properties": {
+                "containers": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.ContainerCreateInfo"
+                    }
+                },
+                "enable_secret": {
+                    "type": "boolean"
+                },
+                "enable_service": {
+                    "description": "是否开启Service",
+                    "type": "boolean"
+                },
+                "job_id": {
+                    "type": "string"
+                },
+                "meta_info": {
+                    "$ref": "#/definitions/task.MetaInfo"
+                },
+                "secret_info": {
+                    "$ref": "#/definitions/task.SecretCreateInfo"
+                },
+                "service_info": {
+                    "$ref": "#/definitions/task.ServiceCreateInfo"
+                },
+                "volumes": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.Volume"
+                    }
+                }
+            }
+        },
+        "task.DeploymentStatusInfo": {
+            "type": "object",
+            "properties": {
+                "orderStatus": {
+                    "description": "READY,PROCESSING,FINISHED",
+                    "type": "string"
+                },
+                "serviceStatus": {
+                    "description": "创建的Service的信息",
+                    "$ref": "#/definitions/task.ServiceStatus"
+                },
+                "statusInfo": {
+                    "description": "状态详情",
+                    "type": "string"
+                },
+                "taskId": {
+                    "type": "string"
+                },
+                "taskStatus": {
+                    "description": "WAITING 排队中 ,CREATING 创建中 ,RUNNING 运行中 ,FAILED 失败 ,STOP 停止 ,CANCEL 取消 ,DELETED 资源删除",
+                    "type": "string"
+                }
+            }
+        },
+        "task.EnvInfo": {
+            "type": "object",
+            "required": [
+                "name",
+                "value"
+            ],
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "task.JobStatusInfo": {
+            "type": "object",
+            "properties": {
+                "orderStatus": {
+                    "description": "READY,PROCESSING,FINISHED",
+                    "type": "string"
+                },
+                "serviceStatus": {
+                    "description": "创建的Service的信息",
+                    "$ref": "#/definitions/task.ServiceStatus"
+                },
+                "statusInfo": {
+                    "description": "状态详情",
+                    "type": "string"
+                },
+                "taskId": {
+                    "type": "string"
+                },
+                "taskStatus": {
+                    "description": "WAITING 排队中 ,CREATING 创建中 ,RUNNING 运行中 ,FAILED 失败 ,SUCCESS 成功 , STOP 停止 ,CANCEL 取消 ,DELETED 资源删除",
+                    "type": "string"
+                }
+            }
+        },
+        "task.KeyToPath": {
+            "type": "object",
+            "properties": {
+                "key": {
+                    "type": "string"
+                },
+                "mode": {
+                    "type": "integer"
+                },
+                "path": {
+                    "type": "string"
+                }
+            }
+        },
+        "task.MetaInfo": {
+            "type": "object",
+            "required": [
+                "namespace",
+                "task_id"
+            ],
+            "properties": {
+                "callback_url": {
+                    "description": "状态变更的回调URL，可以留空",
+                    "type": "string"
+                },
+                "namespace": {
+                    "description": "租户的命名空间",
+                    "type": "string"
+                },
+                "task_id": {
+                    "description": "Task的ID",
+                    "type": "string"
+                }
+            }
+        },
+        "task.ResourceInfo": {
+            "type": "object",
+            "properties": {
+                "limit": {
+                    "$ref": "#/definitions/task.Resources"
+                },
+                "request": {
+                    "$ref": "#/definitions/task.Resources"
+                }
+            }
+        },
+        "task.Resources": {
+            "type": "object",
+            "properties": {
+                "cpu": {
+                    "description": "CPU，每个逻辑核心被分为1000份，例 1500=1.5核",
+                    "type": "integer"
+                },
+                "gpu": {
+                    "type": "integer"
+                },
+                "memory": {
+                    "description": "内存，单位 MiB",
+                    "type": "integer"
+                }
+            }
+        },
+        "task.SecretCreateInfo": {
+            "type": "object",
+            "required": [
+                "name"
+            ],
+            "properties": {
+                "data": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer"
+                        }
+                    }
+                },
+                "immutable": {
+                    "type": "boolean"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "string_data": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    }
+                },
+                "type": {
+                    "type": "string"
+                }
+            }
+        },
+        "task.SecretVolumeInfo": {
+            "type": "object",
+            "required": [
+                "name"
+            ],
+            "properties": {
+                "defaultMode": {
+                    "type": "integer"
+                },
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.KeyToPath"
+                    }
+                },
+                "name": {
+                    "type": "string"
+                },
+                "type": {
+                    "type": "string"
+                }
+            }
+        },
+        "task.ServiceCreateInfo": {
+            "type": "object",
+            "required": [
+                "service_name"
+            ],
+            "properties": {
+                "port": {
+                    "description": "数组的每个值和targetPort的都应该一一对应",
+                    "type": "array",
+                    "items": {
+                        "type": "integer"
+                    }
+                },
+                "service_name": {
+                    "type": "string"
+                },
+                "target_port": {
+                    "description": "数组的每个值和Port的都应该一一对应",
+                    "type": "array",
+                    "items": {
+                        "type": "integer"
+                    }
+                }
+            }
+        },
+        "task.ServicePortStatus": {
+            "type": "object",
+            "properties": {
+                "nodePort": {
+                    "type": "integer"
+                },
+                "port": {
+                    "type": "integer"
+                },
+                "targetPort": {
+                    "type": "integer"
+                }
+            }
+        },
+        "task.ServiceStatus": {
+            "type": "object",
+            "properties": {
+                "clusterIP": {
+                    "type": "string"
+                },
+                "ports": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/task.ServicePortStatus"
+                    }
+                }
+            }
+        },
+        "task.Volume": {
+            "type": "object",
+            "required": [
+                "name"
+            ],
+            "properties": {
+                "host_path": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "secret": {
+                    "$ref": "#/definitions/task.SecretVolumeInfo"
+                }
+            }
+        },
+        "task.VolumeMounts": {
+            "type": "object",
+            "required": [
+                "mount_path",
+                "name"
+            ],
+            "properties": {
+                "mount_path": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                }
+            }
+        }
+    },
+    "securityDefinitions": {
+        "LoginToken": {
+            "type": "apiKey",
+            "name": "token",
+            "in": "header"
+        }
+    }
+}

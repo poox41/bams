@@ -1,0 +1,5 @@
+<template><PageTitle title="接口与页面映射" icon="◇">接口文档 v1.3.1</PageTitle><div class="api-grid"><div v-for="a in apis" :key="a.name" class="card api-card"><b>{{ a.name }}</b><code v-html="a.url"></code><p>{{ a.desc }}</p></div></div></template>
+<script setup>
+import PageTitle from '@/components/PageTitle.vue';
+const apis=[{name:'集群信息',url:'POST /api/cluster',desc:'获取 DCE 集群列表，页面已预留查询入口。'},{name:'资源预检',url:'POST /api/deploy/check-available',desc:'创建前校验 CPU、内存、GPU 数量与类型。'},{name:'创建部署',url:'POST /api/deploy/create-default',desc:'创建 Deployment + NodePort Service，并写入 creator、createdAt、deployType。'},{name:'部署列表 / 查询',url:'POST /api/deploy/list<br>POST /api/deploy/retrieve',desc:'实例管理与精准查询页面使用。'},{name:'重启 / 释放',url:'POST /api/deploy/reset<br>POST /api/deploy/release',desc:'所有危险操作均增加浏览器确认框。'},{name:'封闭端口',url:'GET/POST/PUT/DELETE /api/port-list/*',desc:'动态维护 blocked_ports，避免随机端口命中保留端口。'},{name:'显存采集',url:'collect_gpu_vram_node.py',desc:'当前是脚本输出 CSV，前端已预留 getGpuMetrics 方法，后续改为 HTTP 即可。'}]
+</script>

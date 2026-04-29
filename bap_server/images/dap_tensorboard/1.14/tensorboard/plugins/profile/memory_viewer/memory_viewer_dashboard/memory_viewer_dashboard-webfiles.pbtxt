@@ -1,0 +1,21 @@
+label: "//tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard:memory_viewer_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.html"
+  path: "tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.html"
+  webpath: "/memory-viewer/memory-viewer-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.ts"
+  webpath: "/memory-viewer/memory-viewer-dashboard.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.js"
+  webpath: "/memory-viewer/memory-viewer-dashboard.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory-viewer-dashboard.d.ts"
+  webpath: "/memory-viewer/memory-viewer-dashboard.d.ts"
+}

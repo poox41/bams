@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/profile/tf_profile_dashboard:tf_profile_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_profile_dashboard/tf-profile-dashboard.html"
+  path: "tensorboard/plugins/profile/tf_profile_dashboard/tf-profile-dashboard.html"
+  webpath: "/tf-profile-dashboard/tf-profile-dashboard.html"
+}

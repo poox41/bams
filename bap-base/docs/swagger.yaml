@@ -1,0 +1,120 @@
+basePath: /
+definitions:
+  admin.listData:
+    properties:
+      created_at:
+        description: 创建时间
+        type: string
+      created_user:
+        description: 创建人
+        type: string
+      hashid:
+        description: hashid
+        type: string
+      id:
+        description: ID
+        type: integer
+      is_online:
+        description: 是否在线 1:是 -1:否
+        type: integer
+      is_used:
+        description: 是否启用 1:是 -1:否
+        type: integer
+      mobile:
+        description: 手机号
+        type: string
+      nickname:
+        description: 昵称
+        type: string
+      updated_at:
+        description: 更新时间
+        type: string
+      updated_user:
+        description: 更新人
+        type: string
+      username:
+        description: 用户名
+        type: string
+    type: object
+  admin.listResponse:
+    properties:
+      current_page:
+        type: integer
+      data:
+        items:
+          $ref: '#/definitions/admin.listData'
+        type: array
+      total_count:
+        type: integer
+      total_page:
+        type: integer
+    type: object
+  code.Failure:
+    properties:
+      code:
+        description: 业务码
+        type: integer
+      message:
+        description: 描述信息
+        type: string
+    type: object
+info:
+  contact: {}
+  license:
+    name: MIT
+    url: https://github.com/daocloud/dap-base/blob/master/LICENSE
+  title: swagger 接口文档
+  version: "2.0"
+paths:
+  /api/admin:
+    get:
+      consumes:
+      - application/x-www-form-urlencoded
+      description: 管理员列表
+      parameters:
+      - default: 1
+        description: 第几页
+        in: query
+        name: page
+        required: true
+        type: integer
+      - default: 10
+        description: 每页显示条数
+        in: query
+        name: page_size
+        required: true
+        type: integer
+      - description: 用户名
+        in: query
+        name: username
+        type: string
+      - description: 昵称
+        in: query
+        name: nickname
+        type: string
+      - description: 手机号
+        in: query
+        name: mobile
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/admin.listResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/code.Failure'
+      security:
+      - LoginToken: []
+      summary: 管理员列表
+      tags:
+      - API.admin
+securityDefinitions:
+  LoginToken:
+    in: header
+    name: token
+    type: apiKey
+swagger: "2.0"

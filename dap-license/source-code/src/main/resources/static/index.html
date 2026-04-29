@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>License生成表单</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(120deg, #74ebd5 0%, #ACB6E5 100%);
+            /* 天蓝色渐变 */
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background: #fff;
+            padding: 2.5rem 2rem 2rem 2rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(60, 60, 60, 0.15);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        h2 {
+            text-align: center;
+            color: #3498db;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 0.7rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            background: #fafafa;
+            transition: border-color 0.2s;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 0.9rem;
+            background: linear-gradient(90deg, #74ebd5 0%, #3498db 100%);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #3498db 0%, #74ebd5 100%);
+        }
+
+        /* 优化单选框样式 */
+        .radio-group {
+            display: flex;
+            gap: 1.5em;
+            align-items: center;
+        }
+
+        .radio-label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 500;
+            color: #3498db;
+            font-size: 1rem;
+        }
+
+        .radio-label input[type="radio"] {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border: 2px solid #3498db;
+            border-radius: 50%;
+            margin-right: 0.5em;
+            outline: none;
+            background: #fff;
+            transition: border-color 0.2s;
+            position: relative;
+        }
+
+        .radio-label input[type="radio"]:checked {
+            background: radial-gradient(circle at 50% 50%, #3498db 60%, #fff 61%);
+            border-color: #3498db;
+        }
+
+        /* 弹窗样式 */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.35);
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: #fff;
+            border-radius: 12px;
+            padding: 2rem 1.5rem 1.2rem 1.5rem;
+            max-width: 350px;
+            width: 90vw;
+            box-shadow: 0 4px 24px rgba(60, 60, 60, 0.18);
+            text-align: center;
+            position: relative;
+        }
+
+        .modal-content h3 {
+            margin-top: 0;
+            color: #3498db;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .modal-content pre {
+            background: #f8f8f8;
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: left;
+            font-size: 0.95rem;
+            max-height: 200px;
+            overflow: auto;
+        }
+
+        .close-btn {
+            margin-top: 1.2rem;
+            padding: 0.5rem 1.5rem;
+            background: #3498db;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .close-btn:hover {
+            background: #74ebd5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>License生成表单</h2>
+        <form id="licenseForm">
+            <div class="form-group">
+                <label for="clusterCode">集群编码</label>
+                <input type="text" id="clusterCode" name="clusterCode" required>
+            </div>
+            <div class="form-group">
+                <label for="issuedTime">证书生效时间</label>
+                <input type="date" id="issuedTime" name="issuedTime" required>
+            </div>
+            <div class="form-group">
+                <label for="expiryTime">证书失效时间</label>
+                <input type="date" id="expiryTime" name="expiryTime" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">证书主题</label>
+                <input type="text" id="subject" name="subject" placeholder="请输入证书主题" required>
+            </div>
+            <div class="form-group">
+                <label for="description">描述信息</label>
+                <textarea id="description" name="description" placeholder="请输入描述信息" required></textarea>
+            </div>
+            <div class="form-group">
+                <label>返回类型</label>
+                <div class="radio-group">
+                    <label class="radio-label"><input type="radio" name="kind" value="base64" checked> base64</label>
+                    <label class="radio-label"><input type="radio" name="kind" value="file"> 文件</label>
+                </div>
+            </div>
+            <button type="submit" class="btn">提交</button>
+        </form>
+    </div>
+    <!-- 弹窗 -->
+    <div class="modal" id="resultModal">
+        <div class="modal-content">
+            <h3 id="modalTitle">提交结果</h3>
+            <pre id="modalBody"></pre>
+            <div id="base64Container" style="display:none; margin-top:1em;">
+                <label style="color:#3498db;font-weight:500;">Base64：</label>
+                <div style="display:flex;align-items:center;gap:0.5em;">
+                    <input id="base64Field" type="text" readonly
+                        style="flex:1; padding:0.5em; border-radius:6px; border:1px solid #e0e0e0; background:#f4f8fb; font-size:0.95em;">
+                    <button class="btn" id="copyBase64Btn"
+                        style="width:auto;padding:0.5em 1em;font-size:0.95em;">复制</button>
+                </div>
+            </div>
+            <button class="close-btn" onclick="closeModal()">关闭</button>
+        </div>
+    </div>
+    <script>
+        // 设置生效时间为今天，失效时间为一年后
+        window.onload = function () {
+            var today = new Date();
+            var yyyy = today.getFullYear();
+            var mm = String(today.getMonth() + 1).padStart(2, '0');
+            var dd = String(today.getDate()).padStart(2, '0');
+            var todayStr = yyyy + '-' + mm + '-' + dd;
+            document.getElementById('issuedTime').value = todayStr;
+
+            var nextYear = new Date(today);
+            nextYear.setFullYear(today.getFullYear() + 1);
+            var yyyy2 = nextYear.getFullYear();
+            var mm2 = String(nextYear.getMonth() + 1).padStart(2, '0');
+            var dd2 = String(nextYear.getDate()).padStart(2, '0');
+            var nextYearStr = yyyy2 + '-' + mm2 + '-' + dd2;
+            document.getElementById('expiryTime').value = nextYearStr;
+        };
+        function showModal(title, content, base64) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalBody').innerText = content;
+            if (base64) {
+                document.getElementById('base64Field').value = base64;
+                document.getElementById('base64Container').style.display = '';
+            } else {
+                document.getElementById('base64Container').style.display = 'none';
+            }
+            document.getElementById('resultModal').classList.add('active');
+        }
+        function closeModal() {
+            document.getElementById('resultModal').classList.remove('active');
+        }
+        document.getElementById('copyBase64Btn').onclick = function () {
+            var base64Field = document.getElementById('base64Field');
+            base64Field.select();
+            base64Field.setSelectionRange(0, 99999);
+            document.execCommand('copy');
+            this.innerText = '已复制';
+            setTimeout(() => { this.innerText = '复制'; }, 1200);
+        };
+        document.getElementById('licenseForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const issuedTimeDate = document.getElementById('issuedTime').value;
+            const expiryTimeDate = document.getElementById('expiryTime').value;
+            const subject = document.getElementById('subject').value;
+            const description = document.getElementById('description').value;
+            const clusterCode = document.getElementById('clusterCode').value;
+            const kind = document.querySelector('input[name="kind"]:checked').value;
+
+            // 组装为 yyyy-MM-dd HH:mm:ss 格式
+            const issuedTime = issuedTimeDate ? issuedTimeDate + ' 00:00:00' : '';
+            const expiryTime = expiryTimeDate ? expiryTimeDate + ' 23:59:59' : '';
+
+            const data = {
+                issuedTime: issuedTime,
+                expiryTime: expiryTime,
+                subject: subject,
+                description: description,
+                kind: kind,
+                clusterCode: clusterCode
+            };
+
+            fetch('/license', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            })
+                .then(async response => {
+                    const disposition = response.headers.get('Content-Disposition');
+                    const contentType = response.headers.get('Content-Type');
+                    if (response.ok && (contentType && contentType.indexOf('application/octet-stream') !== -1 || (disposition && disposition.indexOf('attachment') !== -1))) {
+                        // 文件流，下载
+                        const blob = await response.blob();
+                        let filename = 'downloaded_file';
+                        if (disposition) {
+                            const match = disposition.match(/filename="?([^";]+)"?/);
+                            if (match) filename = decodeURIComponent(match[1]);
+                        }
+                        const link = document.createElement('a');
+                        link.href = window.URL.createObjectURL(blob);
+                        link.download = filename;
+                        document.body.appendChild(link);
+                        link.click();
+                        document.body.removeChild(link);
+                        showModal('下载成功', '文件已开始下载：' + filename);
+                    } else {
+                        // 非文件流，json
+                        const result = await response.json();
+                        let base64 = result.base64 || '';
+                        showModal('提交成功', JSON.stringify(result, null, 2), base64);
+                    }
+                })
+                .catch(error => {
+                    showModal('提交失败', error);
+                });
+        });
+    </script>
+</body>
+
+</html>

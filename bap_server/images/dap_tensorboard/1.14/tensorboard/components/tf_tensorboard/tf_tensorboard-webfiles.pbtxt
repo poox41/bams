@@ -1,0 +1,26 @@
+label: "//tensorboard/components/tf_tensorboard:tf_tensorboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/autoReloadBehavior.ts"
+  path: "tensorboard/components/tf_tensorboard/autoReloadBehavior.ts"
+  webpath: "/tf-tensorboard/autoReloadBehavior.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/autoReloadBehavior.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_tensorboard/autoReloadBehavior.js"
+  webpath: "/tf-tensorboard/autoReloadBehavior.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/autoReloadBehavior.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_tensorboard/autoReloadBehavior.d.ts"
+  webpath: "/tf-tensorboard/autoReloadBehavior.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/style.html"
+  path: "tensorboard/components/tf_tensorboard/style.html"
+  webpath: "/tf-tensorboard/style.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/tf-tensorboard.html"
+  path: "tensorboard/components/tf_tensorboard/tf-tensorboard.html"
+  webpath: "/tf-tensorboard/tf-tensorboard.html"
+}

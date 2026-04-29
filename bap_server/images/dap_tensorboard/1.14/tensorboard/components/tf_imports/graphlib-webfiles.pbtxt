@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:graphlib"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/graphlib.html"
+  path: "tensorboard/components/tf_imports/graphlib.html"
+  webpath: "/tf-imports/graphlib.html"
+}
+src {
+  longpath: "io_github_cpettitt_graphlib/graphlib.core.js"
+  path: "external/io_github_cpettitt_graphlib/graphlib.core.js"
+  webpath: "/tf-imports/graphlib.core.js"
+}

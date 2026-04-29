@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_scatter_plot_matrix_view:tf_hparams_scatter_plot_matrix_view"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_scatter_plot_matrix_view/tf-hparams-scatter-plot-matrix-view.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_scatter_plot_matrix_view/tf-hparams-scatter-plot-matrix-view.html"
+  webpath: "/tf-hparams-scatter-plot-matrix-view/tf-hparams-scatter-plot-matrix-view.html"
+}

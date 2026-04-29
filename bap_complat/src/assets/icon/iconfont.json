@@ -1,0 +1,1738 @@
+{
+  "id": "3118465",
+  "name": "DAP",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "42003870",
+      "name": "自定义图标2",
+      "font_class": "zidingyitubiao2",
+      "unicode": "e729",
+      "unicode_decimal": 59177
+    },
+    {
+      "icon_id": "42003871",
+      "name": "自定义图标4",
+      "font_class": "zidingyitubiao4",
+      "unicode": "e72a",
+      "unicode_decimal": 59178
+    },
+    {
+      "icon_id": "42003875",
+      "name": "自定义图标3",
+      "font_class": "zidingyitubiao3",
+      "unicode": "e725",
+      "unicode_decimal": 59173
+    },
+    {
+      "icon_id": "42003873",
+      "name": "自定义图标5",
+      "font_class": "zidingyitubiao5",
+      "unicode": "e726",
+      "unicode_decimal": 59174
+    },
+    {
+      "icon_id": "42003874",
+      "name": "自定义图标6",
+      "font_class": "zidingyitubiao6",
+      "unicode": "e727",
+      "unicode_decimal": 59175
+    },
+    {
+      "icon_id": "42003872",
+      "name": "自定义图标1",
+      "font_class": "zidingyitubiao1",
+      "unicode": "e728",
+      "unicode_decimal": 59176
+    },
+    {
+      "icon_id": "42004394",
+      "name": "首页-代码-copy",
+      "font_class": "shouye-daima-copy",
+      "unicode": "e72b",
+      "unicode_decimal": 59179
+    },
+    {
+      "icon_id": "42003456",
+      "name": "首页-模型",
+      "font_class": "shouye-moxing",
+      "unicode": "e71b",
+      "unicode_decimal": 59163
+    },
+    {
+      "icon_id": "42003455",
+      "name": "首页-数据集",
+      "font_class": "shouye-shujuji",
+      "unicode": "e71c",
+      "unicode_decimal": 59164
+    },
+    {
+      "icon_id": "42003454",
+      "name": "首页-模型评估",
+      "font_class": "shouye-moxingpinggu",
+      "unicode": "e71d",
+      "unicode_decimal": 59165
+    },
+    {
+      "icon_id": "42003453",
+      "name": "首页-任务模版",
+      "font_class": "shouye-renwumoban",
+      "unicode": "e71e",
+      "unicode_decimal": 59166
+    },
+    {
+      "icon_id": "42003451",
+      "name": "首页-镜像",
+      "font_class": "shouye-jingxiang",
+      "unicode": "e71f",
+      "unicode_decimal": 59167
+    },
+    {
+      "icon_id": "42003452",
+      "name": "首页-边缘集群",
+      "font_class": "shouye-bianyuanjiqun",
+      "unicode": "e720",
+      "unicode_decimal": 59168
+    },
+    {
+      "icon_id": "42003450",
+      "name": "首页-模型部署",
+      "font_class": "shouye-moxingbushu",
+      "unicode": "e721",
+      "unicode_decimal": 59169
+    },
+    {
+      "icon_id": "42003447",
+      "name": "首页-代码",
+      "font_class": "shouye-daima",
+      "unicode": "e722",
+      "unicode_decimal": 59170
+    },
+    {
+      "icon_id": "42003448",
+      "name": "首页-工程",
+      "font_class": "shouye-gongcheng",
+      "unicode": "e723",
+      "unicode_decimal": 59171
+    },
+    {
+      "icon_id": "42003449",
+      "name": "首页-工作台",
+      "font_class": "shouye-gongzuotai",
+      "unicode": "e724",
+      "unicode_decimal": 59172
+    },
+    {
+      "icon_id": "41257469",
+      "name": "结果svg",
+      "font_class": "jieguosvg",
+      "unicode": "e71a",
+      "unicode_decimal": 59162
+    },
+    {
+      "icon_id": "41210307",
+      "name": "调试",
+      "font_class": "tiaoshi",
+      "unicode": "e719",
+      "unicode_decimal": 59161
+    },
+    {
+      "icon_id": "41210326",
+      "name": "运行",
+      "font_class": "yunhang",
+      "unicode": "e718",
+      "unicode_decimal": 59160
+    },
+    {
+      "icon_id": "41210089",
+      "name": "进入实例",
+      "font_class": "jinrushili",
+      "unicode": "e717",
+      "unicode_decimal": 59159
+    },
+    {
+      "icon_id": "41209929",
+      "name": "日志",
+      "font_class": "rizhi",
+      "unicode": "e715",
+      "unicode_decimal": 59157
+    },
+    {
+      "icon_id": "41209930",
+      "name": "事件",
+      "font_class": "shijian",
+      "unicode": "e716",
+      "unicode_decimal": 59158
+    },
+    {
+      "icon_id": "40781246",
+      "name": "GPU",
+      "font_class": "GPU1",
+      "unicode": "e714",
+      "unicode_decimal": 59156
+    },
+    {
+      "icon_id": "40781251",
+      "name": "memory",
+      "font_class": "memory",
+      "unicode": "e713",
+      "unicode_decimal": 59155
+    },
+    {
+      "icon_id": "40779569",
+      "name": "bg_defaultsvg",
+      "font_class": "bg_defaultsvg2",
+      "unicode": "e670",
+      "unicode_decimal": 58992
+    },
+    {
+      "icon_id": "40779570",
+      "name": "btn_icon_addsvg",
+      "font_class": "btn_icon_addsvg2",
+      "unicode": "e6be",
+      "unicode_decimal": 59070
+    },
+    {
+      "icon_id": "40779571",
+      "name": "data_icon_add_norsvg",
+      "font_class": "data_icon_add_norsvg2",
+      "unicode": "e6c3",
+      "unicode_decimal": 59075
+    },
+    {
+      "icon_id": "40779572",
+      "name": "data_icon_atlas_norsvg",
+      "font_class": "data_icon_atlas_norsvg2",
+      "unicode": "e6e5",
+      "unicode_decimal": 59109
+    },
+    {
+      "icon_id": "40779574",
+      "name": "data_icon_characters_norsvg",
+      "font_class": "data_icon_characters_norsvg1",
+      "unicode": "e6e6",
+      "unicode_decimal": 59110
+    },
+    {
+      "icon_id": "40779575",
+      "name": "data_icon_picture_norsvg",
+      "font_class": "data_icon_picture_norsvg2",
+      "unicode": "e6e7",
+      "unicode_decimal": 59111
+    },
+    {
+      "icon_id": "40779577",
+      "name": "data_icon_delete_norsvg",
+      "font_class": "data_icon_delete_norsvg2",
+      "unicode": "e6e8",
+      "unicode_decimal": 59112
+    },
+    {
+      "icon_id": "40779578",
+      "name": "data_icon_refresh_norsvg",
+      "font_class": "data_icon_refresh_norsvg2",
+      "unicode": "e6e9",
+      "unicode_decimal": 59113
+    },
+    {
+      "icon_id": "40779579",
+      "name": "data_icon_synchronization_norsvg",
+      "font_class": "data_icon_synchronization_norsvg2",
+      "unicode": "e6ea",
+      "unicode_decimal": 59114
+    },
+    {
+      "icon_id": "40779580",
+      "name": "data_icon_picture_selectsvg",
+      "font_class": "data_icon_picture_selectsvg2",
+      "unicode": "e6eb",
+      "unicode_decimal": 59115
+    },
+    {
+      "icon_id": "40779581",
+      "name": "data_icon_plus_norsvg",
+      "font_class": "data_icon_plus_norsvg2",
+      "unicode": "e6ec",
+      "unicode_decimal": 59116
+    },
+    {
+      "icon_id": "40779582",
+      "name": "data_icon_workbench_norsvg",
+      "font_class": "data_icon_workbench_norsvg2",
+      "unicode": "e6ed",
+      "unicode_decimal": 59117
+    },
+    {
+      "icon_id": "40779583",
+      "name": "data_icon_upload_norsvg",
+      "font_class": "data_icon_upload_norsvg2",
+      "unicode": "e6ee",
+      "unicode_decimal": 59118
+    },
+    {
+      "icon_id": "40779584",
+      "name": "project_icon_file_norsvg",
+      "font_class": "project_icon_file_norsvg2",
+      "unicode": "e6ef",
+      "unicode_decimal": 59119
+    },
+    {
+      "icon_id": "40779585",
+      "name": "icon_more_norsvg",
+      "font_class": "icon_more_norsvg2",
+      "unicode": "e6f0",
+      "unicode_decimal": 59120
+    },
+    {
+      "icon_id": "40779586",
+      "name": "home_icon_panel_norsvg",
+      "font_class": "home_icon_panel_norsvg2",
+      "unicode": "e6f1",
+      "unicode_decimal": 59121
+    },
+    {
+      "icon_id": "40779587",
+      "name": "home_icon_data_norsvg",
+      "font_class": "home_icon_data_norsvg2",
+      "unicode": "e6f2",
+      "unicode_decimal": 59122
+    },
+    {
+      "icon_id": "40779588",
+      "name": "project_icon_more_norsvg",
+      "font_class": "project_icon_more_norsvg2",
+      "unicode": "e6f3",
+      "unicode_decimal": 59123
+    },
+    {
+      "icon_id": "40779589",
+      "name": "home_icon_operations_norsvg",
+      "font_class": "home_icon_operations_norsvg2",
+      "unicode": "e6f4",
+      "unicode_decimal": 59124
+    },
+    {
+      "icon_id": "40779590",
+      "name": "project_icon_prepare_selectsvg",
+      "font_class": "project_icon_prepare_selectsvg1",
+      "unicode": "e6f5",
+      "unicode_decimal": 59125
+    },
+    {
+      "icon_id": "40779591",
+      "name": "data_icon_workbench_selectsvg",
+      "font_class": "data_icon_workbench_selectsvg2",
+      "unicode": "e6f6",
+      "unicode_decimal": 59126
+    },
+    {
+      "icon_id": "40779592",
+      "name": "home_icon_data_selectsvg",
+      "font_class": "home_icon_data_selectsvg2",
+      "unicode": "e6f7",
+      "unicode_decimal": 59127
+    },
+    {
+      "icon_id": "40779593",
+      "name": "home_icon_operations_selectsvg",
+      "font_class": "home_icon_operations_selectsvg2",
+      "unicode": "e6f8",
+      "unicode_decimal": 59128
+    },
+    {
+      "icon_id": "40779594",
+      "name": "project_icon_train_norsvg",
+      "font_class": "project_icon_train_norsvg1",
+      "unicode": "e6f9",
+      "unicode_decimal": 59129
+    },
+    {
+      "icon_id": "40779595",
+      "name": "project_icon_picture_norsvg",
+      "font_class": "project_icon_picture_norsvg2",
+      "unicode": "e6fa",
+      "unicode_decimal": 59130
+    },
+    {
+      "icon_id": "40779596",
+      "name": "home_icon_arrow_selectsvg",
+      "font_class": "home_icon_arrow_selectsvg2",
+      "unicode": "e6fb",
+      "unicode_decimal": 59131
+    },
+    {
+      "icon_id": "40779597",
+      "name": "project_icon_develop_norsvg",
+      "font_class": "project_icon_develop_norsvg",
+      "unicode": "e6fc",
+      "unicode_decimal": 59132
+    },
+    {
+      "icon_id": "40779598",
+      "name": "project_icon_result_selectsvg",
+      "font_class": "project_icon_result_selectsvg2",
+      "unicode": "e6fd",
+      "unicode_decimal": 59133
+    },
+    {
+      "icon_id": "40779599",
+      "name": "project_icon_result_norsvg",
+      "font_class": "project_icon_result_norsvg2",
+      "unicode": "e6fe",
+      "unicode_decimal": 59134
+    },
+    {
+      "icon_id": "40779600",
+      "name": "project_icon_codefile_norsvg",
+      "font_class": "project_icon_codefile_norsvg2",
+      "unicode": "e6ff",
+      "unicode_decimal": 59135
+    },
+    {
+      "icon_id": "40779601",
+      "name": "home_icon_develop_norsvg",
+      "font_class": "home_icon_develop_norsvg2",
+      "unicode": "e700",
+      "unicode_decimal": 59136
+    },
+    {
+      "icon_id": "40779602",
+      "name": "project_icon_upload_norsvg",
+      "font_class": "project_icon_upload_norsvg2",
+      "unicode": "e701",
+      "unicode_decimal": 59137
+    },
+    {
+      "icon_id": "40779603",
+      "name": "home_icon_launch_norsvg",
+      "font_class": "home_icon_launch_norsvg2",
+      "unicode": "e702",
+      "unicode_decimal": 59138
+    },
+    {
+      "icon_id": "40779604",
+      "name": "project_icon_ipynb_norsvg",
+      "font_class": "project_icon_ipynb_norsvg2",
+      "unicode": "e703",
+      "unicode_decimal": 59139
+    },
+    {
+      "icon_id": "40779605",
+      "name": "home_icon_asset_norsvg",
+      "font_class": "home_icon_asset_norsvg2",
+      "unicode": "e704",
+      "unicode_decimal": 59140
+    },
+    {
+      "icon_id": "40779606",
+      "name": "project_icon_download_norsvg",
+      "font_class": "project_icon_download_norsvg2",
+      "unicode": "e705",
+      "unicode_decimal": 59141
+    },
+    {
+      "icon_id": "40779607",
+      "name": "project_icon_zip_norsvg",
+      "font_class": "project_icon_zip_norsvg2",
+      "unicode": "e706",
+      "unicode_decimal": 59142
+    },
+    {
+      "icon_id": "40779608",
+      "name": "home_icon_translatesvg",
+      "font_class": "home_icon_translatesvg2",
+      "unicode": "e707",
+      "unicode_decimal": 59143
+    },
+    {
+      "icon_id": "40779609",
+      "name": "home_icon_install_selectsvg",
+      "font_class": "home_icon_install_selectsvg2",
+      "unicode": "e708",
+      "unicode_decimal": 59144
+    },
+    {
+      "icon_id": "40779610",
+      "name": "project_icon_forecast _norsvg",
+      "font_class": "a-project_icon_forecast_norsvg2",
+      "unicode": "e709",
+      "unicode_decimal": 59145
+    },
+    {
+      "icon_id": "40779611",
+      "name": "project_icon_add_norsvg",
+      "font_class": "project_icon_add_norsvg2",
+      "unicode": "e70a",
+      "unicode_decimal": 59146
+    },
+    {
+      "icon_id": "40779612",
+      "name": "home_icon_dropdownsvg",
+      "font_class": "home_icon_dropdownsvg2",
+      "unicode": "e70b",
+      "unicode_decimal": 59147
+    },
+    {
+      "icon_id": "40779613",
+      "name": "home_icon_develop_selectsvg",
+      "font_class": "home_icon_develop_selectsvg2",
+      "unicode": "e70c",
+      "unicode_decimal": 59148
+    },
+    {
+      "icon_id": "40779614",
+      "name": "project_icon_train_selectsvg",
+      "font_class": "project_icon_train_selectsvg2",
+      "unicode": "e70d",
+      "unicode_decimal": 59149
+    },
+    {
+      "icon_id": "40779615",
+      "name": "project_icon_develop_selectsvg",
+      "font_class": "project_icon_develop_selectsvg2",
+      "unicode": "e70e",
+      "unicode_decimal": 59150
+    },
+    {
+      "icon_id": "40779616",
+      "name": "project_icon_prepare_norsvg",
+      "font_class": "project_icon_prepare_norsvg2",
+      "unicode": "e70f",
+      "unicode_decimal": 59151
+    },
+    {
+      "icon_id": "40779617",
+      "name": "home_icon_asset_selectsvg",
+      "font_class": "home_icon_asset_selectsvg2",
+      "unicode": "e710",
+      "unicode_decimal": 59152
+    },
+    {
+      "icon_id": "40779618",
+      "name": "home_icon_panel_selectsvg",
+      "font_class": "home_icon_panel_selectsvg2",
+      "unicode": "e711",
+      "unicode_decimal": 59153
+    },
+    {
+      "icon_id": "40779619",
+      "name": "home_icon_install_norsvg",
+      "font_class": "home_icon_install_norsvg2",
+      "unicode": "e712",
+      "unicode_decimal": 59154
+    },
+    {
+      "icon_id": "40371997",
+      "name": "更多",
+      "font_class": "icon_gengd",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "40370957",
+      "name": "data_icon_plus_norsvg",
+      "font_class": "data_icon_plus_norsvg1",
+      "unicode": "e6da",
+      "unicode_decimal": 59098
+    },
+    {
+      "icon_id": "40370963",
+      "name": "home_icon_asset_norsvg",
+      "font_class": "home_icon_asset_norsvg1",
+      "unicode": "e6db",
+      "unicode_decimal": 59099
+    },
+    {
+      "icon_id": "40370956",
+      "name": "data_icon_upload_norsvg",
+      "font_class": "data_icon_upload_norsvg1",
+      "unicode": "e6dc",
+      "unicode_decimal": 59100
+    },
+    {
+      "icon_id": "40370961",
+      "name": "home_icon_dropdownsvg",
+      "font_class": "home_icon_dropdownsvg1",
+      "unicode": "e6dd",
+      "unicode_decimal": 59101
+    },
+    {
+      "icon_id": "40370952",
+      "name": "data_icon_picture_selectsvg",
+      "font_class": "data_icon_picture_selectsvg1",
+      "unicode": "e6de",
+      "unicode_decimal": 59102
+    },
+    {
+      "icon_id": "40370964",
+      "name": "home_icon_panel_selectsvg",
+      "font_class": "home_icon_panel_selectsvg1",
+      "unicode": "e6df",
+      "unicode_decimal": 59103
+    },
+    {
+      "icon_id": "40370950",
+      "name": "data_icon_add_norsvg",
+      "font_class": "data_icon_add_norsvg1",
+      "unicode": "e6e0",
+      "unicode_decimal": 59104
+    },
+    {
+      "icon_id": "40370949",
+      "name": "data_icon_characters_selectsvg",
+      "font_class": "data_icon_characters_selectsvg1",
+      "unicode": "e6e1",
+      "unicode_decimal": 59105
+    },
+    {
+      "icon_id": "40370946",
+      "name": "btn_icon_addsvg",
+      "font_class": "btn_icon_addsvg1",
+      "unicode": "e6e2",
+      "unicode_decimal": 59106
+    },
+    {
+      "icon_id": "40370951",
+      "name": "data_icon_delete_norsvg",
+      "font_class": "data_icon_delete_norsvg1",
+      "unicode": "e6e3",
+      "unicode_decimal": 59107
+    },
+    {
+      "icon_id": "40370947",
+      "name": "data_icon_atlas_norsvg",
+      "font_class": "data_icon_atlas_norsvg1",
+      "unicode": "e6e4",
+      "unicode_decimal": 59108
+    },
+    {
+      "icon_id": "40370978",
+      "name": "project_icon_download_norsvg",
+      "font_class": "project_icon_download_norsvg1",
+      "unicode": "e6cb",
+      "unicode_decimal": 59083
+    },
+    {
+      "icon_id": "40370976",
+      "name": "project_icon_add_norsvg",
+      "font_class": "project_icon_add_norsvg1",
+      "unicode": "e6cc",
+      "unicode_decimal": 59084
+    },
+    {
+      "icon_id": "40370955",
+      "name": "bg_defaultsvg",
+      "font_class": "bg_defaultsvg1",
+      "unicode": "e6cd",
+      "unicode_decimal": 59085
+    },
+    {
+      "icon_id": "40370974",
+      "name": "project_icon_codefile_norsvg",
+      "font_class": "project_icon_codefile_norsvg1",
+      "unicode": "e6ce",
+      "unicode_decimal": 59086
+    },
+    {
+      "icon_id": "40370970",
+      "name": "home_icon_operations_norsvg",
+      "font_class": "home_icon_operations_norsvg1",
+      "unicode": "e6cf",
+      "unicode_decimal": 59087
+    },
+    {
+      "icon_id": "40370973",
+      "name": "home_icon_asset_selectsvg",
+      "font_class": "home_icon_asset_selectsvg1",
+      "unicode": "e6d0",
+      "unicode_decimal": 59088
+    },
+    {
+      "icon_id": "40370966",
+      "name": "home_icon_arrow_selectsvg",
+      "font_class": "home_icon_arrow_selectsvg1",
+      "unicode": "e6d1",
+      "unicode_decimal": 59089
+    },
+    {
+      "icon_id": "40370975",
+      "name": "home_icon_develop_norsvg",
+      "font_class": "home_icon_develop_norsvg1",
+      "unicode": "e6d2",
+      "unicode_decimal": 59090
+    },
+    {
+      "icon_id": "40370972",
+      "name": "project_icon_develop_norsvg",
+      "font_class": "project_icon_develop_norsvg1",
+      "unicode": "e6d3",
+      "unicode_decimal": 59091
+    },
+    {
+      "icon_id": "40370965",
+      "name": "home_icon_develop_selectsvg",
+      "font_class": "home_icon_develop_selectsvg1",
+      "unicode": "e6d4",
+      "unicode_decimal": 59092
+    },
+    {
+      "icon_id": "40370969",
+      "name": "home_icon_translatesvg",
+      "font_class": "home_icon_translatesvg1",
+      "unicode": "e6d5",
+      "unicode_decimal": 59093
+    },
+    {
+      "icon_id": "40370962",
+      "name": "home_icon_launch_norsvg",
+      "font_class": "home_icon_launch_norsvg1",
+      "unicode": "e6d6",
+      "unicode_decimal": 59094
+    },
+    {
+      "icon_id": "40370960",
+      "name": "data_icon_refresh_norsvg",
+      "font_class": "data_icon_refresh_norsvg1",
+      "unicode": "e6d7",
+      "unicode_decimal": 59095
+    },
+    {
+      "icon_id": "40370959",
+      "name": "home_icon_data_norsvg",
+      "font_class": "home_icon_data_norsvg1",
+      "unicode": "e6d8",
+      "unicode_decimal": 59096
+    },
+    {
+      "icon_id": "40370953",
+      "name": "data_icon_workbench_selectsvg",
+      "font_class": "data_icon_workbench_selectsvg1",
+      "unicode": "e6d9",
+      "unicode_decimal": 59097
+    },
+    {
+      "icon_id": "40370990",
+      "name": "project_icon_prepare_norsvg",
+      "font_class": "project_icon_prepare_norsvg1",
+      "unicode": "e6bb",
+      "unicode_decimal": 59067
+    },
+    {
+      "icon_id": "40370988",
+      "name": "project_icon_forecast _norsvg",
+      "font_class": "a-project_icon_forecast_norsvg1",
+      "unicode": "e6bc",
+      "unicode_decimal": 59068
+    },
+    {
+      "icon_id": "40370989",
+      "name": "project_icon_train_selectsvg",
+      "font_class": "project_icon_train_selectsvg1",
+      "unicode": "e6bd",
+      "unicode_decimal": 59069
+    },
+    {
+      "icon_id": "40370987",
+      "name": "project_icon_develop_selectsvg",
+      "font_class": "project_icon_develop_selectsvg1",
+      "unicode": "e6bf",
+      "unicode_decimal": 59071
+    },
+    {
+      "icon_id": "40370979",
+      "name": "icon_more_norsvg",
+      "font_class": "icon_more_norsvg1",
+      "unicode": "e6c0",
+      "unicode_decimal": 59072
+    },
+    {
+      "icon_id": "40370971",
+      "name": "home_icon_data_selectsvg",
+      "font_class": "home_icon_data_selectsvg1",
+      "unicode": "e6c1",
+      "unicode_decimal": 59073
+    },
+    {
+      "icon_id": "40370958",
+      "name": "data_icon_workbench_norsvg",
+      "font_class": "data_icon_workbench_norsvg1",
+      "unicode": "e6c2",
+      "unicode_decimal": 59074
+    },
+    {
+      "icon_id": "40370983",
+      "name": "home_icon_panel_norsvg",
+      "font_class": "home_icon_panel_norsvg1",
+      "unicode": "e6c4",
+      "unicode_decimal": 59076
+    },
+    {
+      "icon_id": "40370984",
+      "name": "project_icon_picture_norsvg",
+      "font_class": "project_icon_picture_norsvg1",
+      "unicode": "e6c5",
+      "unicode_decimal": 59077
+    },
+    {
+      "icon_id": "40370982",
+      "name": "project_icon_result_selectsvg",
+      "font_class": "project_icon_result_selectsvg1",
+      "unicode": "e6c6",
+      "unicode_decimal": 59078
+    },
+    {
+      "icon_id": "40370977",
+      "name": "home_icon_install_selectsvg",
+      "font_class": "home_icon_install_selectsvg1",
+      "unicode": "e6c7",
+      "unicode_decimal": 59079
+    },
+    {
+      "icon_id": "40370981",
+      "name": "project_icon_file_norsvg",
+      "font_class": "project_icon_file_norsvg1",
+      "unicode": "e6c8",
+      "unicode_decimal": 59080
+    },
+    {
+      "icon_id": "40370980",
+      "name": "project_icon_zip_norsvg",
+      "font_class": "project_icon_zip_norsvg1",
+      "unicode": "e6c9",
+      "unicode_decimal": 59081
+    },
+    {
+      "icon_id": "40370967",
+      "name": "data_icon_atlas_selectsvg",
+      "font_class": "data_icon_atlas_selectsvg1",
+      "unicode": "e6ca",
+      "unicode_decimal": 59082
+    },
+    {
+      "icon_id": "40370996",
+      "name": "project_icon_result_norsvg",
+      "font_class": "project_icon_result_norsvg1",
+      "unicode": "e6b3",
+      "unicode_decimal": 59059
+    },
+    {
+      "icon_id": "40370995",
+      "name": "project_icon_upload_norsvg",
+      "font_class": "project_icon_upload_norsvg1",
+      "unicode": "e6b4",
+      "unicode_decimal": 59060
+    },
+    {
+      "icon_id": "40370994",
+      "name": "project_icon_more_norsvg",
+      "font_class": "project_icon_more_norsvg1",
+      "unicode": "e6b5",
+      "unicode_decimal": 59061
+    },
+    {
+      "icon_id": "40370993",
+      "name": "home_icon_operations_selectsvg",
+      "font_class": "home_icon_operations_selectsvg1",
+      "unicode": "e6b6",
+      "unicode_decimal": 59062
+    },
+    {
+      "icon_id": "40370992",
+      "name": "project_icon_ipynb_norsvg",
+      "font_class": "project_icon_ipynb_norsvg1",
+      "unicode": "e6b7",
+      "unicode_decimal": 59063
+    },
+    {
+      "icon_id": "40370991",
+      "name": "home_icon_install_norsvg",
+      "font_class": "home_icon_install_norsvg1",
+      "unicode": "e6b8",
+      "unicode_decimal": 59064
+    },
+    {
+      "icon_id": "40370968",
+      "name": "data_icon_synchronization_norsvg",
+      "font_class": "data_icon_synchronization_norsvg1",
+      "unicode": "e6b9",
+      "unicode_decimal": 59065
+    },
+    {
+      "icon_id": "40370954",
+      "name": "data_icon_picture_norsvg",
+      "font_class": "data_icon_picture_norsvg1",
+      "unicode": "e6ba",
+      "unicode_decimal": 59066
+    },
+    {
+      "icon_id": "40370801",
+      "name": "bg_defaultsvg",
+      "font_class": "bg_defaultsvg",
+      "unicode": "e659",
+      "unicode_decimal": 58969
+    },
+    {
+      "icon_id": "40370802",
+      "name": "data_icon_atlas_norsvg",
+      "font_class": "data_icon_atlas_norsvg",
+      "unicode": "e65a",
+      "unicode_decimal": 58970
+    },
+    {
+      "icon_id": "40370804",
+      "name": "data_icon_add_norsvg",
+      "font_class": "data_icon_add_norsvg",
+      "unicode": "e65c",
+      "unicode_decimal": 58972
+    },
+    {
+      "icon_id": "40370805",
+      "name": "btn_icon_addsvg",
+      "font_class": "btn_icon_addsvg",
+      "unicode": "e65d",
+      "unicode_decimal": 58973
+    },
+    {
+      "icon_id": "40370806",
+      "name": "data_icon_synchronization_norsvg",
+      "font_class": "data_icon_synchronization_norsvg",
+      "unicode": "e65e",
+      "unicode_decimal": 58974
+    },
+    {
+      "icon_id": "40370807",
+      "name": "data_icon_plus_norsvg",
+      "font_class": "data_icon_plus_norsvg",
+      "unicode": "e65f",
+      "unicode_decimal": 58975
+    },
+    {
+      "icon_id": "40370808",
+      "name": "data_icon_picture_norsvg",
+      "font_class": "data_icon_picture_norsvg",
+      "unicode": "e660",
+      "unicode_decimal": 58976
+    },
+    {
+      "icon_id": "40370809",
+      "name": "data_icon_characters_selectsvg",
+      "font_class": "data_icon_characters_selectsvg",
+      "unicode": "e661",
+      "unicode_decimal": 58977
+    },
+    {
+      "icon_id": "40370810",
+      "name": "data_icon_characters_norsvg",
+      "font_class": "data_icon_characters_norsvg",
+      "unicode": "e662",
+      "unicode_decimal": 58978
+    },
+    {
+      "icon_id": "40370811",
+      "name": "data_icon_picture_selectsvg",
+      "font_class": "data_icon_picture_selectsvg",
+      "unicode": "e663",
+      "unicode_decimal": 58979
+    },
+    {
+      "icon_id": "40370812",
+      "name": "data_icon_delete_norsvg",
+      "font_class": "data_icon_delete_norsvg",
+      "unicode": "e664",
+      "unicode_decimal": 58980
+    },
+    {
+      "icon_id": "40370813",
+      "name": "data_icon_refresh_norsvg",
+      "font_class": "data_icon_refresh_norsvg",
+      "unicode": "e665",
+      "unicode_decimal": 58981
+    },
+    {
+      "icon_id": "40370814",
+      "name": "project_icon_result_norsvg",
+      "font_class": "project_icon_result_norsvg",
+      "unicode": "e666",
+      "unicode_decimal": 58982
+    },
+    {
+      "icon_id": "40370815",
+      "name": "home_icon_dropdownsvg",
+      "font_class": "home_icon_dropdownsvg",
+      "unicode": "e667",
+      "unicode_decimal": 58983
+    },
+    {
+      "icon_id": "40370816",
+      "name": "home_icon_operations_norsvg",
+      "font_class": "home_icon_operations_norsvg",
+      "unicode": "e668",
+      "unicode_decimal": 58984
+    },
+    {
+      "icon_id": "40370817",
+      "name": "project_icon_zip_norsvg",
+      "font_class": "project_icon_zip_norsvg",
+      "unicode": "e669",
+      "unicode_decimal": 58985
+    },
+    {
+      "icon_id": "40370818",
+      "name": "project_icon_train_selectsvg",
+      "font_class": "project_icon_train_selectsvg",
+      "unicode": "e66a",
+      "unicode_decimal": 58986
+    },
+    {
+      "icon_id": "40370819",
+      "name": "icon_more_norsvg",
+      "font_class": "icon_more_norsvg",
+      "unicode": "e66b",
+      "unicode_decimal": 58987
+    },
+    {
+      "icon_id": "40370820",
+      "name": "home_icon_panel_norsvg",
+      "font_class": "home_icon_panel_norsvg",
+      "unicode": "e66c",
+      "unicode_decimal": 58988
+    },
+    {
+      "icon_id": "40370821",
+      "name": "home_icon_develop_selectsvg",
+      "font_class": "home_icon_develop_selectsvg",
+      "unicode": "e66d",
+      "unicode_decimal": 58989
+    },
+    {
+      "icon_id": "40370822",
+      "name": "data_icon_upload_norsvg",
+      "font_class": "data_icon_upload_norsvg",
+      "unicode": "e66e",
+      "unicode_decimal": 58990
+    },
+    {
+      "icon_id": "40370823",
+      "name": "data_icon_workbench_norsvg",
+      "font_class": "data_icon_workbench_norsvg",
+      "unicode": "e66f",
+      "unicode_decimal": 58991
+    },
+    {
+      "icon_id": "40370825",
+      "name": "project_icon_file_norsvg",
+      "font_class": "project_icon_file_norsvg",
+      "unicode": "e671",
+      "unicode_decimal": 58993
+    },
+    {
+      "icon_id": "40370826",
+      "name": "home_icon_launch_norsvg",
+      "font_class": "home_icon_launch_norsvg",
+      "unicode": "e699",
+      "unicode_decimal": 59033
+    },
+    {
+      "icon_id": "40370827",
+      "name": "project_icon_download_norsvg",
+      "font_class": "project_icon_download_norsvg",
+      "unicode": "e69a",
+      "unicode_decimal": 59034
+    },
+    {
+      "icon_id": "40370828",
+      "name": "home_icon_translatesvg",
+      "font_class": "home_icon_translatesvg",
+      "unicode": "e69b",
+      "unicode_decimal": 59035
+    },
+    {
+      "icon_id": "40370829",
+      "name": "home_icon_asset_norsvg",
+      "font_class": "home_icon_asset_norsvg",
+      "unicode": "e69c",
+      "unicode_decimal": 59036
+    },
+    {
+      "icon_id": "40370830",
+      "name": "data_icon_workbench_selectsvg",
+      "font_class": "data_icon_workbench_selectsvg",
+      "unicode": "e69d",
+      "unicode_decimal": 59037
+    },
+    {
+      "icon_id": "40370831",
+      "name": "project_icon_more_norsvg",
+      "font_class": "project_icon_more_norsvg",
+      "unicode": "e69e",
+      "unicode_decimal": 59038
+    },
+    {
+      "icon_id": "40370832",
+      "name": "project_icon_picture_norsvg",
+      "font_class": "project_icon_picture_norsvg",
+      "unicode": "e69f",
+      "unicode_decimal": 59039
+    },
+    {
+      "icon_id": "40370833",
+      "name": "project_icon_codefile_norsvg",
+      "font_class": "project_icon_codefile_norsvg",
+      "unicode": "e6a0",
+      "unicode_decimal": 59040
+    },
+    {
+      "icon_id": "40370834",
+      "name": "project_icon_result_selectsvg",
+      "font_class": "project_icon_result_selectsvg",
+      "unicode": "e6a1",
+      "unicode_decimal": 59041
+    },
+    {
+      "icon_id": "40370835",
+      "name": "home_icon_install_selectsvg",
+      "font_class": "home_icon_install_selectsvg",
+      "unicode": "e6a2",
+      "unicode_decimal": 59042
+    },
+    {
+      "icon_id": "40370836",
+      "name": "project_icon_ipynb_norsvg",
+      "font_class": "project_icon_ipynb_norsvg",
+      "unicode": "e6a3",
+      "unicode_decimal": 59043
+    },
+    {
+      "icon_id": "40370837",
+      "name": "home_icon_install_norsvg",
+      "font_class": "home_icon_install_norsvg",
+      "unicode": "e6a4",
+      "unicode_decimal": 59044
+    },
+    {
+      "icon_id": "40370838",
+      "name": "project_icon_upload_norsvg",
+      "font_class": "project_icon_upload_norsvg",
+      "unicode": "e6a5",
+      "unicode_decimal": 59045
+    },
+    {
+      "icon_id": "40370839",
+      "name": "project_icon_train_norsvg",
+      "font_class": "project_icon_train_norsvg",
+      "unicode": "e6a6",
+      "unicode_decimal": 59046
+    },
+    {
+      "icon_id": "40370840",
+      "name": "project_icon_prepare_selectsvg",
+      "font_class": "project_icon_prepare_selectsvg",
+      "unicode": "e6a7",
+      "unicode_decimal": 59047
+    },
+    {
+      "icon_id": "40370841",
+      "name": "home_icon_develop_norsvg",
+      "font_class": "home_icon_develop_norsvg",
+      "unicode": "e6a8",
+      "unicode_decimal": 59048
+    },
+    {
+      "icon_id": "40370842",
+      "name": "home_icon_operations_selectsvg",
+      "font_class": "home_icon_operations_selectsvg",
+      "unicode": "e6a9",
+      "unicode_decimal": 59049
+    },
+    {
+      "icon_id": "40370843",
+      "name": "home_icon_arrow_selectsvg",
+      "font_class": "home_icon_arrow_selectsvg",
+      "unicode": "e6aa",
+      "unicode_decimal": 59050
+    },
+    {
+      "icon_id": "40370844",
+      "name": "project_icon_forecast _norsvg",
+      "font_class": "a-project_icon_forecast_norsvg",
+      "unicode": "e6ab",
+      "unicode_decimal": 59051
+    },
+    {
+      "icon_id": "40370845",
+      "name": "project_icon_add_norsvg",
+      "font_class": "project_icon_add_norsvg",
+      "unicode": "e6ac",
+      "unicode_decimal": 59052
+    },
+    {
+      "icon_id": "40370846",
+      "name": "home_icon_data_norsvg",
+      "font_class": "home_icon_data_norsvg",
+      "unicode": "e6ad",
+      "unicode_decimal": 59053
+    },
+    {
+      "icon_id": "40370847",
+      "name": "home_icon_panel_selectsvg",
+      "font_class": "home_icon_panel_selectsvg",
+      "unicode": "e6ae",
+      "unicode_decimal": 59054
+    },
+    {
+      "icon_id": "40370848",
+      "name": "home_icon_asset_selectsvg",
+      "font_class": "home_icon_asset_selectsvg",
+      "unicode": "e6af",
+      "unicode_decimal": 59055
+    },
+    {
+      "icon_id": "40370849",
+      "name": "home_icon_data_selectsvg",
+      "font_class": "home_icon_data_selectsvg",
+      "unicode": "e6b0",
+      "unicode_decimal": 59056
+    },
+    {
+      "icon_id": "40370850",
+      "name": "project_icon_develop_selectsvg",
+      "font_class": "project_icon_develop_selectsvg",
+      "unicode": "e6b1",
+      "unicode_decimal": 59057
+    },
+    {
+      "icon_id": "40370851",
+      "name": "project_icon_prepare_norsvg",
+      "font_class": "project_icon_prepare_norsvg",
+      "unicode": "e6b2",
+      "unicode_decimal": 59058
+    },
+    {
+      "icon_id": "29735907",
+      "name": "Menu",
+      "font_class": "Menu",
+      "unicode": "e698",
+      "unicode_decimal": 59032
+    },
+    {
+      "icon_id": "29466334",
+      "name": "eye-slash",
+      "font_class": "eye-slash",
+      "unicode": "e697",
+      "unicode_decimal": 59031
+    },
+    {
+      "icon_id": "29466285",
+      "name": "eye",
+      "font_class": "eye",
+      "unicode": "e696",
+      "unicode_decimal": 59030
+    },
+    {
+      "icon_id": "29378116",
+      "name": "欢迎页_无菜单权限",
+      "font_class": "quanxian",
+      "unicode": "e692",
+      "unicode_decimal": 59026
+    },
+    {
+      "icon_id": "29378117",
+      "name": "欢迎页_项目组",
+      "font_class": "xiangmuzu",
+      "unicode": "e693",
+      "unicode_decimal": 59027
+    },
+    {
+      "icon_id": "29378119",
+      "name": "欢迎页_租户",
+      "font_class": "yonghujinyongbeifen",
+      "unicode": "e694",
+      "unicode_decimal": 59028
+    },
+    {
+      "icon_id": "29378120",
+      "name": "欢迎页_用户禁用",
+      "font_class": "yonghujinyong",
+      "unicode": "e695",
+      "unicode_decimal": 59029
+    },
+    {
+      "icon_id": "29378088",
+      "name": "算法模板",
+      "font_class": "suanfamoban",
+      "unicode": "e691",
+      "unicode_decimal": 59025
+    },
+    {
+      "icon_id": "29322453",
+      "name": "系统管理",
+      "font_class": "xitongguanli",
+      "unicode": "e690",
+      "unicode_decimal": 59024
+    },
+    {
+      "icon_id": "28969258",
+      "name": "模型镜像",
+      "font_class": "moxingjingxiang",
+      "unicode": "e68f",
+      "unicode_decimal": 59023
+    },
+    {
+      "icon_id": "28698227",
+      "name": "模型服务",
+      "font_class": "moxingfuwu1",
+      "unicode": "e68d",
+      "unicode_decimal": 59021
+    },
+    {
+      "icon_id": "28698243",
+      "name": "Video",
+      "font_class": "Video",
+      "unicode": "e68e",
+      "unicode_decimal": 59022
+    },
+    {
+      "icon_id": "28588682",
+      "name": "组件管理",
+      "font_class": "zujianguanli",
+      "unicode": "e68c",
+      "unicode_decimal": 59020
+    },
+    {
+      "icon_id": "28417429",
+      "name": "训练节点",
+      "font_class": "xunlian",
+      "unicode": "e68a",
+      "unicode_decimal": 59018
+    },
+    {
+      "icon_id": "28416797",
+      "name": "验证节点",
+      "font_class": "yanzheng",
+      "unicode": "e68b",
+      "unicode_decimal": 59019
+    },
+    {
+      "icon_id": "28416781",
+      "name": "数据节点",
+      "font_class": "shuju1",
+      "unicode": "e689",
+      "unicode_decimal": 59017
+    },
+    {
+      "icon_id": "28184865",
+      "name": "租户监控",
+      "font_class": "zuhujiankong",
+      "unicode": "e686",
+      "unicode_decimal": 59014
+    },
+    {
+      "icon_id": "28184866",
+      "name": "资源任务管理",
+      "font_class": "ziyuanrenwuguanli",
+      "unicode": "e687",
+      "unicode_decimal": 59015
+    },
+    {
+      "icon_id": "28184867",
+      "name": "审计日志",
+      "font_class": "shenjirizhi",
+      "unicode": "e688",
+      "unicode_decimal": 59016
+    },
+    {
+      "icon_id": "28184849",
+      "name": "Done",
+      "font_class": "Done",
+      "unicode": "e683",
+      "unicode_decimal": 59011
+    },
+    {
+      "icon_id": "28184850",
+      "name": "Batch",
+      "font_class": "Batch",
+      "unicode": "e684",
+      "unicode_decimal": 59012
+    },
+    {
+      "icon_id": "28184851",
+      "name": "Synk",
+      "font_class": "Synk",
+      "unicode": "e685",
+      "unicode_decimal": 59013
+    },
+    {
+      "icon_id": "27894875",
+      "name": "Upload",
+      "font_class": "Upload",
+      "unicode": "e682",
+      "unicode_decimal": 59010
+    },
+    {
+      "icon_id": "27875792",
+      "name": "Dot",
+      "font_class": "Dot-01",
+      "unicode": "e681",
+      "unicode_decimal": 59009
+    },
+    {
+      "icon_id": "27652918",
+      "name": "Info",
+      "font_class": "Info",
+      "unicode": "e677",
+      "unicode_decimal": 58999
+    },
+    {
+      "icon_id": "27652919",
+      "name": "Large view",
+      "font_class": "a-Largeview",
+      "unicode": "e678",
+      "unicode_decimal": 59000
+    },
+    {
+      "icon_id": "27652920",
+      "name": "Close-circle",
+      "font_class": "Close-circle",
+      "unicode": "e679",
+      "unicode_decimal": 59001
+    },
+    {
+      "icon_id": "27652921",
+      "name": "Drag",
+      "font_class": "Drag",
+      "unicode": "e67a",
+      "unicode_decimal": 59002
+    },
+    {
+      "icon_id": "27652922",
+      "name": "File-code",
+      "font_class": "File-code",
+      "unicode": "e67b",
+      "unicode_decimal": 59003
+    },
+    {
+      "icon_id": "27652923",
+      "name": "Check-circle",
+      "font_class": "Check-circle",
+      "unicode": "e67c",
+      "unicode_decimal": 59004
+    },
+    {
+      "icon_id": "27652924",
+      "name": "Tag",
+      "font_class": "Tag",
+      "unicode": "e67d",
+      "unicode_decimal": 59005
+    },
+    {
+      "icon_id": "27652925",
+      "name": "Right-circle",
+      "font_class": "Right-circle",
+      "unicode": "e67e",
+      "unicode_decimal": 59006
+    },
+    {
+      "icon_id": "27652926",
+      "name": "plane",
+      "font_class": "plane",
+      "unicode": "e67f",
+      "unicode_decimal": 59007
+    },
+    {
+      "icon_id": "27652927",
+      "name": "规格配置",
+      "font_class": "guigepeizhi",
+      "unicode": "e680",
+      "unicode_decimal": 59008
+    },
+    {
+      "icon_id": "27652913",
+      "name": "成员",
+      "font_class": "chengyuan",
+      "unicode": "e672",
+      "unicode_decimal": 58994
+    },
+    {
+      "icon_id": "27652914",
+      "name": "角色",
+      "font_class": "jiaose",
+      "unicode": "e673",
+      "unicode_decimal": 58995
+    },
+    {
+      "icon_id": "27652915",
+      "name": "算法节点",
+      "font_class": "suanfajiedian",
+      "unicode": "e674",
+      "unicode_decimal": 58996
+    },
+    {
+      "icon_id": "27652916",
+      "name": "Close",
+      "font_class": "Close",
+      "unicode": "e675",
+      "unicode_decimal": 58997
+    },
+    {
+      "icon_id": "27652917",
+      "name": "Edit",
+      "font_class": "Edit",
+      "unicode": "e676",
+      "unicode_decimal": 58998
+    },
+    {
+      "icon_id": "27124298",
+      "name": "indent",
+      "font_class": "indent",
+      "unicode": "e63f",
+      "unicode_decimal": 58943
+    },
+    {
+      "icon_id": "27124299",
+      "name": "outdent",
+      "font_class": "outdent",
+      "unicode": "e640",
+      "unicode_decimal": 58944
+    },
+    {
+      "icon_id": "27103211",
+      "name": "导入",
+      "font_class": "daoru",
+      "unicode": "e63d",
+      "unicode_decimal": 58941
+    },
+    {
+      "icon_id": "27101269",
+      "name": "同步工作台",
+      "font_class": "tongbugongzuotai",
+      "unicode": "e63c",
+      "unicode_decimal": 58940
+    },
+    {
+      "icon_id": "27101271",
+      "name": "发布",
+      "font_class": "fabu",
+      "unicode": "e63e",
+      "unicode_decimal": 58942
+    },
+    {
+      "icon_id": "27100742",
+      "name": "标注任务",
+      "font_class": "biaozhurenwu",
+      "unicode": "e639",
+      "unicode_decimal": 58937
+    },
+    {
+      "icon_id": "27100743",
+      "name": "工作台",
+      "font_class": "gongzuotai",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "27100744",
+      "name": "协作任务",
+      "font_class": "xiezuorenwu",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    },
+    {
+      "icon_id": "27095167",
+      "name": "File-TXT",
+      "font_class": "File-TXT",
+      "unicode": "e637",
+      "unicode_decimal": 58935
+    },
+    {
+      "icon_id": "27095168",
+      "name": "Link",
+      "font_class": "Link",
+      "unicode": "e638",
+      "unicode_decimal": 58936
+    },
+    {
+      "icon_id": "27095162",
+      "name": "Delete",
+      "font_class": "Delete",
+      "unicode": "e632",
+      "unicode_decimal": 58930
+    },
+    {
+      "icon_id": "27095163",
+      "name": "File-mp4",
+      "font_class": "File-mp4",
+      "unicode": "e633",
+      "unicode_decimal": 58931
+    },
+    {
+      "icon_id": "27095164",
+      "name": "File-search",
+      "font_class": "File-search",
+      "unicode": "e634",
+      "unicode_decimal": 58932
+    },
+    {
+      "icon_id": "27095165",
+      "name": "File-CSV",
+      "font_class": "File-CSV",
+      "unicode": "e635",
+      "unicode_decimal": 58933
+    },
+    {
+      "icon_id": "27095166",
+      "name": "File",
+      "font_class": "File",
+      "unicode": "e636",
+      "unicode_decimal": 58934
+    },
+    {
+      "icon_id": "27095117",
+      "name": "租户",
+      "font_class": "zuhu",
+      "unicode": "e630",
+      "unicode_decimal": 58928
+    },
+    {
+      "icon_id": "27095118",
+      "name": "GPU",
+      "font_class": "GPU",
+      "unicode": "e631",
+      "unicode_decimal": 58929
+    },
+    {
+      "icon_id": "27095099",
+      "name": "标签组",
+      "font_class": "biaoqianzu",
+      "unicode": "e61e",
+      "unicode_decimal": 58910
+    },
+    {
+      "icon_id": "27095100",
+      "name": "个人",
+      "font_class": "geren",
+      "unicode": "e61f",
+      "unicode_decimal": 58911
+    },
+    {
+      "icon_id": "27095101",
+      "name": "集群",
+      "font_class": "jiqun",
+      "unicode": "e620",
+      "unicode_decimal": 58912
+    },
+    {
+      "icon_id": "27095102",
+      "name": "工作区",
+      "font_class": "gongzuoqu",
+      "unicode": "e621",
+      "unicode_decimal": 58913
+    },
+    {
+      "icon_id": "27095103",
+      "name": "监控看板",
+      "font_class": "jiankongkanban",
+      "unicode": "e622",
+      "unicode_decimal": 58914
+    },
+    {
+      "icon_id": "27095104",
+      "name": "节点",
+      "font_class": "jiedian",
+      "unicode": "e623",
+      "unicode_decimal": 58915
+    },
+    {
+      "icon_id": "27095105",
+      "name": "模型仓库",
+      "font_class": "moxingcangku",
+      "unicode": "e624",
+      "unicode_decimal": 58916
+    },
+    {
+      "icon_id": "27095106",
+      "name": "模型开发",
+      "font_class": "moxingkaifa",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "27095107",
+      "name": "模型服务",
+      "font_class": "moxingfuwu",
+      "unicode": "e626",
+      "unicode_decimal": 58918
+    },
+    {
+      "icon_id": "27095108",
+      "name": "模型压缩",
+      "font_class": "moxingyasuo",
+      "unicode": "e627",
+      "unicode_decimal": 58919
+    },
+    {
+      "icon_id": "27095109",
+      "name": "数据",
+      "font_class": "shuju",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "27095110",
+      "name": "模型训练",
+      "font_class": "moxingxunlian",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "27095111",
+      "name": "数据标注",
+      "font_class": "shujubiaozhu",
+      "unicode": "e62a",
+      "unicode_decimal": 58922
+    },
+    {
+      "icon_id": "27095112",
+      "name": "文件管理",
+      "font_class": "wenjianguanli",
+      "unicode": "e62b",
+      "unicode_decimal": 58923
+    },
+    {
+      "icon_id": "27095113",
+      "name": "算法",
+      "font_class": "suanfa",
+      "unicode": "e62c",
+      "unicode_decimal": 58924
+    },
+    {
+      "icon_id": "27095114",
+      "name": "数据集",
+      "font_class": "shujuji",
+      "unicode": "e62d",
+      "unicode_decimal": 58925
+    },
+    {
+      "icon_id": "27095115",
+      "name": "系统",
+      "font_class": "xitong",
+      "unicode": "e62e",
+      "unicode_decimal": 58926
+    },
+    {
+      "icon_id": "27095116",
+      "name": "用户",
+      "font_class": "yonghu",
+      "unicode": "e62f",
+      "unicode_decimal": 58927
+    },
+    {
+      "icon_id": "27095004",
+      "name": "版本",
+      "font_class": "banben",
+      "unicode": "e61d",
+      "unicode_decimal": 58909
+    }
+  ]
+}

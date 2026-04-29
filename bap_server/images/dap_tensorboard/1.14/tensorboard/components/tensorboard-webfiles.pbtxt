@@ -1,0 +1,11 @@
+label: "//tensorboard/components:tensorboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/analytics.html"
+  path: "tensorboard/components/analytics.html"
+  webpath: "/analytics.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tensorboard.html"
+  path: "tensorboard/components/tensorboard.html"
+  webpath: "/tensorboard.html"
+}

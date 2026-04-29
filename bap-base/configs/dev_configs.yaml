@@ -1,0 +1,17 @@
+hashids:
+  length: 12
+  secret: 6ab6122836cfef95f8db
+language:
+  local: zh-cn
+mail:
+  host: smtp.163.com
+  pass: ""
+  port: 465
+  to: ""
+  user: ""
+mysql:
+  base:
+    connmaxlifetime: 60
+    maxidleconn: 30
+    maxopenconn: 10
+  writeDSN: root:dangerous@tcp(ip:port)/core?charset=utf8&parseTime=True&loc=Local

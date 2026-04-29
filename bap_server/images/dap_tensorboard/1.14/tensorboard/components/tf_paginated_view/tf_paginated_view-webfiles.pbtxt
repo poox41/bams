@@ -1,0 +1,31 @@
+label: "//tensorboard/components/tf_paginated_view:tf_paginated_view"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_paginated_view/paginatedViewStore.ts"
+  path: "tensorboard/components/tf_paginated_view/paginatedViewStore.ts"
+  webpath: "/tf-paginated-view/paginatedViewStore.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_paginated_view/paginatedViewStore.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_paginated_view/paginatedViewStore.js"
+  webpath: "/tf-paginated-view/paginatedViewStore.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_paginated_view/paginatedViewStore.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_paginated_view/paginatedViewStore.d.ts"
+  webpath: "/tf-paginated-view/paginatedViewStore.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_paginated_view/tf-paginated-view.html"
+  path: "tensorboard/components/tf_paginated_view/tf-paginated-view.html"
+  webpath: "/tf-paginated-view/tf-paginated-view.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_paginated_view/tf-paginated-view2.html"
+  path: "tensorboard/components/tf_paginated_view/tf-paginated-view2.html"
+  webpath: "/tf-paginated-view/tf-paginated-view2.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_paginated_view/tf-paginated-view-store.html"
+  path: "tensorboard/components/tf_paginated_view/tf-paginated-view-store.html"
+  webpath: "/tf-paginated-view/tf-paginated-view-store.html"
+}

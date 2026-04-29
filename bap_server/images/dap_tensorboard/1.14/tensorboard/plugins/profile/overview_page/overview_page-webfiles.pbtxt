@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/profile/overview_page:overview_page"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/overview_page/overview-page.html"
+  path: "tensorboard/plugins/profile/overview_page/overview-page.html"
+  webpath: "/tf-overview-page/overview-page.html"
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="58px" height="58px" viewBox="0 0 58 58" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.5 (67469) - http://www.bohemiancoding.com/sketch -->
+    <title></title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M24.9999429,0 C11.1928677,0 0,11.1928677 0,25 C0,38.8071323 11.1928677,50 24.9999429,50 C38.8071323,50 50,38.8071323 50,25 C50,11.1928677 38.8071323,0 24.9999429,0 Z" id="path-1"></path>
+        <filter x="-12.0%" y="-12.0%" width="124.0%" height="124.0%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.309803922   0 0 0 0 0.490196078   0 0 0 0 0.996078431  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="查看工作台概览" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="1.-查看工作台概览" transform="translate(-53.000000, -184.000000)" fill-rule="nonzero">
+            <g id="Group-5" transform="translate(57.000000, 188.000000)">
+                <g id="Group-3">
+                    <g id="Shape-Copy">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use fill="#18B073" xlink:href="#path-1"></use>
+                    </g>
+                    <g id="Group-2" transform="translate(10.000000, 10.000000)" fill="#FFFFFF">
+                        <polygon id="Path" points="15.0001142 29.9098762 0.957111827 20.2957167 2.60466302 18.5860012 15.0001141 26.7589102 27.3734738 18.5495248 29.0428881 20.2957167"></polygon>
+                        <polygon id="Path" points="15.0001142 24.6139312 0.957111827 14.9999429 2.60466302 13.2901704 15.0001141 21.4630794 27.3734738 13.2536939 29.0428881 14.999943"></polygon>
+                        <polygon id="Path" points="15.0001142 19.3177008 0.957111827 9.70399794 15.0001142 0.0901238469 29.0428881 9.70399794"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

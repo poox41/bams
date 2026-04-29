@@ -1,0 +1,123 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  generation: 150
+  labels:
+    app: dap-server
+  name: dap-server
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: dap-server
+  strategy:
+    rollingUpdate:
+      maxSurge: 25%
+      maxUnavailable: 25%
+    type: RollingUpdate
+  template:
+    metadata:
+      labels:
+        app: dap-server
+    spec:
+      imagePullSecrets:
+        - name: harbor    
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: beta.kubernetes.io/os
+                operator: In
+                values:
+                - linux
+      containers:
+      - env:
+        - name: CONFIG_NAME
+          value: PROD
+        - name: TRACER
+          value: "False"
+        - name: STATIC_DIR
+          value: /usr/local/bin/static/
+        - name: DATABASE_MYSQL_URL
+          value: root:dangerous@mysql:3306/dap
+        - name: DATA_STORAGE
+          value: NFS
+        - name: DATA_STORAGE_PATH
+          value: /nfs/dap/data
+        - name: PROMETHEUS_API
+          value: 10.70.12.11:30909
+        - name: REGISTRY
+          value: 10.70.12.9/daocloud/
+        - name: K8S_VERSION
+          value: "1.18"
+        - name: DAP_SYSTEM_HOST
+          value: 10.70.8.11:8081
+        image: 10.70.12.9/daocloud/dap-api:latest
+        imagePullPolicy: Always
+        name: dap
+        ports:
+        - containerPort: 8081
+          protocol: TCP
+        resources:
+          limits:
+            cpu: "1"
+            memory: 512Mi
+          requests:
+            cpu: "500m"
+            memory: 512Mi
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+        volumeMounts:
+        - mountPath: /nfs/dap/data
+          name: host-storage
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      serviceAccount: dap
+      serviceAccountName: dap
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - hostPath:
+          path: /nfs/dap/data
+          type: Directory
+        name: host-storage
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dap-server
+spec:
+  ports:
+  - name: dap-server
+    port: 8081
+    protocol: TCP
+    targetPort: 8081
+  selector:
+    app: dap-server
+  sessionAffinity: None
+  type: NodePort
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: dap
+
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: dap-admin
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+- kind: ServiceAccount
+  name: dap
+  namespace: dap-system
+

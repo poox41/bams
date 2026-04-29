@@ -1,0 +1,22 @@
+export default {
+  icon: '图标',
+  customizeIcon: '定制图标',
+  resumeDefaultIcon: '恢复默认图标',
+  chooseWay: '请从下面选择一种方式：',
+  next: '下一页',
+  prePage: '上一页',
+  textAvatar: '定制文字图标',
+  textAvatarIntro: '你可以快速创造一个简单的图标，并在图标上显示应用名缩写。',
+  gallery: '从图标库中选择...',
+  galleryIntro: '如果你的应用很常见，系统附带的图标库中可能已有你所需的图标。',
+  uploadIntro: '你可以快速上传并剪裁一个自定义图标',
+  formatError: '格式错误！',
+  text: '图标字符',
+  bgColor: '背景颜色',
+  textColor: '文字颜色',
+  preview: '预览',
+  galleryTotal: '共 {num} 个图标',
+  uploadImage: '上传图片',
+  zoom: '放大',
+  shrink: '缩小'
+}

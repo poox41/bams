@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="22px" viewBox="0 0 20 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.5 (67469) - http://www.bohemiancoding.com/sketch -->
+    <title>环境管理 copy</title>
+    <desc>Created with Sketch.</desc>
+    <g id="查看工作台概览" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="1.-查看工作台概览" transform="translate(-1006.000000, -93.000000)" fill="#000000">
+            <g id="环境管理-copy" transform="translate(1006.000000, 93.000000)">
+                <polygon id="Path" points="10.349513 9 11.5 9.34196617 9.65048698 17 8.5 16.6580338"></polygon>
+                <path d="M1.85714286,1.375 L1.85714286,20.625 L18.1428571,20.625 L18.1428571,1.375 L1.85714286,1.375 Z M0.5,0 L19.5,0 L19.5,22 L0.5,22 L0.5,0 Z" id="Shape" fill-rule="nonzero"></path>
+                <path d="M1.5,4 L18.5,4 L18.5,5.33451957 L1.5,5.33451957 L1.5,4 Z M4.92021112,12.1690391 L6.92356667,10.2816726 L5.92188888,9.33807829 L3.4176,11.697153 L2.91666667,12.1690391 L5.92188888,15 L6.92356667,14.0564057 L4.92021112,12.1690391 Z M15.4235667,12.1690391 L13.4202111,14.0564057 L14.4218889,15 L16.9261778,12.6409253 L17.4271111,12.1690391 L14.4218889,9.33807829 L13.4202111,10.2816726 L15.4235667,12.1690391 Z" id="Shape" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

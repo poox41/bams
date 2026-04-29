@@ -1,0 +1,116 @@
+label: "//tensorboard/components/vz_line_chart2:vz_line_chart2"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/line-chart-exporter.ts"
+  path: "tensorboard/components/vz_line_chart2/line-chart-exporter.ts"
+  webpath: "/vz-line-chart2/line-chart-exporter.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/line-chart-exporter.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/line-chart-exporter.js"
+  webpath: "/vz-line-chart2/line-chart-exporter.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/line-chart-exporter.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/line-chart-exporter.d.ts"
+  webpath: "/vz-line-chart2/line-chart-exporter.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/line-chart.ts"
+  path: "tensorboard/components/vz_line_chart2/line-chart.ts"
+  webpath: "/vz-line-chart2/line-chart.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/line-chart.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/line-chart.js"
+  webpath: "/vz-line-chart2/line-chart.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/line-chart.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/line-chart.d.ts"
+  webpath: "/vz-line-chart2/line-chart.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/linear-scale.ts"
+  path: "tensorboard/components/vz_line_chart2/linear-scale.ts"
+  webpath: "/vz-line-chart2/linear-scale.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/linear-scale.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/linear-scale.js"
+  webpath: "/vz-line-chart2/linear-scale.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/linear-scale.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/linear-scale.d.ts"
+  webpath: "/vz-line-chart2/linear-scale.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/log-scale.ts"
+  path: "tensorboard/components/vz_line_chart2/log-scale.ts"
+  webpath: "/vz-line-chart2/log-scale.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/log-scale.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/log-scale.js"
+  webpath: "/vz-line-chart2/log-scale.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/log-scale.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/log-scale.d.ts"
+  webpath: "/vz-line-chart2/log-scale.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/panZoomDragLayer.html"
+  path: "tensorboard/components/vz_line_chart2/panZoomDragLayer.html"
+  webpath: "/vz-line-chart2/panZoomDragLayer.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/panZoomDragLayer.ts"
+  path: "tensorboard/components/vz_line_chart2/panZoomDragLayer.ts"
+  webpath: "/vz-line-chart2/panZoomDragLayer.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/panZoomDragLayer.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/panZoomDragLayer.js"
+  webpath: "/vz-line-chart2/panZoomDragLayer.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/panZoomDragLayer.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/panZoomDragLayer.d.ts"
+  webpath: "/vz-line-chart2/panZoomDragLayer.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/tf-scale.ts"
+  path: "tensorboard/components/vz_line_chart2/tf-scale.ts"
+  webpath: "/vz-line-chart2/tf-scale.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/tf-scale.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/tf-scale.js"
+  webpath: "/vz-line-chart2/tf-scale.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/tf-scale.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/tf-scale.d.ts"
+  webpath: "/vz-line-chart2/tf-scale.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/vz-line-chart2.html"
+  path: "tensorboard/components/vz_line_chart2/vz-line-chart2.html"
+  webpath: "/vz-line-chart2/vz-line-chart2.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/vz-line-chart2.ts"
+  path: "tensorboard/components/vz_line_chart2/vz-line-chart2.ts"
+  webpath: "/vz-line-chart2/vz-line-chart2.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/vz-line-chart2.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/vz-line-chart2.js"
+  webpath: "/vz-line-chart2/vz-line-chart2.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart2/vz-line-chart2.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart2/vz-line-chart2.d.ts"
+  webpath: "/vz-line-chart2/vz-line-chart2.d.ts"
+}

@@ -1,0 +1,29 @@
+#=====
+# build stage
+#=====
+FROM 10.29.14.107/dq-base/node:14.13.0 as build-stage
+WORKDIR /app
+COPY ./package.json /app/
+RUN npm config set disturl https://npmmirror.com/dist --global
+RUN npm config set sass_binary_site https://npmmirror.com/mirrors/node-sass/
+RUN npm config set phantomjs_cdnurl http://npmmirror.com/mirrors/phantomjs
+RUN npm config set ELECTRON_MIRROR http://npmmirror.com/mirrors/electron/
+RUN npm config set registry https://registry.npmmirror.com/
+RUN npm install
+COPY . /app/
+ENV APP_DEBUG=false
+ENV VUE_APP_API_URL="."
+RUN npm run build
+
+# FROM daocloud.io/atsctoo/busybox as production-stage
+# WORKDIR /app
+# COPY --from=build-stage /app/dist /app/dist
+
+#=====
+# production
+#=====
+FROM dq.harbor.k8s/dap-system/dap-ui-test-chengdu:13 as production-stage
+COPY --from=build-stage /app/dist /usr/share/nginx/html
+# copy nginx相关的配置文件
+COPY default.conf /etc/nginx/conf.d/dap-default.conf
+CMD ["/bin/bash", "-c", "nginx"]

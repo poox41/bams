@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:weblas"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/weblas.html"
+  path: "tensorboard/components/tf_imports/weblas.html"
+  webpath: "/tf-imports/weblas.html"
+}
+src {
+  longpath: "io_github_waylonflinn_weblas/weblas.js"
+  path: "external/io_github_waylonflinn_weblas/weblas.js"
+  webpath: "/tf-imports/weblas.js"
+}

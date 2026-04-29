@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_table_view:tf_hparams_table_view"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_table_view/tf-hparams-table-view.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_table_view/tf-hparams-table-view.html"
+  webpath: "/tf-hparams-table-view/tf-hparams-table-view.html"
+}

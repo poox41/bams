@@ -1,0 +1,21 @@
+label: "//tensorboard/components/vz_bar_chart:vz_bar_chart"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_bar_chart/vz-bar-chart.html"
+  path: "tensorboard/components/vz_bar_chart/vz-bar-chart.html"
+  webpath: "/vz-bar-chart/vz-bar-chart.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_bar_chart/vz-bar-chart.ts"
+  path: "tensorboard/components/vz_bar_chart/vz-bar-chart.ts"
+  webpath: "/vz-bar-chart/vz-bar-chart.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_bar_chart/vz-bar-chart.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_bar_chart/vz-bar-chart.js"
+  webpath: "/vz-bar-chart/vz-bar-chart.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_bar_chart/vz-bar-chart.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_bar_chart/vz-bar-chart.d.ts"
+  webpath: "/vz-bar-chart/vz-bar-chart.d.ts"
+}

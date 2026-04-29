@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: dap-ocr
+  name: dap-ocr
+spec:
+  strategy:
+    type: Recreate
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: dap-ocr
+  template:
+    metadata:
+      labels:
+        app: dap-ocr
+    spec:
+      nodeSelector:
+        node-role.kubernetes.io/master: ""
+      tolerations:
+      - key: "node-role.kubernetes.io/master"
+        effect: "NoSchedule"
+      serviceAccountName: dap
+      restartPolicy: Always
+      imagePullSecrets:
+      - name: regsecret
+      volumes:
+      - name: host-storage
+        hostPath:
+          path: /nfs/dap/data
+          type: Directory
+      containers:
+      - name: dap-ocr
+        image: daocloud.io/daocloud/dap_ocr:1.0
+        imagePullPolicy: IfNotPresent
+        terminationMessagePolicy: File
+        volumeMounts:
+        - name: host-storage
+          mountPath: /nfs/dap/data
+        ports:
+        - containerPort: 8082
+          protocol: TCP
+          hostPort: 8083
+        resources:
+          requests:
+            cpu: "2000m"
+            memory: "2Gi"
+          limits:
+            cpu: "2000m"
+            memory: "2Gi"
+        env:
+          - name: CONFIG_NAME
+            value: PROD

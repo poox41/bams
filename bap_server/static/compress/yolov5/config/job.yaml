@@ -1,0 +1,80 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{APP_ID}}
+  namespace: {{NAMESPACE}}
+  labels:
+    app: {{APP_ID}}
+    dap_job_id: {{JOB_ID}}
+spec:
+  template:
+    metadata:
+      labels:
+        app: {{APP_ID}}
+        dap_job_id: {{JOB_ID}}
+      annotation:
+        prometheus.io/scrape: true
+        prometheus.io/port: 8082
+    spec:
+      containers:
+      - name: compress-work
+        image: {{IMAGE}}
+        workingDir: /workspace/compress
+        resources:
+          limits:
+            cpu: "{{LIMIT_CPU}}"
+            memory: "{{LIMIT_MEMORY}}"
+            {{RESOURCE_GPU}}
+          requests:
+            cpu: "{{REQUEST_CPU}}"
+            memory: "{{REQUEST_MEMORY}}"
+            {{RESOURCE_GPU}}
+        command: ["python3"]
+        args: ["main.py"]
+        volumeMounts:
+          - name: {{APP_ID}}code
+            mountPath: /workspace/code
+          - name: {{APP_ID}}model
+            mountPath: /workspace/model
+          - name: {{APP_ID}}result
+            mountPath: /workspace/result
+          - name: {{APP_ID}}dataset
+            mountPath: {{MOUNT_DATASET_DIR}}
+          - name: {{APP_ID}}compress
+            mountPath: /workspace/compress
+        ports:
+        - containerPort: 2222
+      restartPolicy: Never
+      volumes:
+      - name: {{APP_ID}}code
+        hostPath:
+          path: {{HOST_CODE_DIR}}
+      - name: {{APP_ID}}model
+        hostPath:
+          path: {{HOST_MODEL_DIR}}
+      - name: {{APP_ID}}result
+        hostPath:
+          path: {{HOST_RESULT_DIR}}
+      - name: {{APP_ID}}dataset
+        hostPath:
+          path: {{HOST_DATASET_DIR}}
+      - name: {{APP_ID}}compress
+        hostPath:
+          path: /nfs/dap/data/.compress/yolov5/script
+# 失败重启次数为0，保留失败日志
+  backoffLimit: 0
+# ---
+# apiVersion: v1
+# kind: Service
+# metadata:
+#   name: {{APP_ID}}
+#   labels:
+#     app: {{APP_ID}}
+#     dap_job_id: {{JOB_ID}}
+# spec:
+#   selector:
+#     app: {{APP_ID}}
+#   ports:
+#   - protocol: TCP
+#     port: 2222
+#     targetPort: 2222

@@ -1,0 +1,312 @@
+$out-border-color: rgba(0, 0, 0, 0.1);
+$header-title-height: 60px;
+$header-title-background-color: #fff;
+$title-font-color: #3D444F;
+$title-font-size: 18px;
+$panel-background-color: #323232;
+/* 标题的字体样式 */
+.base-title-font {
+  color: $title-font-color;
+  font-size: $title-font-size;
+}
+/* 标题el样式 */
+.base-header-title {
+  height: $header-title-height;
+  line-height: $header-title-height;
+  color: $title-font-color;
+  font-size: $title-font-size;
+  background-color: $panel-background-color;
+  padding-left: 20px;
+  position: relative;
+  font-weight: 600;
+  // &::before {
+  //   content: "";
+  //   position: absolute;
+  //   top: 16px;
+  //   left: 15px;
+  //   width: 4px;
+  //   height: 14px;
+  //   background: #f98b39;
+  //   opacity: 1;
+  // }
+  
+}
+.font-f {
+  color:#fff
+}
+/* el-input 自定义样式 */
+.el-input__inner,
+.el-textarea__inner {
+  border-radius: 4px;
+  font-size: 11px;
+  color: #517377;
+  font-family: Noto Sans S Chinese;
+  &::placeholder {
+    font-size: 11px;
+    color: #517377;
+    font-family: Noto Sans S Chinese;
+  }
+}
+/*表单 el-select 自定义样式 */
+.el-cascader .el-cascader__tags .el-tag,
+.el-select .el-tag.el-tag--info {
+  font-family: Noto Sans S Chinese;
+  color: #2cfeff;
+  font-size: 11px;
+  background: rgba(44, 254, 255, 0.23);
+  border: 1px solid #2cfeff;
+  height: 20px;
+  line-height: 20px;
+}
+.el-form-item.is-success .el-input__inner {
+  border-color: #d5dbe3;
+  &:focus {
+    border-color: #d5dbe3;
+  }
+  
+}
+.el-cascader__tags .el-tag .el-icon-close {
+  flex: none;
+  color: #2cfeff;
+  font-size: 8px;
+  margin-top: 2px;
+}
+.el-select .el-tag__close.el-icon-close {
+  top: -2px;
+  color: #2cfeff;
+}
+
+.el-cascader {
+  width:100%;
+}
+.el-cascader-node__label {
+  max-width:100px;
+}
+.run_params {
+  font-size: 14px;
+  font-weight: 500;
+  color: #3d444f;
+  margin:0;
+  line-height: 40px;
+}
+.el-form-item {
+  margin-bottom:0;
+  .el-form-item__label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #3D444F;
+  }
+  .text_span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #5E636D;
+  }
+  .link_type {
+    display: flex;
+    align-items: center;
+    color:rgba(0, 0, 0, 0.4);
+    .iconfont {
+      margin-right:5px;
+      
+    }
+  }
+  
+  // .run_params {
+    .el-form-item__label {
+      display: flex;
+      align-items: center;
+      .link_type {
+        // margin-left:170px;
+        font-weight: 400;
+      }
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 400;
+      color: #5E636D;
+      margin:0;
+      display: flex;
+      align-items: center;
+      flex:1;
+      .iconfont {
+        margin-left:5px;
+        color:rgba(0, 0, 0, 0.4);
+      }
+    }
+  // }
+  .port {
+    width: 100%;
+// height: 54px;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: 4px;
+    padding:0 10px;
+    color: #5E636D;
+    margin-bottom:10px;
+    .names {
+      display: flex;
+      align-items: center;
+      .iconfont {
+        margin-left:5px;
+        color:rgba(0, 0, 0, 0.4);
+      }
+    }
+    .link {
+      display:flex;
+      justify-content: space-between;
+      align-items: center;
+      .link_status {
+        &::before {
+          content:'';
+          display:inline-block;
+          width: 8px;
+          height: 8px;
+          background: rgba(245, 34, 45, 1);
+          border-radius: 50%;
+          margin-right:5px;
+        }
+      }
+      
+      .isLink {
+        &::before {
+          background: #1890FF;
+        }
+      }
+    }
+  }
+}
+.el-form--label-top .el-form-item__label {
+  padding:0;
+}
+
+/*修改表单必填标识颜色*/
+.el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label:before {
+  color: #f98b39;
+}
+
+/*.el-button.is-disabled的禁用样式*/
+.el-button.is-disabled, .el-button.is-disabled:hover, .el-button.is-disabled:focus, .el-button.is-disabled:active, .el-button.is-loading {
+  opacity: 0.4;
+}
+.el-loading-mask {
+  background-color: hsla(0, 0%, 20%, 0.9);
+}
+/* 本组件样式 */
+.wrap {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  display: flex;
+  z-index: 100;
+  .panel-left {
+    flex-shrink: 0;
+    position: relative;
+    width: 240px;
+    height: 100%;
+    border-right: 1px solid #dcdcdc;
+    background-color: $panel-background-color;
+    box-shadow: 1px 0px 0px 0px $out-border-color;
+  }
+  .panel-center {
+    height: 100%;
+    flex-grow: 1;
+    overflow: hidden;
+    position: relative;
+    background-color: $panel-background-color;
+    .tool-bar {
+      height: $header-title-height;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid $out-border-color;
+      background-color: $header-title-background-color;
+    }
+    .x6-graph-box {
+      overflow: hidden;
+      position: absolute;
+      top: $header-title-height;
+      left: 0;
+      right: 0;
+      bottom: 0;
+    }
+    .x6-graph-container {
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .panel-right {
+    position: absolute;
+    top:110px;
+    right:20px;
+    padding: 20px 0;
+    box-shadow: 0px 2px 15px -2px rgba(223, 227, 232, 0.5);
+    border-radius: 4px;
+    flex-shrink: 0;
+    // height: 100%;
+    width: 360px;
+    background-color: #fff;
+    .base-header-title  {
+      background-color: #fff;
+    }
+    .right-content {
+      max-height: 450px;
+      overflow-y: auto;
+      padding: 0 20px;
+      .el-icon-info {
+        margin-right: 10px;
+        color: #468ff4;
+      }
+    }
+    .el-tabs {
+      height: 100%;
+    }
+    .cells{
+      margin-bottom:20px;
+      p {
+        margin:0;
+        font-size:14px;
+        font-weight: 500;
+        color: #3D444F;
+        margin-bottom:10px;
+      }
+      span {
+        font-size: 14px;
+        font-weight: 400;
+        color: #5E636D;
+      }
+    }
+  }
+}
+
+.x6-graph-scroller { 
+  background: #F1F3F6;
+  &::-webkit-scrollbar { width: 0 !important }
+}
+/*去除graph中的线条*/
+.x6-graph {
+  box-shadow: none !important;
+}
+.x6-graph-pagebreak-vertical,
+.x6-graph-pagebreak-horizontal {
+  border: none;
+}
+
+.icon-running {
+  font-size: 10px;
+  color: #1890FF;
+}
+
+.icon-error {
+  font-size: 10px;
+  color: #F5222D;
+}
+.icon-stop {
+  font-size: 10px;
+  color: rgba(0, 0, 0, 0.25);
+}
+.icon-success {
+  font-size: 10px;
+  color: #52C41A;
+}
+.icon-warning {
+  font-size: 10px;
+  color: #FAAD14;
+}

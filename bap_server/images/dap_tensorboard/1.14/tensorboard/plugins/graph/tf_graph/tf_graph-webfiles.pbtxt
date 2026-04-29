@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/graph/tf_graph:tf_graph"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph/tf-graph.html"
+  path: "tensorboard/plugins/graph/tf_graph/tf-graph.html"
+  webpath: "/tf-graph/tf-graph.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph/tf-graph-minimap.html"
+  path: "tensorboard/plugins/graph/tf_graph/tf-graph-minimap.html"
+  webpath: "/tf-graph/tf-graph-minimap.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph/tf-graph-scene.html"
+  path: "tensorboard/plugins/graph/tf_graph/tf-graph-scene.html"
+  webpath: "/tf-graph/tf-graph-scene.html"
+}

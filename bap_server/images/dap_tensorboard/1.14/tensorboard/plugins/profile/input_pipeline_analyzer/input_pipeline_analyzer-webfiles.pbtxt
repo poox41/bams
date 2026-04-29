@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/profile/input_pipeline_analyzer:input_pipeline_analyzer"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/input_pipeline_analyzer/input-pipeline-analyzer.html"
+  path: "tensorboard/plugins/profile/input_pipeline_analyzer/input-pipeline-analyzer.html"
+  webpath: "/tf-input-pipeline/input-pipeline-analyzer.html"
+}

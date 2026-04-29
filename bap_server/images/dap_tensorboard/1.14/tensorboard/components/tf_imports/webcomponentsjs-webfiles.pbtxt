@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_imports:webcomponentsjs"
+src {
+  longpath: "org_definitelytyped/webcomponents.js.d.ts"
+  path: "external/org_definitelytyped/webcomponents.js.d.ts"
+  webpath: "/webcomponentsjs/webcomponents.js.d.ts"
+}

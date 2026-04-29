@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>BLUEDOT 授权激活通知</title>
+</head>
+<body style="margin:0;padding:0;background:#f7f8fa;">
+  <div style="max-width:520px; margin:32px auto; padding:38px 38px 32px 38px; background:#fff; border-radius:16px; box-shadow:0 6px 32px #e3e6ee44; font-family:'PingFang SC',Helvetica,Arial,sans-serif;">
+    <div style="text-align:center;">
+      <img src="https://isofile-ch.oss-cn-shanghai.aliyuncs.com/logo.png"
+           alt="BLUED" style="height:44px; display:block; margin:0 auto 18px auto;" />
+      <h2 style="color:#1849ab; font-size:22px; letter-spacing:1.2px; margin:0 0 10px 0;">
+        授权激活通知
+      </h2>
+    </div>
+    <div style="color:#232a36; font-size:16px; line-height:1.8; margin-top:16px;">
+      您好，<br>
+      您正在进行授权激活操作。请查收以下授权信息：
+      <table style="margin: 16px 0 18px 0; font-size:15px;">
+        <tr>
+          <td style="color:#1849ab;font-weight:600;padding-right:8px;">公司名称：</td>
+          <td>{{ companyname }}</td>
+        </tr>
+        <tr>
+          <td style="color:#1849ab;font-weight:600;padding-right:8px;">授权产品：</td>
+          <td>{{ productname }}</td>
+        </tr>
+        <tr>
+          <td style="color:#1849ab;font-weight:600;padding-right:8px;">有效期：</td>
+          <td>{{ dateRange }} </td>
+        </tr>
+      </table>
+      <div style="margin-bottom:16px;">请复制以下授权码进行平台激活：</div>
+      <div style="background:#f7f8fa; color:#36568f; font-size:13px; border:1px dashed #b3c5ee; border-radius:6px; padding:16px 12px; word-break:break-all; font-family:Menlo,Consolas,'Courier New',monospace;">
+        {{ base64code }}
+      </div>
+      <div style="color:#9299aa; font-size:13px; margin: 20px 0 0 0;">
+        如有疑问，请联系管理员。
+      </div>
+    </div>
+    <div style="margin-top:32px; text-align:right; color:#adb2bf; font-size:13px;">
+      本邮件由系统自动发出，请勿直接回复。<br>
+      &copy; 2025 BlueDot 保留所有权利。
+    </div>
+  </div>
+</body>
+</html>

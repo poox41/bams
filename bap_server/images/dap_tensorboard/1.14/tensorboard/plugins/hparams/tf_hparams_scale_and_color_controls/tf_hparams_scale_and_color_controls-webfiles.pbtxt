@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_scale_and_color_controls:tf_hparams_scale_and_color_controls"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_scale_and_color_controls/tf-hparams-scale-and-color-controls.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_scale_and_color_controls/tf-hparams-scale-and-color-controls.html"
+  webpath: "/tf-hparams-scale-and-color-controls/tf-hparams-scale-and-color-controls.html"
+}

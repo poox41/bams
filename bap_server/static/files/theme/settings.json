@@ -1,0 +1,9 @@
+{
+    "ico": "/v1/blobs/static/theme/DAP-ICO-Light.jpg",
+    "logo": "/v1/blobs/static/theme/DAP-Horizontal-Color.png",
+    "left_color": "#373b41",
+    "header_color": "#373B40",
+    "platform_name": "DaoCloud AI Platform",
+    "left_color_hover": "#41464D",
+    "show_child_system": false
+}

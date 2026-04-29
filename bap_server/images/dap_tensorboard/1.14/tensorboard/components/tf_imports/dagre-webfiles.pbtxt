@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:dagre"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/dagre.html"
+  path: "tensorboard/components/tf_imports/dagre.html"
+  webpath: "/tf-imports/dagre.html"
+}
+src {
+  longpath: "io_github_cpettitt_dagre/dagre.core.js"
+  path: "external/io_github_cpettitt_dagre/dagre.core.js"
+  webpath: "/tf-imports/dagre.core.js"
+}

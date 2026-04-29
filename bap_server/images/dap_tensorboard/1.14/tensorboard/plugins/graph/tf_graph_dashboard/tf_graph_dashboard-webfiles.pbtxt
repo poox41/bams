@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/graph/tf_graph_dashboard:tf_graph_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_dashboard/tf-graph-dashboard.html"
+  path: "tensorboard/plugins/graph/tf_graph_dashboard/tf-graph-dashboard.html"
+  webpath: "/tf-graph-dashboard/tf-graph-dashboard.html"
+}

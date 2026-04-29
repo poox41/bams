@@ -1,0 +1,21 @@
+label: "//tensorboard/plugins/distribution/vz_distribution_chart:vz_distribution_chart"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.html"
+  path: "tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.html"
+  webpath: "/vz-distribution-chart/vz-distribution-chart.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.ts"
+  path: "tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.ts"
+  webpath: "/vz-distribution-chart/vz-distribution-chart.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.js"
+  webpath: "/vz-distribution-chart/vz-distribution-chart.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/distribution/vz_distribution_chart/vz-distribution-chart.d.ts"
+  webpath: "/vz-distribution-chart/vz-distribution-chart.d.ts"
+}

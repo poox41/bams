@@ -1,0 +1,21 @@
+label: "//tensorboard/components/tf_globals:tf_globals"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_globals/globals.ts"
+  path: "tensorboard/components/tf_globals/globals.ts"
+  webpath: "/tf-globals/globals.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_globals/globals.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_globals/globals.js"
+  webpath: "/tf-globals/globals.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_globals/globals.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_globals/globals.d.ts"
+  webpath: "/tf-globals/globals.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_globals/tf-globals.html"
+  path: "tensorboard/components/tf_globals/tf-globals.html"
+  webpath: "/tf-globals/tf-globals.html"
+}

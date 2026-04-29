@@ -1,0 +1,77 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  generation: 150
+  labels:
+    app: dap-data-server-dev
+  name: dap-data-server-dev
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: dap-data-server-dev
+  strategy:
+    rollingUpdate:
+      maxSurge: 25%
+      maxUnavailable: 25%
+    type: RollingUpdate
+  template:
+    metadata:
+      labels:
+        app: dap-data-server-dev
+    spec:
+      imagePullSecrets:
+        - name: harbor    
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: beta.kubernetes.io/os
+                operator: In
+                values:
+                - linux
+      containers:
+      - env:
+        - name: PROD
+          value: "False"
+        - name: DBDSN
+          value: "user:password@tcp(127.0.0.1:3306)/dr_dev?charset=utf8mb4&parseTime=True&loc=Local"
+        image: 10.70.12.9/daocloud/dap-data-server-dev:1
+        imagePullPolicy: Always
+        name: dap-data-server
+        ports:
+        - containerPort: 8001
+          protocol: TCP
+        resources:
+          limits:
+            cpu: "1"
+            memory: 512Mi
+          requests:
+            cpu: "1"
+            memory: 512Mi
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      terminationGracePeriodSeconds: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dap-data-server-svc
+spec:
+  ports:
+  - name: dap-data-server
+    port: 8001
+    protocol: TCP
+    targetPort: 8001
+    nodePort: 31120
+  selector:
+    app: dap-data-server-dev
+  sessionAffinity: None
+  type: NodePort

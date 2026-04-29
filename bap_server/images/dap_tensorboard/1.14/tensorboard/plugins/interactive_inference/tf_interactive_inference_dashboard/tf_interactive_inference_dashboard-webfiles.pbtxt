@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard:tf_interactive_inference_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard/tf-interactive-inference-dashboard.html"
+  path: "tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard/tf-interactive-inference-dashboard.html"
+  webpath: "/tf-interactive-inference-dashboard/tf-interactive-inference-dashboard.html"
+}

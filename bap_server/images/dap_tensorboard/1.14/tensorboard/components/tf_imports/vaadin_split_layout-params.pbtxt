@@ -1,0 +1,10 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/components/tf_imports:vaadin_split_layout"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_polymer_iron_resizable_behavior/org_polymer_iron_resizable_behavior.pbtxt"
+manifest: "vaadin_vaadin_split_layout/vaadin_vaadin_split_layout.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/vaadin_split_layout-webfiles.pbtxt"

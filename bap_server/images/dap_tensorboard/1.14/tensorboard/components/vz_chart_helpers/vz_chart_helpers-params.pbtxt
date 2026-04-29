@@ -1,0 +1,17 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/components/vz_chart_helpers:vz_chart_helpers"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/d3-webfiles.pbtxt"
+manifest: "com_lodash/com_lodash.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/lodash-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/plottable_js_css-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/plottable-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/webcomponentsjs-webfiles.pbtxt"
+manifest: "org_polymer_webcomponentsjs/org_polymer_webcomponentsjs.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/polymer-webfiles.pbtxt"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/vz_sorting/vz_sorting-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/vz_chart_helpers/vz_chart_helpers-webfiles.pbtxt"

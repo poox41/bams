@@ -1,0 +1,136 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name: ps0
+spec:
+  selector:
+    app: ps0
+  ports:
+  - protocol: TCP
+    port: 22220
+    targetPort: 22220
+---
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ps0
+  labels:
+    app: ps0
+spec:
+  replicas:
+  selector:
+    matchLabels:
+      app: ps0
+  template:
+    metadata:
+      labels:
+        app: ps0
+    spec:
+      containers:
+      - name: ps0
+        image: tensorflow/tensorflow:latest-gpu
+        resources:
+          limits:
+            nvidia.com/gpu: 0
+        command: ["python"]
+        args: ["/code/tf.py","--ps_hosts=$(PS_HOSTS)","--worker_hosts=$(WORKER_HOSTS)","--job_name=$(JOB_NAME)","--task_index=$(TASK_INDEX)"]
+        env:
+        - name: NVIDIA_VISIBLE_DEVICES
+          value: none
+        - name: WORKER_HOSTS
+          value: worker0:22221
+        - name: PS_HOSTS
+          value: ps0:22220
+        - name: JOB_NAME
+          value: ps
+        - name: TASK_INDEX
+          value: '0'
+        volumeMounts:
+          - name: dataset
+            mountPath: /dataset
+          - name: code
+            mountPath: /code
+          - name: result
+            mountPath: /result
+        ports:
+        - containerPort: 22220
+      restartPolicy: Always
+      volumes:
+       - name: dataset
+         hostPath:
+           path: /nfs/general/zzg/tensorflow/dataset
+       - name: code
+         hostPath:
+           path: /nfs/general/zzg/tensorflow/code
+       - name: result
+         hostPath:
+           path: /nfs/general/zzg/tensorflow/result
+---
+kind: Service
+apiVersion: v1
+metadata:
+  name: worker0
+spec:
+  selector:
+    app: worker0
+  ports:
+  - protocol: TCP
+    port: 22221
+    targetPort: 22221
+---
+
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: worker0
+  labels:
+    app: worker0
+spec:
+  template:
+    metadata:
+      labels:
+        app: worker0
+    spec:
+      containers:
+      - name: worker0
+        image: tensorflow/tensorflow:latest-gpu
+        resources:
+          limits:
+            nvidia.com/gpu: 0
+#        command: ["sleep"]
+#        args: ["3600"]
+        command: ["python"]
+        args: ["/code/tf.py","--ps_hosts=$(PS_HOSTS)","--worker_hosts=$(WORKER_HOSTS)","--job_name=$(JOB_NAME)","--task_index=$(TASK_INDEX)"]
+        env:
+        - name: NVIDIA_VISIBLE_DEVICES
+          value: none
+        - name: PS_HOSTS
+          value: ps0:22220
+        - name: WORKER_HOSTS
+          value: worker0:22221
+        - name: JOB_NAME
+          value: worker
+        - name: TASK_INDEX
+          value: '0'
+        volumeMounts:
+          - name: dataset
+            mountPath: /dataset
+          - name: code
+            mountPath: /code
+          - name: result
+            mountPath: /result
+        ports:
+        - containerPort: 22221
+      restartPolicy: Never
+      volumes:
+       - name: dataset
+         hostPath:
+           path: /nfs/general/zzg/tensorflow/dataset
+       - name: code
+         hostPath:
+           path: /nfs/general/zzg/tensorflow/code
+       - name: result
+         hostPath:
+           path: /nfs/general/zzg/tensorflow/result
+  backoffLimit: 0

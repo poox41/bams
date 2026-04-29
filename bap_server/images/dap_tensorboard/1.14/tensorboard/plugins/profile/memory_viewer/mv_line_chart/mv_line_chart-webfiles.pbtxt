@@ -1,0 +1,21 @@
+label: "//tensorboard/plugins/profile/memory_viewer/mv_line_chart:mv_line_chart"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.html"
+  path: "tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.html"
+  webpath: "/memory-viewer/mv-line-chart.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.ts"
+  webpath: "/memory-viewer/mv-line-chart.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.js"
+  webpath: "/memory-viewer/mv-line-chart.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/mv_line_chart/mv-line-chart.d.ts"
+  webpath: "/memory-viewer/mv-line-chart.d.ts"
+}

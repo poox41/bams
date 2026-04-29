@@ -1,0 +1,516 @@
+label: "//tensorboard/plugins/projector/vz_projector:vz_projector"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/analyticsLogger.ts"
+  path: "tensorboard/plugins/projector/vz_projector/analyticsLogger.ts"
+  webpath: "/vz-projector/analyticsLogger.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/analyticsLogger.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/analyticsLogger.js"
+  webpath: "/vz-projector/analyticsLogger.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/analyticsLogger.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/analyticsLogger.d.ts"
+  webpath: "/vz-projector/analyticsLogger.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/bundle.html"
+  path: "tensorboard/plugins/projector/vz_projector/bundle.html"
+  webpath: "/vz-projector/bundle.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data.ts"
+  path: "tensorboard/plugins/projector/vz_projector/data.ts"
+  webpath: "/vz-projector/data.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data.js"
+  webpath: "/vz-projector/data.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data.d.ts"
+  webpath: "/vz-projector/data.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider.ts"
+  path: "tensorboard/plugins/projector/vz_projector/data-provider.ts"
+  webpath: "/vz-projector/data-provider.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider.js"
+  webpath: "/vz-projector/data-provider.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider.d.ts"
+  webpath: "/vz-projector/data-provider.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-demo.ts"
+  path: "tensorboard/plugins/projector/vz_projector/data-provider-demo.ts"
+  webpath: "/vz-projector/data-provider-demo.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-demo.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider-demo.js"
+  webpath: "/vz-projector/data-provider-demo.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-demo.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider-demo.d.ts"
+  webpath: "/vz-projector/data-provider-demo.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-proto.ts"
+  path: "tensorboard/plugins/projector/vz_projector/data-provider-proto.ts"
+  webpath: "/vz-projector/data-provider-proto.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-proto.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider-proto.js"
+  webpath: "/vz-projector/data-provider-proto.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-proto.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider-proto.d.ts"
+  webpath: "/vz-projector/data-provider-proto.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-server.ts"
+  path: "tensorboard/plugins/projector/vz_projector/data-provider-server.ts"
+  webpath: "/vz-projector/data-provider-server.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-server.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider-server.js"
+  webpath: "/vz-projector/data-provider-server.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/data-provider-server.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/data-provider-server.d.ts"
+  webpath: "/vz-projector/data-provider-server.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/external.d.ts"
+  path: "tensorboard/plugins/projector/vz_projector/external.d.ts"
+  webpath: "/vz-projector/external.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/knn.ts"
+  path: "tensorboard/plugins/projector/vz_projector/knn.ts"
+  webpath: "/vz-projector/knn.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/knn.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/knn.js"
+  webpath: "/vz-projector/knn.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/knn.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/knn.d.ts"
+  webpath: "/vz-projector/knn.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/label.ts"
+  path: "tensorboard/plugins/projector/vz_projector/label.ts"
+  webpath: "/vz-projector/label.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/label.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/label.js"
+  webpath: "/vz-projector/label.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/label.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/label.d.ts"
+  webpath: "/vz-projector/label.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/logging.ts"
+  path: "tensorboard/plugins/projector/vz_projector/logging.ts"
+  webpath: "/vz-projector/logging.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/logging.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/logging.js"
+  webpath: "/vz-projector/logging.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/logging.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/logging.d.ts"
+  webpath: "/vz-projector/logging.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/projectorEventContext.ts"
+  path: "tensorboard/plugins/projector/vz_projector/projectorEventContext.ts"
+  webpath: "/vz-projector/projectorEventContext.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/projectorEventContext.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/projectorEventContext.js"
+  webpath: "/vz-projector/projectorEventContext.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/projectorEventContext.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/projectorEventContext.d.ts"
+  webpath: "/vz-projector/projectorEventContext.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/projectorScatterPlotAdapter.ts"
+  path: "tensorboard/plugins/projector/vz_projector/projectorScatterPlotAdapter.ts"
+  webpath: "/vz-projector/projectorScatterPlotAdapter.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/projectorScatterPlotAdapter.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/projectorScatterPlotAdapter.js"
+  webpath: "/vz-projector/projectorScatterPlotAdapter.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/projectorScatterPlotAdapter.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/projectorScatterPlotAdapter.d.ts"
+  webpath: "/vz-projector/projectorScatterPlotAdapter.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/renderContext.ts"
+  path: "tensorboard/plugins/projector/vz_projector/renderContext.ts"
+  webpath: "/vz-projector/renderContext.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/renderContext.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/renderContext.js"
+  webpath: "/vz-projector/renderContext.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/renderContext.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/renderContext.d.ts"
+  webpath: "/vz-projector/renderContext.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlot.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlot.ts"
+  webpath: "/vz-projector/scatterPlot.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlot.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlot.js"
+  webpath: "/vz-projector/scatterPlot.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlot.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlot.d.ts"
+  webpath: "/vz-projector/scatterPlot.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotRectangleSelector.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlotRectangleSelector.ts"
+  webpath: "/vz-projector/scatterPlotRectangleSelector.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotRectangleSelector.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotRectangleSelector.js"
+  webpath: "/vz-projector/scatterPlotRectangleSelector.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotRectangleSelector.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotRectangleSelector.d.ts"
+  webpath: "/vz-projector/scatterPlotRectangleSelector.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer.ts"
+  webpath: "/vz-projector/scatterPlotVisualizer.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer.js"
+  webpath: "/vz-projector/scatterPlotVisualizer.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer.d.ts"
+  webpath: "/vz-projector/scatterPlotVisualizer.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer3DLabels.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer3DLabels.ts"
+  webpath: "/vz-projector/scatterPlotVisualizer3DLabels.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer3DLabels.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer3DLabels.js"
+  webpath: "/vz-projector/scatterPlotVisualizer3DLabels.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer3DLabels.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizer3DLabels.d.ts"
+  webpath: "/vz-projector/scatterPlotVisualizer3DLabels.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerCanvasLabels.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerCanvasLabels.ts"
+  webpath: "/vz-projector/scatterPlotVisualizerCanvasLabels.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerCanvasLabels.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerCanvasLabels.js"
+  webpath: "/vz-projector/scatterPlotVisualizerCanvasLabels.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerCanvasLabels.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerCanvasLabels.d.ts"
+  webpath: "/vz-projector/scatterPlotVisualizerCanvasLabels.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerPolylines.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerPolylines.ts"
+  webpath: "/vz-projector/scatterPlotVisualizerPolylines.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerPolylines.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerPolylines.js"
+  webpath: "/vz-projector/scatterPlotVisualizerPolylines.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerPolylines.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerPolylines.d.ts"
+  webpath: "/vz-projector/scatterPlotVisualizerPolylines.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerSprites.ts"
+  path: "tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerSprites.ts"
+  webpath: "/vz-projector/scatterPlotVisualizerSprites.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerSprites.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerSprites.js"
+  webpath: "/vz-projector/scatterPlotVisualizerSprites.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerSprites.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/scatterPlotVisualizerSprites.d.ts"
+  webpath: "/vz-projector/scatterPlotVisualizerSprites.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/styles.html"
+  path: "tensorboard/plugins/projector/vz_projector/styles.html"
+  webpath: "/vz-projector/styles.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/util.ts"
+  path: "tensorboard/plugins/projector/vz_projector/util.ts"
+  webpath: "/vz-projector/util.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/util.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/util.js"
+  webpath: "/vz-projector/util.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/util.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/util.d.ts"
+  webpath: "/vz-projector/util.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vector.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vector.ts"
+  webpath: "/vz-projector/vector.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vector.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vector.js"
+  webpath: "/vz-projector/vector.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vector.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vector.d.ts"
+  webpath: "/vz-projector/vector.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector.html"
+  webpath: "/vz-projector/vz-projector.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector.ts"
+  webpath: "/vz-projector/vz-projector.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector.js"
+  webpath: "/vz-projector/vz-projector.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector.d.ts"
+  webpath: "/vz-projector/vz-projector.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-app.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-app.html"
+  webpath: "/vz-projector/vz-projector-app.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.html"
+  webpath: "/vz-projector/vz-projector-bookmark-panel.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.ts"
+  webpath: "/vz-projector/vz-projector-bookmark-panel.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.js"
+  webpath: "/vz-projector/vz-projector-bookmark-panel.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-bookmark-panel.d.ts"
+  webpath: "/vz-projector/vz-projector-bookmark-panel.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-dashboard.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-dashboard.html"
+  webpath: "/vz-projector/vz-projector-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.html"
+  webpath: "/vz-projector/vz-projector-data-panel.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.ts"
+  webpath: "/vz-projector/vz-projector-data-panel.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.js"
+  webpath: "/vz-projector/vz-projector-data-panel.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-data-panel.d.ts"
+  webpath: "/vz-projector/vz-projector-data-panel.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-input.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-input.html"
+  webpath: "/vz-projector/vz-projector-input.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-input.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-input.ts"
+  webpath: "/vz-projector/vz-projector-input.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-input.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-input.js"
+  webpath: "/vz-projector/vz-projector-input.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-input.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-input.d.ts"
+  webpath: "/vz-projector/vz-projector-input.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.html"
+  webpath: "/vz-projector/vz-projector-inspector-panel.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.ts"
+  webpath: "/vz-projector/vz-projector-inspector-panel.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.js"
+  webpath: "/vz-projector/vz-projector-inspector-panel.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-inspector-panel.d.ts"
+  webpath: "/vz-projector/vz-projector-inspector-panel.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-legend.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-legend.html"
+  webpath: "/vz-projector/vz-projector-legend.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-legend.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-legend.ts"
+  webpath: "/vz-projector/vz-projector-legend.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-legend.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-legend.js"
+  webpath: "/vz-projector/vz-projector-legend.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-legend.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-legend.d.ts"
+  webpath: "/vz-projector/vz-projector-legend.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.html"
+  webpath: "/vz-projector/vz-projector-metadata-card.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.ts"
+  webpath: "/vz-projector/vz-projector-metadata-card.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.js"
+  webpath: "/vz-projector/vz-projector-metadata-card.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-metadata-card.d.ts"
+  webpath: "/vz-projector/vz-projector-metadata-card.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.html"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.html"
+  webpath: "/vz-projector/vz-projector-projections-panel.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.ts"
+  webpath: "/vz-projector/vz-projector-projections-panel.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.js"
+  webpath: "/vz-projector/vz-projector-projections-panel.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-projections-panel.d.ts"
+  webpath: "/vz-projector/vz-projector-projections-panel.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-util.ts"
+  path: "tensorboard/plugins/projector/vz_projector/vz-projector-util.ts"
+  webpath: "/vz-projector/vz-projector-util.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-util.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-util.js"
+  webpath: "/vz-projector/vz-projector-util.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/vz-projector-util.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/vz-projector-util.d.ts"
+  webpath: "/vz-projector/vz-projector-util.d.ts"
+}

@@ -1,0 +1,273 @@
+#app {
+/**
+右侧内容展示
+*/
+  .main-container {
+    width: calc(100% - 200px);
+    height: auto;
+    box-shadow: 2px 2px 4px rgba(43, 48, 55, 0.1) inset;
+    min-height: 100%;
+    transition: margin-left .28s;
+    margin-left: $sideBarWidth;
+    position: relative;
+    background-color: #F1F3F6;
+    // border:1px solid #f00;
+    &.havetips {
+      top: 36px; // tips 的高度
+    }
+    	// 没有header
+    &.main-noheader {
+      margin-left: 0;
+      width: 100%;
+    }
+  }
+
+  /* 解决内容溢出问题 */
+.main-wrap {
+	height: calc(100% - 40px);
+	position: relative;
+	top: 40px;
+}
+.main-noheader {
+	height: 100%;
+	position: relative;
+	.app-main {
+		height: 100vh;
+		// border: 1px solid #f00;
+	}
+}
+
+.sidebar-container {
+  transition: width 0.28s;
+  width: $sideBarWidth !important;
+  background-color: $menuBg;
+  height: 100%;
+  position: absolute;
+  // margin-top: 40px;
+  font-size: 0px;
+  // top: 40px;  // 还要加上 license 文案的高度，如果没有文案 是40 有文案 是76
+  bottom: 0;
+  left: 0;
+  z-index: 1001;
+  overflow: hidden;
+  box-shadow: 2px 2px 4px rgba(43, 48, 55, 0.1);
+
+  // border: 1px solid #0f0;
+  &.havetips {
+    top: 76px;
+  }
+  &.sidebar-noheader {
+    // border: 1px solid #f00;
+    // top: 0;
+    display: none;
+  }
+  // reset dao-ui css
+  .horizontal-collapse-transition {
+    transition: 0s width ease-in-out, 0s padding-left ease-in-out, 0s padding-right ease-in-out;
+  }
+
+  // fixed：elementUI 自带滚动条未滚动--高度未明确计算
+  .el-scrollbar {
+    height: calc(100% - 40px); // height: 100%; => calc(100% - head_height)
+  }
+
+  .scrollbar-wrapper {
+    overflow-x: hidden !important;
+  }
+
+  .el-scrollbar__bar.is-vertical {
+    right: 0px;
+  }
+
+
+  &.has-logo {
+    .el-scrollbar {
+      height: calc(100% - 50px);
+    }
+  }
+
+  .is-horizontal {
+    display: none;
+  }
+
+  a {
+    display: inline-block;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .svg-icon {
+    margin-right: 8px;
+  }
+
+  .el-menu {
+    border: none;
+    height: 100%;
+    width: 100% !important;
+    .svg-icon {
+      vertical-align: middle;
+    }
+  }
+
+  // menu hover
+  .submenu-title-noDropdown,
+  .el-submenu__title {
+    &:hover {
+      background-color: $menuHover !important;
+    }
+  }
+  /deep/ .el-menu .el-menu-item,
+    .el-menu .el-submenu .el-submenu__title {
+      padding: 0 !important;
+      padding-left: 20px !important;
+    line-height: 30px !important;
+    height: 30px !important;
+    color: $subMenuActiveText !important;
+    // border: 1px solid #00f;
+  }
+  /deep/ .el-menu-item.is-active, .el-submenu .el-menu-item.is-active {
+    background: $menuActiveBg !important;
+  }
+
+  /deep/ .el-menu-item.is-active, .el-submenu .el-menu-item:hover {
+    background: $menuHoverBg !important;
+  }
+
+  .is-active>.el-submenu__title {
+    color: $subMenuActiveText !important;
+  }
+
+& .nest-menu .el-submenu>.el-submenu__title,
+  & .el-submenu .el-menu-item {
+    min-width: $sideBarWidth !important;
+    background-color: $subMenuBg !important;
+    &:hover {
+      background-color: $subMenuHover !important;
+    }
+  }
+}
+// 折叠图标
+/deep/.el-submenu .el-submenu__title .el-submenu__icon-arrow  {
+  visibility: hidden;
+  }
+  .hideSidebar {
+    .sidebar-container {
+      width: 54px !important;
+    }
+
+    .main-container {
+      margin-left: 54px;
+    }
+
+    .submenu-title-noDropdown {
+      padding: 0 !important;
+      position: relative;
+
+      .el-tooltip {
+        padding: 0 !important;
+
+        .svg-icon {
+          margin-left: 20px;
+        }
+      }
+    }
+
+    .el-submenu {
+      overflow: hidden;
+
+      &>.el-submenu__title {
+        padding: 0 !important;
+
+        .svg-icon {
+          margin-left: 20px;
+        }
+
+        .el-submenu__icon-arrow {
+          display: none;
+        }
+      }
+    }
+
+    .el-menu--collapse {
+      .el-submenu {
+        &>.el-submenu__title {
+          &>span {
+            height: 0;
+            width: 0;
+            overflow: hidden;
+            visibility: hidden;
+            display: inline-block;
+          }
+        }
+      }
+    }
+  }
+
+  .el-menu--collapse .el-menu .el-submenu {
+    min-width: $sideBarWidth !important;
+  }
+
+  // mobile responsive
+  .mobile {
+    .main-container {
+      margin-left: 0px;
+    }
+
+    .sidebar-container {
+      transition: transform .28s;
+      width: $sideBarWidth !important;
+    }
+
+    &.hideSidebar {
+      .sidebar-container {
+        pointer-events: none;
+        transition-duration: 0.3s;
+        transform: translate3d(-$sideBarWidth, 0, 0);
+      }
+    }
+  }
+
+  .withoutAnimation {
+
+    .main-container,
+    .sidebar-container {
+      transition: none;
+    }
+  }
+}
+
+// when menu collapsed
+.el-menu--vertical {
+  &>.el-menu {
+    .svg-icon {
+      margin-right: 16px;
+    }
+  }
+
+  .nest-menu .el-submenu>.el-submenu__title,
+  .el-menu-item {
+    &:hover {
+      // you can use $subMenuHover
+      background-color: $menuHover !important;
+    }
+  }
+
+  // the scroll bar appears when the subMenu is too long
+  >.el-menu--popup {
+    max-height: 100vh;
+    overflow-y: auto;
+
+    &::-webkit-scrollbar-track-piece {
+      background: #d3dce6;
+    }
+
+    &::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: #99a9bf;
+      border-radius: 20px;
+    }
+  }
+}

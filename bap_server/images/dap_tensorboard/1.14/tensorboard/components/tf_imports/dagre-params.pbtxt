@@ -1,0 +1,10 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/components/tf_imports:dagre"
+manifest: "com_lodash/com_lodash.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/lodash-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/graphlib-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/dagre-webfiles.pbtxt"

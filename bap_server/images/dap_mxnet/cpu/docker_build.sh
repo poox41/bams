@@ -1,0 +1,1 @@
+docker build -t daocloud.io/daocloud/dap_mxnet_1.4.1:cpu .

@@ -1,0 +1,11 @@
+label: "//tensorboard:assets"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/index.html"
+  path: "bazel-out/darwin-fastbuild/bin/tensorboard/components/index.html"
+  webpath: "/index.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/trace_viewer_index.html"
+  path: "bazel-out/darwin-fastbuild/bin/tensorboard/components/trace_viewer_index.html"
+  webpath: "/trace_viewer_index.html"
+}

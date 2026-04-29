@@ -1,0 +1,21 @@
+label: "//tensorboard/plugins/profile/memory_viewer/memory_usage:memory_usage"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.html"
+  path: "tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.html"
+  webpath: "/memory-viewer/memory-usage.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.ts"
+  webpath: "/memory-viewer/memory-usage.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.js"
+  webpath: "/memory-viewer/memory-usage.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/memory_usage/memory-usage.d.ts"
+  webpath: "/memory-viewer/memory-usage.d.ts"
+}

@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/beholder/tf_beholder_dashboard:tf_beholder_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/beholder/tf_beholder_dashboard/tf-beholder-dashboard.html"
+  path: "tensorboard/plugins/beholder/tf_beholder_dashboard/tf-beholder-dashboard.html"
+  webpath: "/tf-beholder-dashboard/tf-beholder-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/beholder/tf_beholder_dashboard/tf-beholder-info.html"
+  path: "tensorboard/plugins/beholder/tf_beholder_dashboard/tf-beholder-info.html"
+  webpath: "/tf-beholder-dashboard/tf-beholder-info.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/beholder/tf_beholder_dashboard/tf-beholder-video.html"
+  path: "tensorboard/plugins/beholder/tf_beholder_dashboard/tf-beholder-video.html"
+  webpath: "/tf-beholder-dashboard/tf-beholder-video.html"
+}

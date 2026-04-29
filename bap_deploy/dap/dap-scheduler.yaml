@@ -1,0 +1,59 @@
+kind: Deployment
+apiVersion: apps/v1
+metadata:
+  name: dap-scheduler
+  labels:
+    dce.daocloud.io/app: dap-scheduler
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      dce.daocloud.io/component: dap-scheduler
+  template:
+    metadata:
+      name: dap-scheduler
+      creationTimestamp: null
+      labels:
+        dce.daocloud.io/app: dap-scheduler
+        dce.daocloud.io/component: dap-scheduler
+    spec:
+      imagePullSecrets:
+        - name: harbor    
+      serviceAccountName: dap
+      volumes:
+        - name: configmap-363746ca
+          configMap:
+            name: dap-scheduler-config
+            items:
+              - key: config.toml
+                path: config.toml
+      containers:
+        - env:
+            - name: MYSQLDSN
+              value: root:dangerous@tcp(mysql:3306)/dap_dispatch_test?charset=utf8&parseTime=True&loc=Local
+          name: dap-scheduler
+          image: 10.70.12.9/daocloud/dap-scheduler:latest
+          resources:
+            limits:
+              cpu: 1000m
+              memory: '1Gi'
+            requests:
+              cpu: 300m
+              memory: '256Mi'
+
+---
+kind: Service
+apiVersion: v1
+metadata:
+  name: dap-scheduler
+  labels:
+    dce.daocloud.io/app: dap-scheduler
+spec:
+  ports:
+    - name: dap-scheduler-8080
+      protocol: TCP
+      port: 8080
+      targetPort: 8080
+  selector:
+    dce.daocloud.io/component: dap-scheduler
+  type: ClusterIP

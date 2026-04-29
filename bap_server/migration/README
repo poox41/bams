@@ -1,0 +1,26 @@
+Generic single-database configuration.
+
+# Usage
+
+每次提交了对数据库有更改的代码后，本地执行
+```
+export PYTHONPATH=`pwd`
+alembic -c static/config/alembic.ini upgrade head 
+alembic -c static/config/alembic.ini revision --autogenerate -m "v1.3.0"
+```
+，在`alembic/versions`文件夹中自动会生成迁移脚本。
+## 注意
+1. 尽可能只增加，不删除
+2. 注释掉downgrade内的代码
+3. 如果删除，请不用在migration里面进行删除字段，删除表操作，注释掉就行，另外，如果要删除的字段不运行为空，把字段修改为可为空，如下
+```
+op.alter_column('service_broker', 'base_url', nullable=True)
+```
+
+然后务必对自动生成的upgrade()和downgrade()函数进行检查。
+
+参考：
+
+1. http://alembic.zzzcomputing.com/en/latest/ops.html
+
+2. https://www.pythoncentral.io/migrate-sqlalchemy-databases-alembic/

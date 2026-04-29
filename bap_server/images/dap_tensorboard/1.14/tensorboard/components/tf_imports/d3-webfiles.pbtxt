@@ -1,0 +1,16 @@
+label: "//tensorboard/components/tf_imports:d3"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/d3.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_imports/d3.d.ts"
+  webpath: "/tf-imports/d3.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/d3.html"
+  path: "tensorboard/components/tf_imports/d3.html"
+  webpath: "/tf-imports/d3.html"
+}
+src {
+  longpath: "org_d3js/d3.min.js"
+  path: "external/org_d3js/d3.min.js"
+  webpath: "/tf-imports/d3.min.js"
+}

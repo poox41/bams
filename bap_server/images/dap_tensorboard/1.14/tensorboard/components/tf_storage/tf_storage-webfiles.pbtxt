@@ -1,0 +1,36 @@
+label: "//tensorboard/components/tf_storage:tf_storage"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/listeners.ts"
+  path: "tensorboard/components/tf_storage/listeners.ts"
+  webpath: "/tf-storage/listeners.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/listeners.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_storage/listeners.js"
+  webpath: "/tf-storage/listeners.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/listeners.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_storage/listeners.d.ts"
+  webpath: "/tf-storage/listeners.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/storage.ts"
+  path: "tensorboard/components/tf_storage/storage.ts"
+  webpath: "/tf-storage/storage.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/storage.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_storage/storage.js"
+  webpath: "/tf-storage/storage.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/storage.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_storage/storage.d.ts"
+  webpath: "/tf-storage/storage.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_storage/tf-storage.html"
+  path: "tensorboard/components/tf_storage/tf-storage.html"
+  webpath: "/tf-storage/tf-storage.html"
+}

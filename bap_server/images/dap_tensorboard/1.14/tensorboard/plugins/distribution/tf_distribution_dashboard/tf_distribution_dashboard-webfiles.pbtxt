@@ -1,0 +1,11 @@
+label: "//tensorboard/plugins/distribution/tf_distribution_dashboard:tf_distribution_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/distribution/tf_distribution_dashboard/tf-distribution-dashboard.html"
+  path: "tensorboard/plugins/distribution/tf_distribution_dashboard/tf-distribution-dashboard.html"
+  webpath: "/tf-distribution-dashboard/tf-distribution-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/distribution/tf_distribution_dashboard/tf-distribution-loader.html"
+  path: "tensorboard/plugins/distribution/tf_distribution_dashboard/tf-distribution-loader.html"
+  webpath: "/tf-distribution-dashboard/tf-distribution-loader.html"
+}

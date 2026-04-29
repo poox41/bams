@@ -1,0 +1,6 @@
+label: "//tensorboard/components:trace_viewer"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/trace_viewer.html"
+  path: "tensorboard/components/trace_viewer.html"
+  webpath: "/trace_viewer.html"
+}

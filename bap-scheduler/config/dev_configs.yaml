@@ -1,0 +1,24 @@
+hashids:
+  length: 12
+  secret: 6ab6122836cfef95f8db
+language:
+  local: zh-cn
+mail:
+  host: smtp.163.com
+  pass: ""
+  port: 465
+  to: ""
+  user: ""
+mysql:
+  base:
+    connmaxlifetime: 60
+    maxidleconn: 30
+    maxopenconn: 10
+  writeDSN: root:dangerous@tcp(10.50.120.5:30972)/scheduler?charset=utf8&parseTime=True&loc=Local
+server:
+  mode: release
+defaultclient:
+  enable: true
+  host: 10.50.120.5
+  port: 11081
+  accesstoken: eyJhbGciOiJSUzI1NiIsImtpZCI6ImRubm1RaEdmWmNPTGhsdzUwWDdOTUhadWJvRUdzZ05vcXNrajNsS3VUaHMifQ.eyJpc3MiOiJrdWJlcm5ldGVzL3NlcnZpY2VhY2NvdW50Iiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9uYW1lc3BhY2UiOiJkYXAtc3lzdGVtIiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9zZWNyZXQubmFtZSI6ImRhcC10b2tlbi05ajRuNSIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VydmljZS1hY2NvdW50Lm5hbWUiOiJkYXAiLCJrdWJlcm5ldGVzLmlvL3NlcnZpY2VhY2NvdW50L3NlcnZpY2UtYWNjb3VudC51aWQiOiJkNDYyNWRjZi1jOTYyLTQ2Y2EtODU0Yy0xNDBiMjY3YzI4MjYiLCJzdWIiOiJzeXN0ZW06c2VydmljZWFjY291bnQ6ZGFwLXN5c3RlbTpkYXAifQ.T5Ewce9OgTf3xs9kW6nkR1uMg2akuAYSVGOCahmTOHP3Am0buFU0-lx7IxATDiOMlOA6vGh0um68Z2J0vuxBdgFkvIq4bL5ZXz_p2FU5YI6JYbiNIe4Y7XktOWZr-Q_IWiB5QKpu5Ud4enSkBR5B-m92D5Z4zocTm_wDBFyLjsWwlDvRBPjbm1yElnGfephHmFcwV9HhPe1j4KK7aAJ18C8bKm9rLRkeDvAMlFvcZDfkT0VIlZCx34l8_heENn8SuHTGCeZOiMMK9KWxQ67RAeC9Wr2CKSWmoZrPEa0_O0zGleyatsesoW42gIHuhcBlCm2U-1xBl_dEJjsEznT9uw

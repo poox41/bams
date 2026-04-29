@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_sessions_pane:tf_hparams_sessions_pane"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_sessions_pane/tf-hparams-sessions-pane.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_sessions_pane/tf-hparams-sessions-pane.html"
+  webpath: "/tf-hparams-sessions-pane/tf-hparams-sessions-pane.html"
+}

@@ -1,0 +1,166 @@
+label: "//tensorboard/components/tf_dashboard_common:tf_dashboard_common"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/array-update-helper.html"
+  path: "tensorboard/components/tf_dashboard_common/array-update-helper.html"
+  webpath: "/tf-dashboard-common/array-update-helper.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/array-update-helper.ts"
+  path: "tensorboard/components/tf_dashboard_common/array-update-helper.ts"
+  webpath: "/tf-dashboard-common/array-update-helper.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/array-update-helper.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/array-update-helper.js"
+  webpath: "/tf-dashboard-common/array-update-helper.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/array-update-helper.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/array-update-helper.d.ts"
+  webpath: "/tf-dashboard-common/array-update-helper.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/dashboard-style.html"
+  path: "tensorboard/components/tf_dashboard_common/dashboard-style.html"
+  webpath: "/tf-dashboard-common/dashboard-style.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/data-loader-behavior.html"
+  path: "tensorboard/components/tf_dashboard_common/data-loader-behavior.html"
+  webpath: "/tf-dashboard-common/data-loader-behavior.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/data-loader-behavior.ts"
+  path: "tensorboard/components/tf_dashboard_common/data-loader-behavior.ts"
+  webpath: "/tf-dashboard-common/data-loader-behavior.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/data-loader-behavior.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/data-loader-behavior.js"
+  webpath: "/tf-dashboard-common/data-loader-behavior.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/data-loader-behavior.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/data-loader-behavior.d.ts"
+  webpath: "/tf-dashboard-common/data-loader-behavior.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/run-color-style.html"
+  path: "tensorboard/components/tf_dashboard_common/run-color-style.html"
+  webpath: "/tf-dashboard-common/run-color-style.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/scrollbar-style.html"
+  path: "tensorboard/components/tf_dashboard_common/scrollbar-style.html"
+  webpath: "/tf-dashboard-common/scrollbar-style.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tensorboard-color.html"
+  path: "tensorboard/components/tf_dashboard_common/tensorboard-color.html"
+  webpath: "/tf-dashboard-common/tensorboard-color.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-dashboard-layout.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-dashboard-layout.html"
+  webpath: "/tf-dashboard-common/tf-dashboard-layout.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-downloader.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-downloader.html"
+  webpath: "/tf-dashboard-common/tf-downloader.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-dropdown-trigger.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-dropdown-trigger.html"
+  webpath: "/tf-dashboard-common/tf-dropdown-trigger.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.html"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-dropdown.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.ts"
+  path: "tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.ts"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-dropdown.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.js"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-dropdown.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-dropdown.d.ts"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-dropdown.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.html"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-list.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.ts"
+  path: "tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.ts"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-list.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.js"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-list.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-filterable-checkbox-list.d.ts"
+  webpath: "/tf-dashboard-common/tf-filterable-checkbox-list.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-multi-checkbox.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-multi-checkbox.html"
+  webpath: "/tf-dashboard-common/tf-multi-checkbox.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-multi-checkbox.ts"
+  path: "tensorboard/components/tf_dashboard_common/tf-multi-checkbox.ts"
+  webpath: "/tf-dashboard-common/tf-multi-checkbox.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-multi-checkbox.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-multi-checkbox.js"
+  webpath: "/tf-dashboard-common/tf-multi-checkbox.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-multi-checkbox.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-multi-checkbox.d.ts"
+  webpath: "/tf-dashboard-common/tf-multi-checkbox.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-no-data-warning.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-no-data-warning.html"
+  webpath: "/tf-dashboard-common/tf-no-data-warning.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-option-selector.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-option-selector.html"
+  webpath: "/tf-dashboard-common/tf-option-selector.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-regex-group.html"
+  path: "tensorboard/components/tf_dashboard_common/tf-regex-group.html"
+  webpath: "/tf-dashboard-common/tf-regex-group.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-regex-group.ts"
+  path: "tensorboard/components/tf_dashboard_common/tf-regex-group.ts"
+  webpath: "/tf-dashboard-common/tf-regex-group.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-regex-group.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-regex-group.js"
+  webpath: "/tf-dashboard-common/tf-regex-group.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_dashboard_common/tf-regex-group.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_dashboard_common/tf-regex-group.d.ts"
+  webpath: "/tf-dashboard-common/tf-regex-group.d.ts"
+}

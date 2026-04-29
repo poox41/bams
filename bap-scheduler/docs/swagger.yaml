@@ -1,0 +1,393 @@
+basePath: /
+definitions:
+  task.CallBackModel:
+    properties:
+      newStatus:
+        type: string
+      oldStatus:
+        type: string
+      taskId:
+        type: string
+    type: object
+  task.ContainerCreateInfo:
+    properties:
+      args:
+        items:
+          type: string
+        type: array
+      commands:
+        items:
+          type: string
+        type: array
+      envs:
+        items:
+          $ref: '#/definitions/task.EnvInfo'
+        type: array
+      image:
+        type: string
+      mounts:
+        items:
+          $ref: '#/definitions/task.VolumeMounts'
+        type: array
+      ports:
+        items:
+          type: integer
+        type: array
+      resource:
+        $ref: '#/definitions/task.ResourceInfo'
+      work_dir:
+        type: string
+    required:
+    - image
+    - mounts
+    type: object
+  task.CreateDeploymentTask:
+    properties:
+      containers:
+        items:
+          $ref: '#/definitions/task.ContainerCreateInfo'
+        type: array
+      enable_secret:
+        type: boolean
+      enable_service:
+        type: boolean
+      init_container:
+        $ref: '#/definitions/task.ContainerCreateInfo'
+      meta_info:
+        $ref: '#/definitions/task.MetaInfo'
+      name:
+        description: Deployment名称
+        type: string
+      replicas:
+        description: 副本数
+        type: integer
+      secret_info:
+        $ref: '#/definitions/task.SecretCreateInfo'
+      service_info:
+        $ref: '#/definitions/task.ServiceCreateInfo'
+      volumes:
+        items:
+          $ref: '#/definitions/task.Volume'
+        type: array
+    required:
+    - containers
+    - meta_info
+    - name
+    - replicas
+    type: object
+  task.CreateJobTask:
+    properties:
+      containers:
+        items:
+          $ref: '#/definitions/task.ContainerCreateInfo'
+        type: array
+      enable_secret:
+        type: boolean
+      enable_service:
+        description: 是否开启Service
+        type: boolean
+      job_id:
+        type: string
+      meta_info:
+        $ref: '#/definitions/task.MetaInfo'
+      secret_info:
+        $ref: '#/definitions/task.SecretCreateInfo'
+      service_info:
+        $ref: '#/definitions/task.ServiceCreateInfo'
+      volumes:
+        items:
+          $ref: '#/definitions/task.Volume'
+        type: array
+    required:
+    - job_id
+    - meta_info
+    type: object
+  task.DeploymentStatusInfo:
+    properties:
+      orderStatus:
+        description: READY,PROCESSING,FINISHED
+        type: string
+      serviceStatus:
+        $ref: '#/definitions/task.ServiceStatus'
+        description: 创建的Service的信息
+      statusInfo:
+        description: 状态详情
+        type: string
+      taskId:
+        type: string
+      taskStatus:
+        description: WAITING 排队中 ,CREATING 创建中 ,RUNNING 运行中 ,FAILED 失败 ,STOP 停止 ,CANCEL
+          取消 ,DELETED 资源删除
+        type: string
+    type: object
+  task.EnvInfo:
+    properties:
+      name:
+        type: string
+      value:
+        type: string
+    required:
+    - name
+    - value
+    type: object
+  task.JobStatusInfo:
+    properties:
+      orderStatus:
+        description: READY,PROCESSING,FINISHED
+        type: string
+      serviceStatus:
+        $ref: '#/definitions/task.ServiceStatus'
+        description: 创建的Service的信息
+      statusInfo:
+        description: 状态详情
+        type: string
+      taskId:
+        type: string
+      taskStatus:
+        description: WAITING 排队中 ,CREATING 创建中 ,RUNNING 运行中 ,FAILED 失败 ,SUCCESS 成功
+          , STOP 停止 ,CANCEL 取消 ,DELETED 资源删除
+        type: string
+    type: object
+  task.KeyToPath:
+    properties:
+      key:
+        type: string
+      mode:
+        type: integer
+      path:
+        type: string
+    type: object
+  task.MetaInfo:
+    properties:
+      callback_url:
+        description: 状态变更的回调URL，可以留空
+        type: string
+      namespace:
+        description: 租户的命名空间
+        type: string
+      task_id:
+        description: Task的ID
+        type: string
+    required:
+    - namespace
+    - task_id
+    type: object
+  task.ResourceInfo:
+    properties:
+      limit:
+        $ref: '#/definitions/task.Resources'
+      request:
+        $ref: '#/definitions/task.Resources'
+    type: object
+  task.Resources:
+    properties:
+      cpu:
+        description: CPU，每个逻辑核心被分为1000份，例 1500=1.5核
+        type: integer
+      gpu:
+        type: integer
+      memory:
+        description: 内存，单位 MiB
+        type: integer
+    type: object
+  task.SecretCreateInfo:
+    properties:
+      data:
+        additionalProperties:
+          items:
+            type: integer
+          type: array
+        type: object
+      immutable:
+        type: boolean
+      name:
+        type: string
+      string_data:
+        additionalProperties:
+          type: string
+        type: object
+      type:
+        type: string
+    required:
+    - name
+    type: object
+  task.SecretVolumeInfo:
+    properties:
+      defaultMode:
+        type: integer
+      items:
+        items:
+          $ref: '#/definitions/task.KeyToPath'
+        type: array
+      name:
+        type: string
+      type:
+        type: string
+    required:
+    - name
+    type: object
+  task.ServiceCreateInfo:
+    properties:
+      port:
+        description: 数组的每个值和targetPort的都应该一一对应
+        items:
+          type: integer
+        type: array
+      service_name:
+        type: string
+      target_port:
+        description: 数组的每个值和Port的都应该一一对应
+        items:
+          type: integer
+        type: array
+    required:
+    - service_name
+    type: object
+  task.ServicePortStatus:
+    properties:
+      nodePort:
+        type: integer
+      port:
+        type: integer
+      targetPort:
+        type: integer
+    type: object
+  task.ServiceStatus:
+    properties:
+      clusterIP:
+        type: string
+      ports:
+        items:
+          $ref: '#/definitions/task.ServicePortStatus'
+        type: array
+    type: object
+  task.Volume:
+    properties:
+      host_path:
+        type: string
+      name:
+        type: string
+      secret:
+        $ref: '#/definitions/task.SecretVolumeInfo'
+    required:
+    - name
+    type: object
+  task.VolumeMounts:
+    properties:
+      mount_path:
+        type: string
+      name:
+        type: string
+    required:
+    - mount_path
+    - name
+    type: object
+info:
+  contact: {}
+  license:
+    name: MIT
+    url: https://github.com/daocloud/dap-base/blob/master/LICENSE
+  title: 任务调度服务
+  version: "2.0"
+paths:
+  /example:
+    post:
+      parameters:
+      - description: issue params
+        in: body
+        name: data
+        required: true
+        schema:
+          $ref: '#/definitions/task.CallBackModel'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: 成功后返回
+      summary: 回调服务样例
+  /task/{taskId}/cancel:
+    post:
+      produces:
+      - application/json
+      responses: {}
+      summary: 取消排队中的Task
+  /task/{taskId}/delete:
+    post:
+      produces:
+      - application/json
+      responses: {}
+      summary: 删除在K8S中的资源
+  /task/{taskId}/restart:
+    post:
+      produces:
+      - application/json
+      responses: {}
+      summary: 重启 停止 状态的Task
+  /task/{taskId}/stop:
+    post:
+      produces:
+      - application/json
+      responses: {}
+      summary: 停止运行状态的Task
+  /task/deployment/{taskId}/status:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: 成功后返回
+          schema:
+            $ref: '#/definitions/task.DeploymentStatusInfo'
+      summary: Deployment类型状态
+  /task/deployment/create:
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: issue params
+        in: body
+        name: data
+        required: true
+        schema:
+          $ref: '#/definitions/task.CreateDeploymentTask'
+      produces:
+      - application/json
+      responses: {}
+      summary: 创建Deployment类型的任务
+  /task/job/{taskId}/status:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: 成功后返回
+          schema:
+            $ref: '#/definitions/task.JobStatusInfo'
+      summary: Job类型状态
+  /task/job/create:
+    post:
+      consumes:
+      - application/json
+      parameters:
+      - description: issue params
+        in: body
+        name: data
+        required: true
+        schema:
+          $ref: '#/definitions/task.CreateJobTask'
+      produces:
+      - application/json
+      responses: {}
+      summary: 创建JOB类型的任务
+  /task/namespace/{namespace}/delete:
+    post:
+      produces:
+      - application/json
+      responses: {}
+      summary: 删除在制定namespace下的任务
+securityDefinitions:
+  LoginToken:
+    in: header
+    name: token
+    type: apiKey
+swagger: "2.0"

@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard:tf_confusion_matrix"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard/tf-confusion-matrix.html"
+  path: "tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard/tf-confusion-matrix.html"
+  webpath: "/tf-interactive-inference-dashboard/tf-confusion-matrix.html"
+}

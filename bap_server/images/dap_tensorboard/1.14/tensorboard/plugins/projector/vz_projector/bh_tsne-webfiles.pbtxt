@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/projector/vz_projector:bh_tsne"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/bh_tsne.ts"
+  path: "tensorboard/plugins/projector/vz_projector/bh_tsne.ts"
+  webpath: "/vz-projector/bh_tsne.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/bh_tsne.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/bh_tsne.js"
+  webpath: "/vz-projector/bh_tsne.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/bh_tsne.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/projector/vz_projector/bh_tsne.d.ts"
+  webpath: "/vz-projector/bh_tsne.d.ts"
+}

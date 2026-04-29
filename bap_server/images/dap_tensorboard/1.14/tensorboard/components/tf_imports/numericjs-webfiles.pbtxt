@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:numericjs"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/numericjs.html"
+  path: "tensorboard/components/tf_imports/numericjs.html"
+  webpath: "/tf-imports/numericjs.html"
+}
+src {
+  longpath: "com_numericjs/numeric.js"
+  path: "external/com_numericjs/numeric.js"
+  webpath: "/tf-imports/numeric.js"
+}

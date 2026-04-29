@@ -1,0 +1,266 @@
+@import '@/styles/mixin.scss';
+@import '@/styles/variables.scss';
+@import '@/styles/common.scss';
+
+body {
+	background: #f5f7fa;
+}
+/*项目下sidebar样式、图标设置*/
+#app .sidebar-container .el-menu .el-submenu .el-submenu__title {
+	font-size: 14px;
+	height: 50px;
+	line-height: 50px;
+	color: #ffffff !important;
+}
+#app .sidebar-container .el-menu .el-menu-item {
+	height: 50px;
+	line-height: 50px;
+	font-size: 14px;
+	color: #ffffff !important;
+}
+// 解决左侧菜单栏高度被覆盖的问题
+.menu-item-algin-style .el-menu-item {
+  height: 30px  !important;
+  line-height: 19px !important;
+}
+#app .sidebar-container .el-menu .el-menu-item.is-active {
+	position: relative;
+	font-size: 14px;
+	background: #f5f7fa;
+}
+
+#app .sidebar-container .el-submenu .el-menu-item .svg-icon {
+	width: 0.4rem;
+	height: 0.4rem;
+}
+
+/* 面包屑 */
+.main-container .nav-breadcrumb {
+  background-color: #fff;
+  // margin-bottom: 10px;
+  border-bottom: 1px solid #E4E7ED;
+}
+//全局样式
+.app-container {
+  height: calc(100vh - 81px);
+  min-height: calc(100vh - 81px);
+  overflow: auto;
+
+  & > .el-tabs {
+    .el-tabs__header {
+      background-color: #fff;
+      margin: 0;
+      // margin: 0 -20px; // 与app-container pd20相对应
+    }
+    // .el-tabs__nav-wrap {
+      // padding: 0 20px;
+    // }
+    .el-tabs__content {
+      padding: 20px;
+      margin: 0;
+    }
+  }
+  & .header-zero-space {
+    margin-left: -20px !important; // 头部零间距时，-20与padding20对应
+    margin-right: -20px !important;
+  }
+}
+.app-container-has-tip {
+  height: calc(100vh - 81px - 36px);
+  min-height: calc(100vh - 81px - 36px);
+}
+
+// exit tips
+.app-container-has-tip.app-container {
+  min-height: calc(100vh - 81px - 36px - 40px); // margin 20*2
+}
+
+// .module-container-card-dw {
+//   background-color: #fff;
+//   margin: 20px;
+//   padding: 20px;
+//   // 默认页面高度不随内容而增加，如主要页面的index；如果页面高度随内容而变，则需在特定的页面添加 height: auto，如创建灰度发布的页面
+//   // height: auto; // fixed:两个滚动条
+//   height: calc(100vh - 81px - 40px);
+//   min-height: calc(100vh - 81px - 40px);
+//   @extend %shadow;
+//   @include border-radius(4px);
+// }
+
+// .module-container-card-df {
+//   background-color: $bgGrayColor;
+//   margin: 20px;
+//   padding: 20px;
+//   // 默认页面高度不随内容而增加，如主要页面的index；如果页面高度随内容而变，则需在特定的页面添加 height: auto，如创建灰度发布的页面
+//   // height: auto; // fixed:两个滚动条
+//   height: calc(100vh - 81px - 40px); // 81 = navbar 40 + breamcrumb 41; 40 = margin 20 * 2
+//   min-height: calc(100vh - 81px - 40px);
+//   @extend %shadow;
+//   @include border-radius(4px);
+// }
+
+
+
+// .module-container-default {
+//   background-color: $bgGrayColor;
+//   padding: 0 20px;
+// }
+// .module-container-white {
+//   background-color: #fff;
+//   padding: 0 20px;
+// }
+
+/** table-header */
+.table-header {
+  background-color: #F5F7FA !important;
+  box-shadow: 0px 1px 0px 0px #E4E7ED,0px -1px 0px 0px #E4E7ED;
+}
+.table-btn {
+  padding: 0px !important;
+}
+
+.box-avatar {
+	float: left;
+	display: block;
+	width: 80px;
+	height: 80px;
+	border: 1px solid #eee;
+	margin-right: 10px;
+	line-height: 80px;
+	text-align: center;
+	font-size: 26px;
+	color: #ccc;
+	background: #f9f9f9;
+}
+
+/*滚动条样式*/
+.sc::-webkit-scrollbar {
+	/*滚动条整体样式*/
+	width: 0px; /*高宽分别对应横竖滚动条的尺寸*/
+	height: 0px;
+}
+.sc::-webkit-scrollbar-thumb {
+	/*滚动条里面小方块*/
+	border-radius: 5px;
+	-webkit-box-shadow: inset 0 0 5px rgba(238, 235, 235, 0.2);
+	background: rgba(0, 0, 0, 0.15);
+}
+.sc::-webkit-scrollbar-track {
+	/*滚动条里面轨道*/
+	-webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+	border-radius: 0;
+	background: rgba(0, 0, 0, 0.1);
+}
+
+/* fixed ********** 内容溢出 tooltip ********** */
+.tooltip-wrap {
+  display: inline-block;
+  line-height: inherit;
+  word-break: break-all;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+// fixed: label min-width
+.label-width100 {
+  display: inline-block;
+  min-width: 100px;
+}
+
+.label-width80 {
+  display: inline-block;
+  min-width: 80px;
+}
+
+.label-width60 {
+  display: inline-block;
+  min-width: 60px;
+}
+
+.label-width40 {
+  display: inline-block;
+  min-width: 60px;
+}
+
+.label-width30 {
+  display: inline-block;
+  min-width: 30px;
+}
+
+/* ***** 列表的头部搜索条件、按钮***** */
+.header-container {
+  text-align: initial;
+  .header-col {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    height: auto;
+    /* margin-bottom20px = margin 10px + .header-item:margin-bottom10px */
+    /* margin-bottom: 10px; */
+  }
+
+  .label {
+    text-align: right;
+    color: #333;
+    font-size: 14px;
+  }
+
+  .header-item {
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+
+  .header-item.btn,
+  .header-left .header-item {
+    margin-left: 0px !important;
+    /* 10 = 6 + 4（el-button 自带 4px） */
+    margin-right: 6px !important;
+  }
+
+  .header-right .header-item:not(:last-child) {
+    margin-right: 6px;
+  }
+
+  /* 搜索框 */
+  .search-group {
+    display: inline-block;
+  }
+
+  .search-group.margin20 {
+    display: inline-block;
+    margin: 0 16px
+  }
+
+  .search-group.margin10 {
+    display: inline-block;
+    margin: 0 6px
+  }
+
+  .search-group .group-item:not(:last-child) {
+    margin-right: 6px;
+  }
+
+  .search-group .group-item.btn {
+    width: 80px;
+  }
+}
+/* ********** header end ********** */
+
+/* ********** dialog 600px设置start ********** */
+body .dialog-600px .item-value .el-input .el-input__inner{
+  width: 307px;
+}
+body .dialog-600px .item-input .el-input, .dialog-600px .item-input .el-select .el-input {
+  width: 420px;
+}
+body .el-dialog .el-dialog__body {
+  padding: 20px 0 20px 20px;
+}
+body .dialog-600px .el-input--medium .el-input__inner {
+  height: 32px !important;
+}
+/* ********** dialog 600px设置end ********** */

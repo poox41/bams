@@ -1,0 +1,141 @@
+label: "//tensorboard/components/tf_backend:tf_backend"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/backend.ts"
+  path: "tensorboard/components/tf_backend/backend.ts"
+  webpath: "/tf-backend/backend.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/backend.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/backend.js"
+  webpath: "/tf-backend/backend.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/backend.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/backend.d.ts"
+  webpath: "/tf-backend/backend.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/baseStore.ts"
+  path: "tensorboard/components/tf_backend/baseStore.ts"
+  webpath: "/tf-backend/baseStore.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/baseStore.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/baseStore.js"
+  webpath: "/tf-backend/baseStore.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/baseStore.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/baseStore.d.ts"
+  webpath: "/tf-backend/baseStore.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/canceller.ts"
+  path: "tensorboard/components/tf_backend/canceller.ts"
+  webpath: "/tf-backend/canceller.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/canceller.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/canceller.js"
+  webpath: "/tf-backend/canceller.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/canceller.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/canceller.d.ts"
+  webpath: "/tf-backend/canceller.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/environmentStore.ts"
+  path: "tensorboard/components/tf_backend/environmentStore.ts"
+  webpath: "/tf-backend/environmentStore.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/environmentStore.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/environmentStore.js"
+  webpath: "/tf-backend/environmentStore.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/environmentStore.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/environmentStore.d.ts"
+  webpath: "/tf-backend/environmentStore.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/experimentsStore.ts"
+  path: "tensorboard/components/tf_backend/experimentsStore.ts"
+  webpath: "/tf-backend/experimentsStore.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/experimentsStore.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/experimentsStore.js"
+  webpath: "/tf-backend/experimentsStore.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/experimentsStore.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/experimentsStore.d.ts"
+  webpath: "/tf-backend/experimentsStore.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/requestManager.ts"
+  path: "tensorboard/components/tf_backend/requestManager.ts"
+  webpath: "/tf-backend/requestManager.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/requestManager.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/requestManager.js"
+  webpath: "/tf-backend/requestManager.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/requestManager.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/requestManager.d.ts"
+  webpath: "/tf-backend/requestManager.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/router.ts"
+  path: "tensorboard/components/tf_backend/router.ts"
+  webpath: "/tf-backend/router.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/router.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/router.js"
+  webpath: "/tf-backend/router.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/router.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/router.d.ts"
+  webpath: "/tf-backend/router.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/runsStore.ts"
+  path: "tensorboard/components/tf_backend/runsStore.ts"
+  webpath: "/tf-backend/runsStore.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/runsStore.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/runsStore.js"
+  webpath: "/tf-backend/runsStore.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/runsStore.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/runsStore.d.ts"
+  webpath: "/tf-backend/runsStore.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/tf-backend.html"
+  path: "tensorboard/components/tf_backend/tf-backend.html"
+  webpath: "/tf-backend/tf-backend.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/urlPathHelpers.ts"
+  path: "tensorboard/components/tf_backend/urlPathHelpers.ts"
+  webpath: "/tf-backend/urlPathHelpers.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/urlPathHelpers.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/urlPathHelpers.js"
+  webpath: "/tf-backend/urlPathHelpers.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/urlPathHelpers.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/urlPathHelpers.d.ts"
+  webpath: "/tf-backend/urlPathHelpers.d.ts"
+}

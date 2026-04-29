@@ -1,0 +1,16 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard:tf_inference_viewer"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/webcomponentsjs-webfiles.pbtxt"
+manifest: "org_polymer_webcomponentsjs/org_polymer_webcomponentsjs.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/polymer-webfiles.pbtxt"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_polymer_iron_flex_layout/org_polymer_iron_flex_layout.pbtxt"
+manifest: "org_polymer_iron_meta/org_polymer_iron_meta.pbtxt"
+manifest: "org_polymer_iron_icon/org_polymer_iron_icon.pbtxt"
+manifest: "org_polymer_iron_iconset_svg/org_polymer_iron_iconset_svg.pbtxt"
+manifest: "org_polymer_iron_icons/org_polymer_iron_icons.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/interactive_inference/tf_interactive_inference_dashboard/tf_inference_viewer-webfiles.pbtxt"

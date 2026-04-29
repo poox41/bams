@@ -1,0 +1,11 @@
+label: "//tensorboard/plugins/audio/tf_audio_dashboard:tf_audio_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/audio/tf_audio_dashboard/tf-audio-dashboard.html"
+  path: "tensorboard/plugins/audio/tf_audio_dashboard/tf-audio-dashboard.html"
+  webpath: "/tf-audio-dashboard/tf-audio-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/audio/tf_audio_dashboard/tf-audio-loader.html"
+  path: "tensorboard/plugins/audio/tf_audio_dashboard/tf-audio-loader.html"
+  webpath: "/tf-audio-dashboard/tf-audio-loader.html"
+}

@@ -1,0 +1,141 @@
+# accessCode 定义规范： 每一个菜单下针对某种资源的管理
+# desc： 每个菜单下增加描述
+- title: 数据集管理中心
+  code: dataSetCenter
+  class: icon-shuju
+  child:
+    - name: 文件管理
+      class: icon-wenjianguanli
+      code: FileManage
+      button:
+        - name: 文件系统管理
+          accessCode: fileSystem.manage
+
+    - name: 数据工作区
+      class: icon-gongzuoqu
+      code: DataWorkSpaceList
+      button:
+        - name: 查看工作区
+          accessCode: workspace.query
+        - name: 查看标注任务
+          accessCode: annotation.query
+        - name: 管理工作区
+          accessCode: workspace.manage
+        - name: 管理标注任务
+          accessCode: annotation.manage
+
+    - name: 数据集
+      class: icon-shujuji
+      code: DatasetList
+      button:
+        - name: 查看数据集
+          accessCode: dataset.query
+        - name: 管理数据集
+          accessCode: dataset.manage
+
+    - name: 标签组
+      class: icon-biaoqianzu
+      code: TagList
+      button:
+        - name: 查看标签
+          accessCode: label.query
+        - name: 管理标签
+          accessCode: label.manage
+
+    - name: 协作标注任务
+      class: icon-biaozhurenwu
+      code: TeamAnnotationTaskList
+      button:
+        - name: 查看协作标注任务
+          accessCode: teamAnnotation.query
+
+- title: 模型开发中心
+  code: modelDevelopCenter
+  class: icon-moxingkaifa
+  child:
+    - name: 算法开发
+      class: icon-suanfa
+      code: AlgorithmList
+      button:
+        - name: 查看项目列表
+          accessCode: algorithmProject.query
+        - name: 管理算法项目
+          accessCode: algorithmProject.manage
+        - name: 工作台管理
+          accessCode: workbench.manage
+
+    - name: 模型训练
+      class: icon-moxingxunlian
+      code: ProjectList
+      button:
+        - name: 查看训练任务
+          accessCode: trainTask.query
+        - name: 训练任务管理
+          accessCode: trainTask.manage
+
+- title: 模型仓库中心
+  code: modelStoreCenter
+  class: icon-moxingcangku
+  child:
+    - name: 模型仓库
+      class: icon-moxingcangku
+      code: ModelRepoList
+      button:
+        - name: 查看模型
+          accessCode: modelRepo.query
+        - name: 查看模型推理
+          accessCode: modelPredict.query
+        - name: 管理模型
+          accessCode: modelRepo.manage
+        - name: 管理模型推理
+          accessCode: modelPredict.manage
+    - name: 模型服务
+      class: icon-moxingfuwu
+      code: ServingList
+      button:
+        - name: 查看模型服务
+          accessCode: modelServe.query
+        - name: 管理模型服务
+          accessCode: modelServe.manage
+    - name: 模型压缩
+      class: icon-moxingyasuo
+      code: ModelCompression
+      button:
+        - name: 查看压缩任务
+          accessCode: modelCompress.query
+        - name: 管理压缩任务
+          accessCode: modelCompress.manage
+    - name: 模型镜像
+      class: icon-moxingjingxiang
+      code: MirrorList
+      button:
+        - name: 查看模型镜像
+          accessCode: modelMirror.query
+        - name: 管理模型镜像
+          accessCode: modelMirror.manage
+- title: 项目组设置
+  code: tenantManagement
+  class: icon-zuhu
+  child:
+    - name: 成员管理
+      class: icon-yonghu
+      code: MembersManagement
+      button:
+        - name: 查看成员
+          accessCode: member.query
+        - name: 管理成员
+          accessCode: member.manage
+    - name: 审计日志
+      class: icon-shenjirizhi
+      code: AuditLog
+      button:
+        - accessCode: auditLog.query
+          name: 查看日志
+    - name: 资源任务管理
+      class: icon-ziyuanrenwuguanli
+      code: ResourceTaskManagement
+      button:
+        - accessCode: resourcesTask.query
+          name: 查看资源任务
+        - accessCode: resourcesTask.manage
+          name: 管理任务

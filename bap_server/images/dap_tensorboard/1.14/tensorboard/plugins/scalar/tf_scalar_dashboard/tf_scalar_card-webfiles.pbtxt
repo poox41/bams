@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/scalar/tf_scalar_dashboard:tf_scalar_card"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/scalar/tf_scalar_dashboard/tf-scalar-card.html"
+  path: "tensorboard/plugins/scalar/tf_scalar_dashboard/tf-scalar-card.html"
+  webpath: "/tf-scalar-dashboard/tf-scalar-card.html"
+}

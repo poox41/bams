@@ -1,0 +1,8 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/projector/vz_projector:bh_tsne"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/sptree-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/projector/vz_projector/bh_tsne-webfiles.pbtxt"

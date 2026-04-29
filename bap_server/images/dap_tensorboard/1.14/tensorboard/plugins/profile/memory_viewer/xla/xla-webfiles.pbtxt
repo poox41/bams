@@ -1,0 +1,81 @@
+label: "//tensorboard/plugins/profile/memory_viewer/xla:xla"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/xla.html"
+  path: "tensorboard/plugins/profile/memory_viewer/xla/xla.html"
+  webpath: "/memory-viewer/xla.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/shape.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/xla/shape.ts"
+  webpath: "/memory-viewer/shape.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/shape.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/shape.js"
+  webpath: "/memory-viewer/shape.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/shape.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/shape.d.ts"
+  webpath: "/memory-viewer/shape.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/logical-buffer.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/xla/logical-buffer.ts"
+  webpath: "/memory-viewer/logical-buffer.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/logical-buffer.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/logical-buffer.js"
+  webpath: "/memory-viewer/logical-buffer.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/logical-buffer.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/logical-buffer.d.ts"
+  webpath: "/memory-viewer/logical-buffer.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation-assigned.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation-assigned.ts"
+  webpath: "/memory-viewer/buffer-allocation-assigned.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation-assigned.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation-assigned.js"
+  webpath: "/memory-viewer/buffer-allocation-assigned.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation-assigned.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation-assigned.d.ts"
+  webpath: "/memory-viewer/buffer-allocation-assigned.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation.ts"
+  webpath: "/memory-viewer/buffer-allocation.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation.js"
+  webpath: "/memory-viewer/buffer-allocation.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/buffer-allocation.d.ts"
+  webpath: "/memory-viewer/buffer-allocation.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/hlo-instruction.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/xla/hlo-instruction.ts"
+  webpath: "/memory-viewer/hlo-instruction.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/hlo-instruction.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/hlo-instruction.js"
+  webpath: "/memory-viewer/hlo-instruction.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/xla/hlo-instruction.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/xla/hlo-instruction.d.ts"
+  webpath: "/memory-viewer/hlo-instruction.d.ts"
+}

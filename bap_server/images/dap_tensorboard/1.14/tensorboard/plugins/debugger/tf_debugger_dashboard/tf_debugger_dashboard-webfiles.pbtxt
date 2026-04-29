@@ -1,0 +1,106 @@
+label: "//tensorboard/plugins/debugger/tf_debugger_dashboard:tf_debugger_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.ts"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.ts"
+  webpath: "/tf-debugger-dashboard/health-pills.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.js"
+  webpath: "/tf-debugger-dashboard/health-pills.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.d.ts"
+  webpath: "/tf-debugger-dashboard/health-pills.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/selection-tree-node.ts"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/selection-tree-node.ts"
+  webpath: "/tf-debugger-dashboard/selection-tree-node.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/selection-tree-node.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/debugger/tf_debugger_dashboard/selection-tree-node.js"
+  webpath: "/tf-debugger-dashboard/selection-tree-node.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/selection-tree-node.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/debugger/tf_debugger_dashboard/selection-tree-node.d.ts"
+  webpath: "/tf-debugger-dashboard/selection-tree-node.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tensor-shape-helper.ts"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tensor-shape-helper.ts"
+  webpath: "/tf-debugger-dashboard/tensor-shape-helper.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tensor-shape-helper.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/debugger/tf_debugger_dashboard/tensor-shape-helper.js"
+  webpath: "/tf-debugger-dashboard/tensor-shape-helper.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tensor-shape-helper.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/debugger/tf_debugger_dashboard/tensor-shape-helper.d.ts"
+  webpath: "/tf-debugger-dashboard/tensor-shape-helper.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/health-pills.html"
+  webpath: "/tf-debugger-dashboard/health-pills.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-continue-dialog.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-continue-dialog.html"
+  webpath: "/tf-debugger-dashboard/tf-debugger-continue-dialog.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-dashboard.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-dashboard.html"
+  webpath: "/tf-debugger-dashboard/tf-debugger-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-initial-dialog.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-initial-dialog.html"
+  webpath: "/tf-debugger-dashboard/tf-debugger-initial-dialog.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-line-chart.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-line-chart.html"
+  webpath: "/tf-debugger-dashboard/tf-debugger-line-chart.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-resizer.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-debugger-resizer.html"
+  webpath: "/tf-debugger-dashboard/tf-debugger-resizer.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-op-selector.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-op-selector.html"
+  webpath: "/tf-debugger-dashboard/tf-op-selector.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-session-runs-view.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-session-runs-view.html"
+  webpath: "/tf-debugger-dashboard/tf-session-runs-view.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-source-code-view.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-source-code-view.html"
+  webpath: "/tf-debugger-dashboard/tf-source-code-view.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-tensor-data-summary.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-tensor-data-summary.html"
+  webpath: "/tf-debugger-dashboard/tf-tensor-data-summary.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-tensor-value-multi-view.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-tensor-value-multi-view.html"
+  webpath: "/tf-debugger-dashboard/tf-tensor-value-multi-view.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/debugger/tf_debugger_dashboard/tf-tensor-value-view.html"
+  path: "tensorboard/plugins/debugger/tf_debugger_dashboard/tf-tensor-value-view.html"
+  webpath: "/tf-debugger-dashboard/tf-tensor-value-view.html"
+}

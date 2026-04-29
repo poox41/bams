@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/graph/tf_graph_info:tf_graph_info"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_info/tf-graph-info.html"
+  path: "tensorboard/plugins/graph/tf_graph_info/tf-graph-info.html"
+  webpath: "/tf-graph-info/tf-graph-info.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_info/tf-node-info.html"
+  path: "tensorboard/plugins/graph/tf_graph_info/tf-node-info.html"
+  webpath: "/tf-graph-info/tf-node-info.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_info/tf-node-list-item.html"
+  path: "tensorboard/plugins/graph/tf_graph_info/tf-node-list-item.html"
+  webpath: "/tf-graph-info/tf-node-list-item.html"
+}

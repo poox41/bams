@@ -1,0 +1,16 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/graph/tf_graph_common:tf_graph_common"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/d3-webfiles.pbtxt"
+manifest: "com_lodash/com_lodash.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/lodash-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/graphlib-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/dagre-webfiles.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/webcomponentsjs-webfiles.pbtxt"
+manifest: "org_polymer_webcomponentsjs/org_polymer_webcomponentsjs.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/polymer-webfiles.pbtxt"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/tf_graph_common-webfiles.pbtxt"

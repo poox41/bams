@@ -1,0 +1,1 @@
+docker build -t daocloud.io/daocloud/dap_tensorflow_1.9:cpu .

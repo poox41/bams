@@ -1,0 +1,21 @@
+label: "//tensorboard/plugins/profile/memory_viewer/buffer_details:buffer_details"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.html"
+  path: "tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.html"
+  webpath: "/memory-viewer/buffer-details.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.ts"
+  path: "tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.ts"
+  webpath: "/memory-viewer/buffer-details.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.js"
+  webpath: "/memory-viewer/buffer-details.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/profile/memory_viewer/buffer_details/buffer-details.d.ts"
+  webpath: "/memory-viewer/buffer-details.d.ts"
+}

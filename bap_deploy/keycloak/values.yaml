@@ -1,0 +1,18 @@
+appName: dap-keycloak
+imagePullSecretName: registry
+
+keycloak:
+  name: keycloak-server
+  image: 10.70.12.9/dap-system/keycloak:latest
+  port: 8080
+  initPassword: daocloud
+  dbAddr: mysql
+  dbPort: 3306
+  dbDatabase: keycloak
+  dbUser: root
+  dbPassword: dangerous
+  dbVendor: mysql
+  requestsCPU: 0.5
+  requestsMemory: 1G
+  limitsCPU: 1
+  limitsMemory: 1G

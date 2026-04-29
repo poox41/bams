@@ -1,0 +1,7 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/components/tf_trace_viewer:tf-trace-viewer-helper"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper-webfiles.pbtxt"

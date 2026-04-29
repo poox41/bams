@@ -1,0 +1,1 @@
+docker build -t daocloud.io/daocloud/dap_tensorboard:1.14 .

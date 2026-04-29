@@ -1,0 +1,57 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+spec:
+  selector:
+    app: mysql
+  ports:
+  - name: tcp
+    port: 3306
+    targetPort: 3306
+    nodePort: 30972
+  type: NodePort
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mysql
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mysql
+  template:
+    metadata:
+      annotations:
+        app: mysql
+      labels:
+        app: mysql
+    spec:
+      imagePullSecrets:
+        - name: harbor      
+      restartPolicy: Always
+      volumes:
+      - name: data
+        hostPath:
+          path: /nfs/dap/mysql
+      containers:
+      - name: mysql
+        image: 10.70.12.9/daocloud/mysql:5.7.22
+        ports:
+        - containerPort: 3306
+          name: tcp
+          hostPort: 3306
+        env:
+        - name: MYSQL_ROOT_PASSWORD
+          value: "dangerous"
+        volumeMounts:
+        - name: data
+          mountPath: /var/lib/mysql
+        resources:
+          limits:
+            cpu: "1000m"
+            memory: "2000Mi"
+          requests:
+            cpu: "300m"
+            memory: "2000Mi"

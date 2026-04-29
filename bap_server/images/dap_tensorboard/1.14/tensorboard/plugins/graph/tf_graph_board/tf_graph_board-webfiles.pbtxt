@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/graph/tf_graph_board:tf_graph_board"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_board/tf-graph-board.html"
+  path: "tensorboard/plugins/graph/tf_graph_board/tf-graph-board.html"
+  webpath: "/tf-graph-board/tf-graph-board.html"
+}

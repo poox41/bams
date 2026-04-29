@@ -1,0 +1,118 @@
+@import '@/styles/common.scss';
+@import '@/styles/variables.scss';
+
+@mixin clearfix {
+  &:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+}
+
+@mixin scrollBar {
+  &::-webkit-scrollbar-track-piece {
+    background: #d3dce6;
+  }
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #99a9bf;
+    border-radius: 20px;
+  }
+}
+
+@mixin relative {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+@mixin pct($pct) {
+  width: #{$pct};
+  position: relative;
+  margin: 0 auto;
+}
+
+@mixin triangle($width, $height, $color, $direction) {
+  $width: $width/2;
+  $color-border-style: $height solid $color;
+  $transparent-border-style: $width solid transparent;
+  height: 0;
+  width: 0;
+
+  @if $direction==up {
+    border-bottom: $color-border-style;
+    border-left: $transparent-border-style;
+    border-right: $transparent-border-style;
+  }
+
+  @else if $direction==right {
+    border-left: $color-border-style;
+    border-top: $transparent-border-style;
+    border-bottom: $transparent-border-style;
+  }
+
+  @else if $direction==down {
+    border-top: $color-border-style;
+    border-left: $transparent-border-style;
+    border-right: $transparent-border-style;
+  }
+
+  @else if $direction==left {
+    border-right: $color-border-style;
+    border-top: $transparent-border-style;
+    border-bottom: $transparent-border-style;
+  }
+}
+
+@mixin border-radius($radius: 10px) {
+  // 默认 10px
+  border-radius: $radius;
+  -ms-border-radius: $radius;
+  -moz-border-radius: $radius;
+  -webkit-border-radius: $radius;
+}
+@mixin display-flex($justify: center, $align: center, $wrap: wrap) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  flex-wrap: $wrap;
+}
+
+@mixin fixed-footer {
+  // fixed: 闪烁问题
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  width: 100%;
+  height: 50px;
+  background-color: #FFF;
+  margin-top: 10px;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  padding: 0 20px;
+  border-top: 1px solid $borderBase;
+}
+
+// app-conatiner-card 卡片式
+@mixin app-container-card($bg: $bgGrayColor, $padding: 20px, $margin: 20px) {
+  background-color: $bg;
+  margin: $margin;
+  padding: $padding;
+  // 默认页面高度不随内容而增加，如主要页面的index；如果页面高度随内容而变，则需在特定的页面添加 height: auto，如创建灰度发布的页面
+  // height: auto; // fixed:两个滚动条
+  height: calc(100vh - 81px - 40px);
+  min-height: calc(100vh - 81px - 40px);
+  @extend %shadow;
+  @include border-radius(4px);
+}
+
+// app-container 扁平
+@mixin app-container($bg: $bgGrayColor, $padding: 0 20px) {
+  background-color: $bg;
+  padding: $padding;
+}

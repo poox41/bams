@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_tensorboard:default_plugins"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_tensorboard/default-plugins.html"
+  path: "tensorboard/components/tf_tensorboard/default-plugins.html"
+  webpath: "/tf-tensorboard/default-plugins.html"
+}

@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:lodash"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/lodash.html"
+  path: "tensorboard/components/tf_imports/lodash.html"
+  webpath: "/tf-imports/lodash.html"
+}
+src {
+  longpath: "org_definitelytyped/lodash.d.ts"
+  path: "external/org_definitelytyped/lodash.d.ts"
+  webpath: "/tf-imports/lodash.d.ts"
+}

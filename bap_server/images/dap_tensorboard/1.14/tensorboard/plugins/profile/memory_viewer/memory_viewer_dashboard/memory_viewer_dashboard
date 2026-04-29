@@ -1,0 +1,2 @@
+#!/bin/sh
+exec ../io_bazel_rules_closure/java/io/bazel/rules/closure/webfiles/server/WebfilesServer org_tensorflow_tensorboard/tensorboard/plugins/profile/memory_viewer/memory_viewer_dashboard/memory_viewer_dashboard-params.pbtxt

@@ -1,0 +1,22 @@
+export default {
+  icon: 'icon',
+  customizeIcon: 'Customize Icon',
+  resumeDefaultIcon: 'resume default icon',
+  chooseWay: 'Choose from below:',
+  next: 'next',
+  prePage: 'previous page',
+  textAvatar: 'Text Icon',
+  textAvatarIntro: 'You can quickly create a simple icon and display the abbreviation of the application name on the icon.',
+  gallery: 'Choose from gallery...',
+  galleryIntro: 'If your application is very common, you may have the icon you need in the icon library attached to the system.',
+  uploadIntro: 'You can upload and clip a custom icon',
+  formatError: 'Format error!',
+  text: 'icon text',
+  bgColor: 'background color',
+  textColor: 'text color',
+  preview: 'preview',
+  galleryTotal: '{num} Icons in total',
+  uploadImage: 'Upload Image',
+  zoom: 'zoom',
+  shrink: 'shrink'
+}

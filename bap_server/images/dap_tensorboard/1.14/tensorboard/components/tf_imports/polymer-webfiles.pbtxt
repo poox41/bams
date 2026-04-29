@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_imports:polymer"
+src {
+  longpath: "org_definitelytyped/polymer.d.ts"
+  path: "external/org_definitelytyped/polymer.d.ts"
+  webpath: "/polymer/polymer.d.ts"
+}

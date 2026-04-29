@@ -1,0 +1,21 @@
+label: "//tensorboard/components/vz_example_viewer:vz_example_viewer"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_example_viewer/vz-example-viewer.html"
+  path: "tensorboard/components/vz_example_viewer/vz-example-viewer.html"
+  webpath: "/vz-example-viewer/vz-example-viewer.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_example_viewer/vz-example-viewer.ts"
+  path: "tensorboard/components/vz_example_viewer/vz-example-viewer.ts"
+  webpath: "/vz-example-viewer/vz-example-viewer.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_example_viewer/vz-example-viewer.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_example_viewer/vz-example-viewer.js"
+  webpath: "/vz-example-viewer/vz-example-viewer.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_example_viewer/vz-example-viewer.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_example_viewer/vz-example-viewer.d.ts"
+  webpath: "/vz-example-viewer/vz-example-viewer.d.ts"
+}

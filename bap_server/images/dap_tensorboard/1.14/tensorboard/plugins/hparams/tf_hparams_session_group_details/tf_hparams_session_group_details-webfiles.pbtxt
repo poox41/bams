@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_session_group_details:tf_hparams_session_group_details"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_session_group_details/tf-hparams-session-group-details.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_session_group_details/tf-hparams-session-group-details.html"
+  webpath: "/tf-hparams-session-group-details/tf-hparams-session-group-details.html"
+}

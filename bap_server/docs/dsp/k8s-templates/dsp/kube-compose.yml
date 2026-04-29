@@ -1,0 +1,113 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: {{APP_NAME}}-app
+  name: {{APP_NAME}}-app
+spec:
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: {{APP_NAME}}-app
+  template:
+    metadata:
+      labels:
+        app: {{APP_NAME}}-app
+    spec:
+      containers:
+      - name: {{APP_NAME}}-app
+        image: daocloud.io/daocloud/csp:{{DSP_VERSION}}
+        imagePullPolicy: IfNotPresent
+        args:
+            - ui
+            - api
+        env:
+          - name: "DATABASE_MYSQL_URL"
+            value: "{{DATABASE_MYSQL_URL}}"
+          - name: "CELERY_BROKER_URL"
+            value: "{{CELERY_BROKER_URL}}"
+          - name: "CONFIG_NAME"
+            value: "PROD"
+        resources:
+          requests:
+            cpu: 1000m
+            memory: 1024Mi
+          limits:
+            cpu: 1000m
+            memory: 1024Mi
+        ports:
+        - containerPort: 80
+          protocol: TCP
+        - containerPort: 8000
+          protocol: TCP
+      restartPolicy: Always
+---
+kind: Service
+apiVersion: v1
+metadata:
+  labels:
+    app: {{APP_NAME}}-app-open
+  name: {{APP_NAME}}-app-open
+spec:
+  type: NodePort
+  ports:
+  - port: 80
+    targetPort: 80
+  selector:
+    app: {{APP_NAME}}-app
+---
+kind: Service
+apiVersion: v1
+metadata:
+  labels:
+    app: {{APP_NAME}}-app
+  name: {{APP_NAME}}-app
+spec:
+  type: ClusterIP
+  ports:
+  - port: 8000
+    targetPort: 8000
+  selector:
+    app: {{APP_NAME}}-app
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: {{APP_NAME}}-worker
+  name: {{APP_NAME}}-worker
+spec:
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: {{APP_NAME}}-worker
+  template:
+    metadata:
+      labels:
+        app: {{APP_NAME}}-worker
+    spec:
+      containers:
+      - name: {{APP_NAME}}-worker
+        image: daocloud.io/daocloud/csp:{{DSP_VERSION}}
+        imagePullPolicy: IfNotPresent
+        args:
+            - worker
+        env:
+          - name: "DATABASE_MYSQL_URL"
+            value: "{{DATABASE_MYSQL_URL}}"
+          - name: "PLATFORM_HOST"
+            value: "http://{{APP_NAME}}-app:8000"
+          - name: "CELERY_BROKER_URL"
+            value: "{{CELERY_BROKER_URL}}"
+          - name: "CONFIG_NAME"
+            value: "PROD"
+        resources:
+          requests:
+            cpu: 1000m
+            memory: 1024Mi
+          limits:
+            cpu: 1000m
+            memory: 1024Mi
+      restartPolicy: Always

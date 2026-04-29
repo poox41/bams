@@ -1,0 +1,31 @@
+label: "//tensorboard/components/tf_categorization_utils:tf_categorization_utils"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_categorization_utils/categorizationUtils.ts"
+  path: "tensorboard/components/tf_categorization_utils/categorizationUtils.ts"
+  webpath: "/tf-categorization-utils/categorizationUtils.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_categorization_utils/categorizationUtils.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_categorization_utils/categorizationUtils.js"
+  webpath: "/tf-categorization-utils/categorizationUtils.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_categorization_utils/categorizationUtils.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_categorization_utils/categorizationUtils.d.ts"
+  webpath: "/tf-categorization-utils/categorizationUtils.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_categorization_utils/tf-categorization-utils.html"
+  path: "tensorboard/components/tf_categorization_utils/tf-categorization-utils.html"
+  webpath: "/tf-categorization-utils/tf-categorization-utils.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_categorization_utils/tf-category-pane.html"
+  path: "tensorboard/components/tf_categorization_utils/tf-category-pane.html"
+  webpath: "/tf-categorization-utils/tf-category-pane.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_categorization_utils/tf-tag-filterer.html"
+  path: "tensorboard/components/tf_categorization_utils/tf-tag-filterer.html"
+  webpath: "/tf-categorization-utils/tf-tag-filterer.html"
+}

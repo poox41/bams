@@ -1,0 +1,1416 @@
+# Chinese (Simplified, China) translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2022-06-15 21:28+0800\n"
+"PO-Revision-Date: 2022-04-27 14:40+0800\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+
+#: app/ai_frameworks/service.py:97
+msgid "not found framework {}"
+msgstr "没有找到这个框架"
+
+#: app/algorithm_development/service.py:42
+msgid "algorithm name already exists"
+msgstr "算法项目不存在"
+
+#: app/algorithm_development/service.py:103
+msgid "algorithm does not exists"
+msgstr "算法项目不存在"
+
+#: app/algorithm_development/service.py:106
+msgid "algorithm project has workbench task"
+msgstr "算法项目还存在NoteBook工作台"
+
+#: app/algorithm_development/service.py:128
+msgid "not found algorithm project"
+msgstr "没有找到算法项目"
+
+#: app/algorithm_development/service.py:147
+msgid "algorithm version {} exists"
+msgstr "算法项目 {} 已存在"
+
+#: app/algorithm_development/service.py:161
+msgid "workbench status is not RUNNING"
+msgstr "文件路径错误"
+
+#: app/algorithm_development/service.py:198
+msgid "algorithm relsease version {} not found"
+msgstr "算法项目版本不存在"
+
+#: app/algorithm_development/view.py:57
+msgid "algorithm project name already exists"
+msgstr "算法项目已经存在"
+
+#: app/algorithm_development/view.py:82
+msgid "Unsupported project type"
+msgstr "不支持的项目类型"
+
+#: app/algorithm_development/view.py:105
+msgid "algorithm not found"
+msgstr "未发现该文件"
+
+#: app/algorithm_development/view.py:160 app/model_compress/view.py:120
+msgid "workbench has been created"
+msgstr "NoteBook工作台已经创建"
+
+#: app/algorithm_development/view.py:165 app/model_compress/view.py:125
+msgid "dataset not found"
+msgstr "数据集没有找到"
+
+#: app/algorithm_development/view.py:213 app/model_compress/view.py:219
+#: app/task/service.py:268 app/task/service.py:278
+msgid "not found workbench"
+msgstr "工作区不存在"
+
+#: app/algorithm_development/view.py:222 app/enhancement/view.py:158
+#: app/model_compress/view.py:228 app/videoframe/view.py:116
+msgid "wrong status"
+msgstr "错误的状态"
+
+#: app/algorithm_development/view.py:268
+msgid "algorithm version does not exists"
+msgstr "算法版本不存在"
+
+#: app/algorithm_development/view.py:278 app/algorithm_development/view.py:297
+msgid "algorithm project type is not task"
+msgstr "不是任务式算法项目"
+
+#: app/algorithm_visualize/service.py:73 app/components_admin/service.py:49
+msgid "No components for this AI framework or this category"
+msgstr "未找到属于该类型的组件"
+
+#: app/algorithm_visualize/service.py:111 app/components_admin/service.py:103
+#: app/components_admin/service.py:192 app/template/service.py:176
+msgid "component with name {} already exists"
+msgstr "组件名称 {} 已存在"
+
+#: app/algorithm_visualize/service.py:151 app/algorithm_visualize/view.py:73
+#: app/components_admin/service.py:165 app/components_admin/service.py:183
+#: app/components_admin/service.py:280 app/components_admin/view.py:60
+msgid "component with id {} does not exists"
+msgstr "组件不存在"
+
+#: app/algorithm_visualize/service.py:155 app/components_admin/service.py:186
+#: app/components_admin/service.py:284
+msgid "Built-in component is not allowed to be modified"
+msgstr "内置组件不允许被修改"
+
+#: app/algorithm_visualize/service.py:814
+#: app/algorithm_visualize/service.py:838
+#: app/algorithm_visualize/service.py:851
+msgid "train with canvas_id {} not exists"
+msgstr "当前画布 {} 未关联训练任务"
+
+#: app/algorithm_visualize/service.py:867
+msgid "not found component log"
+msgstr "未找到组件日志"
+
+#: app/algorithm_visualize/view.py:124 app/algorithm_visualize/view.py:137
+#: app/algorithm_visualize/view.py:150
+msgid "canvas with algorithm_id {} does not exists"
+msgstr "可视化画布不存在"
+
+#: app/algorithm_visualize/view.py:159 app/algorithm_visualize/view.py:172
+msgid "the canvas with status {} can't query log"
+msgstr "当前画布不允许查询日志"
+
+#: app/annotation/service.py:256
+msgid "no annotation task {} found"
+msgstr "未发现该任务"
+
+#: app/annotation/service.py:286
+msgid "no annotation sub task {} found"
+msgstr "未发现标注任务"
+
+#: app/annotation/service.py:346
+msgid "the file of this data type {} does not exist"
+msgstr "文件内容与数据类型不匹配"
+
+#: app/annotation/service.py:360
+msgid "annotation task with name {} already exists"
+msgstr "该名称已存在"
+
+#: app/annotation/service.py:390 app/annotation/service.py:2172
+msgid "space {} user {} has no role"
+msgstr ""
+
+#: app/annotation/service.py:463
+msgid "data_workspace_id {} dosen't exist"
+msgstr "工作区不存在"
+
+#: app/annotation/service.py:482
+msgid "annotation label with name {} already exists"
+msgstr "标签已存在"
+
+#: app/annotation/service.py:540
+msgid "workspace annotation task not found"
+msgstr "未发现该任务"
+
+#: app/annotation/service.py:660 app/annotation/service.py:1208
+msgid "no permission to operate this task"
+msgstr "没有权限进行该操作"
+
+#: app/annotation/service.py:1019
+msgid "annotation files were not found in this annotation task [{}]"
+msgstr "未发现该文件"
+
+#: app/annotation/service.py:1063 app/annotation/view.py:344
+#: app/annotation/view.py:438
+msgid "annotation task not found"
+msgstr "未发现该标注任务"
+
+#: app/annotation/service.py:1233
+msgid "the file was not found"
+msgstr "未发现该文件"
+
+#: app/annotation/service.py:1259
+msgid "path {} dosen't exist or not directory"
+msgstr "文件路径错误"
+
+#: app/annotation/service.py:1472
+msgid "The resource information was not found"
+msgstr "未发现该文件"
+
+#: app/annotation/service.py:1514
+msgid "annotation tags with name {} already exists"
+msgstr "标签已存在"
+
+#: app/annotation/service.py:1933 app/datasets/service.py:447
+msgid "label format error"
+msgstr "标注格式错误"
+
+#: app/annotation/service.py:1944 app/datasets/service.py:458
+msgid "data type error"
+msgstr "数据类型错误"
+
+#: app/annotation/view.py:143
+msgid "annotation_file_id and file_name cannot be null at the same time"
+msgstr "文件id或文件名必传其一"
+
+#: app/annotation/view.py:165 app/annotation/view.py:239
+msgid "name is required"
+msgstr "传参错误"
+
+#: app/annotation/view.py:242
+msgid "data_workspace_id is required"
+msgstr "传参错误"
+
+#: app/annotation/view.py:409
+msgid "data_workspace_id can not be null"
+msgstr "传参错误"
+
+#: app/annotation/view.py:443
+msgid "dataset with name {} can not be null"
+msgstr "传参错误"
+
+#: app/annotation/view.py:445
+msgid "dataset with name {} version {} already exists "
+msgstr "数据集版本已存在"
+
+#: app/annotation/view.py:451
+msgid "split ratio error"
+msgstr "分配比例错误"
+
+#: app/auth/auth.py:48 app/auth/auth.py:56 app/auth/auth.py:64
+#: app/auth/auth.py:76
+msgid "can' request"
+msgstr "无权限访问"
+
+#: app/auth/auth.py:87
+msgid "need auth token"
+msgstr "需要登录验证"
+
+#: app/auth/auth.py:90 app/auth/oauth2.py:170 app/auth/oauth2.py:186
+#: app/auth/oauth2.py:411
+msgid "error_user_is_frozen"
+msgstr "用户已被冻结"
+
+#: app/auth/auth.py:127 app/auth/auth.py:130
+msgid "you have no space_admin role to space"
+msgstr "没有项目管理员权限"
+
+#: app/auth/auth.py:142 app/blob/service.py:184 app/space/space.py:810
+msgid "space does not exists"
+msgstr "项目组不存在"
+
+#: app/auth/auth.py:152
+msgid "space {space_name} does not exists"
+msgstr "项目组不存在"
+
+#: app/auth/auth.py:170 app/auth/auth.py:187
+msgid "you have no admin access to organization"
+msgstr "无权访问租户信息"
+
+#: app/auth/auth.py:194
+msgid "you have no admin access to platform"
+msgstr "无权访问平台"
+
+#: app/auth/oauth2.py:162
+msgid "sso token is not valid"
+msgstr ""
+
+#: app/auth/oauth2.py:168 app/auth/oauth2.py:184 app/auth/oauth2.py:222
+#: app/auth/oauth2.py:277 app/auth/oauth2.py:311 app/auth/oauth2.py:313
+#: app/auth/oauth2.py:409
+msgid "user {} not found"
+msgstr "用户 {} 不存在"
+
+#: app/auth/oauth2.py:180
+msgid "password auth not allow"
+msgstr "密码验证不允许"
+
+#: app/auth/oauth2.py:190 app/auth/oauth2.py:413
+msgid "password not match"
+msgstr ""
+
+#: app/auth/oauth2.py:234 app/auth/oauth2.py:272 app/auth/oauth2.py:291
+msgid "token is not valid"
+msgstr ""
+
+#: app/auth/oauth2.py:306
+msgid "token has expired"
+msgstr "登录信息已失效"
+
+#: app/auth/oauth2.py:430
+#, fuzzy
+msgid "dap user already bind"
+msgstr "用户已经存在"
+
+#: app/auth/oauth2.py:433
+#, fuzzy
+msgid "oauth user already bind"
+msgstr "用户已经存在"
+
+#: app/auth/oauth2.py:453
+msgid "no user bind"
+msgstr ""
+
+#: app/auth/oidc.py:35
+msgid "{}"
+msgstr ""
+
+#: app/auth/oidc.py:122
+msgid "access_token not active"
+msgstr ""
+
+#: app/blob/service.py:33
+msgid "upload file {} not found"
+msgstr "未发现该文件"
+
+#: app/blob/service.py:119 app/blob/view.py:26 app/blob/view.py:49
+msgid "file not exists"
+msgstr "文件不存在"
+
+#: app/blob/view.py:80
+msgid "file {} not exists"
+msgstr "文件 {} 不存在"
+
+#: app/category/view.py:23
+msgid "code must be not null"
+msgstr "分类code不能为空"
+
+#: app/components_admin/service.py:113
+msgid "component is not checked"
+msgstr "组件参数设置异常"
+
+#: app/components_admin/service.py:168
+msgid "Built-in component is not allowed to be deleted"
+msgstr "不允许删除内置组件"
+
+#: app/components_admin/service.py:235
+msgid "component_prams_doc can't be null"
+msgstr "组件参数不能为空"
+
+#: app/components_admin/service.py:263
+msgid "the file with {} not found"
+msgstr "未发现该文件"
+
+#: app/datasets/service.py:203
+msgid "the dataset content does not match the data type"
+msgstr "数据类型与数据集内容不符"
+
+#: app/datasets/service.py:430 app/datasets/view.py:180
+msgid "dataset path {} does not exists"
+msgstr "文件路径错误"
+
+#: app/datasets/view.py:78
+msgid "dataset with name {} and version {} can not be null"
+msgstr "传参错误"
+
+#: app/datasets/view.py:82
+msgid "  dataset with name {} and version {} already exists "
+msgstr "数据集版本已存在"
+
+#: app/datasets/view.py:85
+msgid "dataset with dataset_file_path can not be null"
+msgstr "传参错误"
+
+#: app/datasets/view.py:149
+msgid "dataset with id {} does not exists"
+msgstr "数据集版本不存在"
+
+#: app/datasets/view.py:156
+msgid "dataset with name {} does exists"
+msgstr "数据集版本已存在"
+
+#: app/dataspace/service.py:68
+msgid "not found source dir {}"
+msgstr "文件路径错误"
+
+#: app/dataspace/service.py:81
+msgid "data workspace name already exists"
+msgstr "工作区已存在"
+
+#: app/dataspace/service.py:100
+msgid "data workspace not found"
+msgstr "未发现该工作区"
+
+#: app/dataspace/service.py:129
+msgid "the file content does not match the data type"
+msgstr "文件内容与数据类型不匹配"
+
+#: app/dataspace/service.py:251
+msgid "this file is not supported"
+msgstr "未发现该文件"
+
+#: app/dataspace/service.py:265
+msgid "filname {} does not exists"
+msgstr "文件名 {} 不存在。若对工作区文件有操作,请先尝试同步工作台"
+
+#: app/dataspace/service.py:314 app/dataspace/view.py:105
+msgid "filepath {} does not exists"
+msgstr "文件路径不存在"
+
+#: app/dataspace/service.py:453
+msgid "The workspace was not found"
+msgstr "工作区不存在"
+
+#: app/enhancement/service.py:49
+msgid ""
+"Enhancement task already exists, if you want to create it, please delete "
+"the old task first"
+msgstr "图片增强任务已存在，若想创建新的，请先删除之前的任务"
+
+#: app/enhancement/service.py:95 app/model_images/service.py:356
+msgid "Parameter error"
+msgstr "传参错误"
+
+#: app/enhancement/service.py:140 app/enhancement/service.py:160
+msgid "The enhancement task was not found"
+msgstr "任务未找到"
+
+#: app/enhancement/service.py:245
+msgid "enhancement task not found"
+msgstr "任务未找到"
+
+#: app/enhancement/service.py:336 app/enhancement/service.py:443
+msgid "not found enhancement task {}"
+msgstr "任务 {} 未找到"
+
+#: app/enhancement/service.py:338
+msgid "enhancement task is runing"
+msgstr "任务已运行"
+
+#: app/enhancement/service.py:516 app/enhancement/service.py:529
+#: app/enhancement/service.py:542
+msgid "not found enhancement task"
+msgstr "批量增强任务没找到"
+
+#: app/enhancement/view.py:59 app/model_images/view.py:76
+#: app/model_service/view.py:59 app/videoframe/view.py:49
+msgid "Parameter erro"
+msgstr "参数错误"
+
+#: app/i18n/i18n.py:20
+#, python-format
+msgid "log Value: %(value)s"
+msgstr ""
+
+#: app/i18n/i18n.py:21
+#, python-format
+msgid "Dsp Value: %(value)s"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:71 app/k8s_client/k8s_client.py:141
+#: app/k8s_client/k8s_client.py:190
+msgid "can not find yaml with {}"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:288
+msgid "creat project failed"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:455
+msgid "port used"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:470 app/k8s_client/k8s_client.py:694
+#: app/k8s_client/k8s_client.py:790 app/k8s_client/k8s_client.py:818
+msgid "{namespace}/{deployment_name} not found"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:484
+msgid "get namespaces error"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:544
+msgid "nodes available error"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:564
+msgid "{namespace}/{deployment_name}  bad request"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:571 app/k8s_client/k8s_client.py:599
+#: app/k8s_client/k8s_client.py:877
+msgid "{namespace}/{name} exist"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:592
+msgid "{namespace}/{service_name}  bad request"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:611
+msgid "{namespace}/{deployment} not found"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:621 app/k8s_client/k8s_client.py:885
+#: app/k8s_client/k8s_client.py:899
+msgid "{namespace}/{name} not found"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:840
+msgid "{namespace}/{pod_name}/{container_name} not found"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1054
+msgid "create deployment error"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1069
+msgid "create service error"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1108
+msgid "namespace not match for yaml and parameter, yaml is {}, parameter is {}"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1168
+msgid "create job error"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1182
+msgid "{namespace}/{name} job not found"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1222
+msgid "priority_class {name} exist"
+msgstr ""
+
+#: app/k8s_client/k8s_client.py:1257
+msgid "resource quota {}/{} not found"
+msgstr ""
+
+#: app/label/view.py:45
+msgid "label_group_name {} can not be null"
+msgstr "标签组名称未能为空"
+
+#: app/label/view.py:47
+msgid "label_group_name {} is exists"
+msgstr "标签组不存在"
+
+#: app/label/view.py:103
+msgid "tag_group_id {} can not be null"
+msgstr "标签组id不能为空"
+
+#: app/label/view.py:106
+msgid "label group not exists"
+msgstr "标签组不存在"
+
+#: app/label/view.py:109
+msgid "label already exists"
+msgstr "标签已存在"
+
+#: app/label/view.py:133
+msgid "label {} is exists in the label group"
+msgstr ""
+
+#: app/label/view.py:142
+msgid "tags with id {} does not exists"
+msgstr "Id为{}的标签不存在"
+
+#: app/model_compress/service.py:75 app/model_compress/service.py:142
+#: app/model_compress/service.py:338 app/model_compress/service.py:521
+#: app/space/space.py:93 app/space/space.py:380 app/space/space.py:420
+#: app/space/space.py:438 app/space/space.py:450 app/space/space.py:478
+#: app/space/space.py:503 app/space/space.py:618 app/space/space.py:632
+#: app/space/space.py:700 app/space/space.py:719 app/space/space_new.py:122
+#: app/space/space_new.py:135 app/space/space_new.py:181
+#: app/space/space_new.py:214 app/space/space_new.py:266
+#: app/task/service.py:169 app/task/service.py:211 app/task/service.py:230
+msgid "space {} does not exists"
+msgstr "租户 {} 不存在"
+
+#: app/model_compress/service.py:99
+msgid "model compress not found, id: {}"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/service.py:131
+msgid "space {} not found"
+msgstr "未发现该文件"
+
+#: app/model_compress/service.py:150
+msgid "project name {} exists"
+msgstr "模型项目名称重复"
+
+#: app/model_compress/service.py:158
+msgid "model repo does not exists, id: {}"
+msgstr "模型仓库 {} 不存在"
+
+#: app/model_compress/service.py:168
+msgid "model repo version does not exists"
+msgstr "模型仓库版本不存在"
+
+#: app/model_compress/service.py:171
+msgid "model must be Origin format"
+msgstr "模型必须是Origin类型"
+
+#: app/model_compress/service.py:223
+msgid "model compress version exists, :{}"
+msgstr "模型压缩 {} 已存在"
+
+#: app/model_compress/service.py:241 app/model_repo/utils.py:133
+msgid "not found model file"
+msgstr "没有找到对应模型文件"
+
+#: app/model_compress/service.py:341
+msgid "model compress does not exists, id: {}"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/service.py:360 app/model_compress/service.py:373
+#: app/model_compress/service.py:571 app/model_compress/service.py:583
+msgid "model compress version does not exists, version_id: {}"
+msgstr "模型仓库版本不存在"
+
+#: app/model_compress/service.py:460 app/model_compress/service.py:524
+msgid "model compress project not found, id: {}"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/service.py:464
+msgid "model compress project compress type not edit, id: {}"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/service.py:474
+msgid "compress version {} exists"
+msgstr "模型版本 {} 已经存在"
+
+#: app/model_compress/service.py:481
+msgid "compress file not found, path: {}"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/service.py:561
+msgid "model.torchscript.pt not found"
+msgstr "未发现model.torchscript.pt文件"
+
+#: app/model_compress/service.py:592
+msgid "model_compress does not exists"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/service.py:595
+msgid "model_compress project has workbench task"
+msgstr "压缩项目还存在NoteBook工作台"
+
+#: app/model_compress/service.py:605
+msgid "model_compress project has compress_version"
+msgstr "压缩项目还存在压缩版本"
+
+#: app/model_compress/util.py:37
+msgid "sr can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:41 app/model_compress/util.py:63
+#: app/model_compress/util.py:81
+msgid "weights can't be None"
+msgstr "请选择权限"
+
+#: app/model_compress/util.py:45 app/model_compress/util.py:67
+msgid "cfg can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:49 app/model_compress/util.py:71
+msgid "dataset_id can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:52 app/model_compress/util.py:84
+msgid "optimizer can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:56 app/model_compress/util.py:88
+msgid "epochs can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:74
+msgid "percent can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:106
+msgid "parameter can't be None"
+msgstr "传参错误"
+
+#: app/model_compress/util.py:196
+msgid "mode {} not found"
+msgstr "未发现该文件"
+
+#: app/model_compress/util.py:256 app/model_repo/utils.py:79
+msgid "can not found model compress version"
+msgstr "找不到模型压缩版本"
+
+#: app/model_compress/util.py:263 app/model_repo/model_compress.py:53
+msgid "get compress algorithm workspace {} failed"
+msgstr ""
+
+#: app/model_compress/util.py:308 app/model_compress/util.py:329
+#: app/model_repo/model_compress.py:45 app/model_repo/model_workbench.py:32
+msgid "framework {} not found"
+msgstr "框架{}不存在"
+
+#: app/model_compress/view.py:189
+msgid "model compress project does exists, id: {}"
+msgstr "模型压缩 {} 不存在"
+
+#: app/model_compress/view.py:192
+msgid "model compress project compress type doesn't Interaction, id: {}"
+msgstr ""
+
+#: app/model_compress/view.py:300
+msgid "compress_version with id {} does not exists"
+msgstr "组件不存在"
+
+#: app/model_images/base_client.py:82
+msgid "pull image from registry error"
+msgstr "拉取镜像失败"
+
+#: app/model_images/base_client.py:122
+msgid "Registry url Error"
+msgstr "镜像仓地址错误"
+
+#: app/model_images/base_client.py:126
+msgid "{} Client Error: {}"
+msgstr "账户或密码错误"
+
+#: app/model_images/base_client.py:130
+msgid "{} Server Error: {}"
+msgstr "账户或密码错误"
+
+#: app/model_images/base_client.py:134
+msgid "{} (\"{}\")"
+msgstr ""
+
+#: app/model_images/service.py:54
+msgid "model image task name already exists"
+msgstr "模型镜像任务名已存在"
+
+#: app/model_images/service.py:62
+msgid "The image name does not conform to the specification"
+msgstr "镜像名不合法"
+
+#: app/model_images/service.py:64
+msgid "The version does not conform to the specification"
+msgstr "镜像版本不合法"
+
+#: app/model_images/service.py:170 app/model_images/service.py:301
+msgid "not found model image task the record"
+msgstr "未发现模型镜像任务"
+
+#: app/model_repo/model_settings.py:179
+msgid "parse setting file failed"
+msgstr ""
+
+#: app/model_repo/model_settings.py:192
+msgid "setting file format error"
+msgstr "标注格式错误"
+
+#: app/model_repo/model_settings.py:196
+msgid "setting file 'data_type' not found type {}"
+msgstr "配置文件中 'data_type' 内容或格式错误"
+
+#: app/model_repo/model_settings.py:200
+msgid "setting file 'dims' must be arrary"
+msgstr "配置文件中 'dims' 内容或格式错误"
+
+#: app/model_repo/model_workbench.py:22
+msgid "model repo version {} not found"
+msgstr "模型仓库版本 {} 不存在"
+
+#: app/model_repo/predict.py:69
+msgid "not found model the record"
+msgstr "没找到模型版本"
+
+#: app/model_repo/service.py:105
+msgid "repo {} not found version id {}"
+msgstr "模型 {} 没有找到指定版本"
+
+#: app/model_repo/service.py:133
+msgid "current model repo has version"
+msgstr "当前模型存在版本记录，请先删除版本"
+
+#: app/model_repo/service.py:196
+msgid "bad param: comparess_source"
+msgstr "错误的参数"
+
+#: app/model_repo/service.py:264 app/model_repo/service.py:281
+msgid "compress task status is support action {}"
+msgstr "压缩任务不支持此操作 {}"
+
+#: app/model_repo/service.py:289
+msgid "not found action {}"
+msgstr ""
+
+#: app/model_repo/service.py:306
+msgid "not found model compress version"
+msgstr "模型压缩版本不存在"
+
+#: app/model_repo/service.py:316
+msgid "this compress version has been used by other model compress"
+msgstr "该版本已被使用"
+
+#: app/model_repo/utils.py:40
+msgid "model repo record not found"
+msgstr "模型仓库记录不存在"
+
+#: app/model_repo/utils.py:58
+msgid "can not found model version"
+msgstr "没找到模型版本"
+
+#: app/model_repo/view.py:176
+msgid "model repository record name {} exists"
+msgstr "模型仓库记录名称 {} 已经存在"
+
+#: app/model_repo/view.py:209
+msgid "model_name {} already exists"
+msgstr "模型名称已经存在"
+
+#: app/model_repo/view.py:255
+msgid "model version name {} already exists"
+msgstr "模型版本名称已存在"
+
+#: app/model_repo/view.py:296
+msgid "this model version has model service {}"
+msgstr "当前模型版本存在模型服务 {}, 请先删除"
+
+#: app/model_repo/view.py:315
+msgid "pytorch model must be torchscript format"
+msgstr "模型推理必须导出为torchscript格式"
+
+#: app/model_repo/ai_framework/base.py:45
+msgid "need repo_id"
+msgstr ""
+
+#: app/model_repo/ai_framework/base.py:69
+msgid "model version {} exists"
+msgstr "模型版本 {} 已经存在"
+
+#: app/model_repo/ai_framework/base.py:82 app/trains_dev/service.py:257
+#: app/trains_dev/service.py:269 app/trains_dev/view.py:95
+#: app/trains_dev/view.py:135 app/trains_dev/view.py:151
+msgid "trains with id {} does not exists"
+msgstr "训练任务 {} 不存在"
+
+#: app/model_repo/ai_framework/base.py:94
+msgid "this model version has predict task"
+msgstr "当前模型版本存在模型推理任务, 请先删除"
+
+#: app/model_repo/ai_framework/base.py:105
+msgid "train not found"
+msgstr "训练记录不存在"
+
+#: app/model_repo/ai_framework/base.py:215
+msgid "settings file suffix must in 'json'"
+msgstr "模型文件必须是压缩包'zip'格式"
+
+#: app/model_repo/ai_framework/pytorch_svc.py:21
+#: app/model_repo/ai_framework/pytorch_svc.py:26
+#: app/model_repo/ai_framework/tf_svc.py:30
+#: app/model_repo/ai_framework/tf_svc.py:36
+msgid "model repo not support this model file type"
+msgstr "模型仓库不支持这种类型模型文件"
+
+#: app/model_repo/ai_framework/pytorch_svc.py:62
+msgid "model file suffix must in 'pt、pth'"
+msgstr "模型文件后缀必须是'pt、pth'之一"
+
+#: app/model_repo/ai_framework/pytorch_svc.py:76
+#: app/model_repo/ai_framework/tf_svc.py:84
+msgid "tag file suffix must in 'txt'"
+msgstr "标签文件后缀必须为'txt'"
+
+#: app/model_repo/ai_framework/tf_svc.py:48
+msgid "not support this model file type"
+msgstr "不支持这种模型文件"
+
+#: app/model_repo/ai_framework/tf_svc.py:98
+msgid "model file suffix must in 'zip'"
+msgstr "模型文件必须是压缩包'zip'格式"
+
+#: app/model_service/service.py:86
+msgid "model service name already exists"
+msgstr "模型服务名称已存在"
+
+#: app/model_service/service.py:184 app/model_service/service.py:204
+msgid "not found model service the record"
+msgstr "没找到模型版本"
+
+#: app/organization/organization.py:119
+msgid "organization with short_name {} already exists"
+msgstr "租户简称已存在"
+
+#: app/organization/organization.py:121
+msgid "organization with name {} already exists"
+msgstr "租户名字已存在"
+
+#: app/organization/organization.py:129
+#, fuzzy
+msgid "organization_name and must start with letter"
+msgstr "名称需以字母开头"
+
+#: app/organization/organization.py:131
+msgid "The minimum length of name should be greater than 4"
+msgstr "名字长度需大于4个字符"
+
+#: app/organization/organization.py:133
+msgid "The minimum length of short_name should be greater than 4"
+msgstr "简称长度需大于4个字符"
+
+#: app/organization/organization.py:178 app/organization/organization.py:192
+#: app/organization/organization.py:216
+msgid "organization with id {} does not exists"
+msgstr "租户不存在"
+
+#: app/organization/organization.py:218
+msgid "organization {} is being used by space"
+msgstr "租户下仍有项目组在使用"
+
+#: app/organization/organization.py:221
+msgid "default organization cant be deleted"
+msgstr ""
+
+#: app/organization/organization.py:258 app/organization/organization.py:300
+#: app/organization/organization.py:308 app/organization/organization.py:322
+#: app/organization/organization.py:376
+msgid "organization {} does not exists"
+msgstr ""
+
+#: app/organization/organization.py:261 app/organization/organization.py:325
+#: app/organization/organization.py:379 app/space/space.py:548
+#: app/space/space.py:621 app/space/space.py:635 app/space/space.py:703
+#: app/space/space_new.py:269 app/user/server.py:47 app/user/server.py:99
+#: app/user/user.py:116
+msgid "user {} does not exists"
+msgstr "用户{}不存在"
+
+#: app/organization/organization.py:273
+msgid "error_organization_must_have_admin"
+msgstr ""
+
+#: app/organization/organization.py:341 app/space/space.py:690
+#: app/space/space_new.py:251
+msgid "repeat add"
+msgstr "已存在，重复添加"
+
+#: app/organization/organization.py:382
+#, fuzzy
+msgid "user has space in the organization"
+msgstr "无权访问租户信息"
+
+#: app/quota_specification/service.py:23
+msgid "name, cpu, gpu, memory, desc can't be None"
+msgstr ""
+
+#: app/quota_specification/service.py:25
+msgid "name length can't be longer than 45"
+msgstr ""
+
+#: app/quota_specification/service.py:27
+msgid "cpu can't be zero or less than zero"
+msgstr ""
+
+#: app/quota_specification/service.py:29
+msgid "memory can't be zero or less than zero"
+msgstr ""
+
+#: app/quota_specification/service.py:41
+msgid "quota exist {}"
+msgstr "配额规格名称已存在"
+
+#: app/quota_specification/service.py:60
+msgid "id can't be None"
+msgstr ""
+
+#: app/quota_specification/service.py:66
+msgid "quota_spec id {} not exist"
+msgstr "资源额度不存在"
+
+#: app/quota_specification/service.py:68
+msgid "can't update default spec"
+msgstr "默认配额不可修改"
+
+#: app/quota_specification/service.py:72
+msgid "quota_spec name {} exist"
+msgstr "资源额度不存在"
+
+#: app/quota_specification/service.py:87 app/quota_specification/service.py:110
+msgid "spec {} not exist"
+msgstr "详情不存在"
+
+#: app/quota_specification/service.py:89
+msgid "can't delete default spec"
+msgstr "默认配额不可删除"
+
+#: app/role/service.py:46
+msgid "role_name can't be None"
+msgstr "角色名称不能为空"
+
+#: app/role/service.py:48
+msgid "is_available can't be None"
+msgstr ""
+
+#: app/role/service.py:50
+msgid "permission_ids can't be None"
+msgstr "请选择权限"
+
+#: app/role/service.py:53
+msgid "permission_ids can't be Empty!"
+msgstr "请选择权限"
+
+#: app/role/service.py:57
+msgid "role_name {} exist!"
+msgstr "角色已存在"
+
+#: app/role/service.py:76
+msgid "can't update space_admin!"
+msgstr "不能修改租户管理员"
+
+#: app/role/service.py:78
+msgid "role_name, is_available and permission_ids can't be None"
+msgstr ""
+
+#: app/role/service.py:81
+msgid "permission_ids can't be empty!"
+msgstr "请选择权限"
+
+#: app/role/service.py:84 app/role/service.py:147
+msgid "role {} not exists"
+msgstr "角色不存在"
+
+#: app/role/service.py:88
+msgid "role_name {} already exists"
+msgstr "标签已存在"
+
+#: app/role/service.py:106
+#, fuzzy
+msgid "role is not exist!"
+msgstr "角色不存在"
+
+#: app/role/service.py:108
+msgid "can't delete default role!"
+msgstr "不能删除默认角色"
+
+#: app/role/service.py:114
+msgid "the role is using and it can't be deleted"
+msgstr ""
+
+#: app/role/service.py:167
+msgid "space_id can't be None"
+msgstr "传参错误"
+
+#: app/role/service.py:174 app/role/service.py:247 app/space/space.py:670
+#: app/space/space_new.py:283
+msgid "space {} user {} not exist"
+msgstr "当前租户下用户不存在"
+
+#: app/role/service.py:250 app/space/space.py:587 app/space/space.py:596
+msgid "can' operation"
+msgstr "无操作权限"
+
+#: app/role/service.py:253 app/role/service.py:256
+msgid "no platform_admin role"
+msgstr "无操作权限"
+
+#: app/schedule/schedule.py:103 app/scheduler/schedule.py:39
+msgid "job with training_id {} does not exists"
+msgstr ""
+
+#: app/schedule/schedule.py:188
+msgid "job with training_id {} existed"
+msgstr ""
+
+#: app/scheduler/utils.py:40
+msgid "create schedule task failed {}"
+msgstr "创建任务失败 {}"
+
+#: app/scheduler/utils.py:120 app/scheduler/utils.py:135
+msgid "stop schedule task failed plz refresh"
+msgstr "当前任务终止运行失败，可能状态已变更，请刷新重试"
+
+#: app/scheduler/utils.py:150
+msgid "restart schedule task failed plz refresh"
+msgstr "重启任务失败，可能状态已变更，请刷新重试"
+
+#: app/scheduler/utils.py:172 app/scheduler/utils.py:188
+msgid "delete schedule task failed {}"
+msgstr "删除任务失败 可能状态已变更，请刷新重试"
+
+#: app/scheduler/utils.py:220
+msgid "task:{} not exists"
+msgstr "调度任务不存在"
+
+#: app/scheduler/utils.py:264
+msgid "task_count not enough"
+msgstr "当前租户任务个数不足"
+
+#: app/scheduler/utils.py:266
+msgid "cpu not enough"
+msgstr "cpu额度不足"
+
+#: app/scheduler/utils.py:268
+msgid "gpu not enough"
+msgstr "gpu额度不足"
+
+#: app/scheduler/utils.py:270
+msgid "memory not enough"
+msgstr "内存额度不足"
+
+#: app/settings/settings.py:101
+msgid "update setting need param: {}"
+msgstr ""
+
+#: app/settings/settings.py:179
+msgid "type must in (keycloak,ldap)"
+msgstr ""
+
+#: app/space/space.py:104
+msgid "space with name {} already exists"
+msgstr "租户 {} 已经存在"
+
+#: app/space/space.py:109
+msgid "short_name {} already exists"
+msgstr "租户名称 {} 已经存在"
+
+#: app/space/space.py:111
+msgid "name {} short >0 and <19  and start with digit"
+msgstr ""
+
+#: app/space/space.py:114 app/space/space.py:207
+msgid "organization {} not exists"
+msgstr ""
+
+#: app/space/space.py:210 app/space/space.py:458
+msgid "space with name {} already exists in organization"
+msgstr "租户 {} 已经存在"
+
+#: app/space/space.py:213
+msgid "space_name {} already exists"
+msgstr "名称已存在"
+
+#: app/space/space.py:221 app/space/space_new.py:190
+#, fuzzy
+msgid "space with short_name {} already exists in organization"
+msgstr "租户 {} 已经存在"
+
+#: app/space/space.py:231
+msgid "space_name and must start with letter"
+msgstr "名称需以字母开头"
+
+#: app/space/space.py:234
+#, fuzzy
+msgid "space_name can't start with digit"
+msgstr "名称需以字母开头"
+
+#: app/space/space.py:238
+msgid "space_name is not allowed"
+msgstr "名称不合法"
+
+#: app/space/space.py:304 app/space/space.py:330
+msgid "resources has no more"
+msgstr "资源不足"
+
+#: app/space/space.py:638
+msgid "platform_admin can't add to space"
+msgstr ""
+
+#: app/space/space.py:641
+msgid "The user already exists."
+msgstr "用户已经存在"
+
+#: app/space/space.py:903
+#, fuzzy
+msgid "has an algorithm project:{} exists in the space"
+msgstr "算法项目还存在NoteBook工作台"
+
+#: app/space/space.py:911
+#, fuzzy
+msgid "has an compress project:{} exists in the space"
+msgstr "模型压缩 {} 不存在"
+
+#: app/space/space.py:919
+#, fuzzy
+msgid "has an model_service project:{} exists in the space"
+msgstr "算法项目还存在NoteBook工作台"
+
+#: app/sso/service.py:55 app/sso/service.py:86 app/sso/service.py:96
+msgid "sso_identity_provider with id {sso_identity_provider_id} does not exists"
+msgstr ""
+
+#: app/sso/service.py:70
+msgid "sso_identity_provider with id {sso_identity_provider_id} already existed"
+msgstr ""
+
+#: app/task/service.py:57 app/task/service.py:69 app/task/service.py:81
+msgid "status {} not found"
+msgstr ""
+
+#: app/task/service.py:216
+msgid "task {} does not exist"
+msgstr "任务不存在"
+
+#: app/task/service.py:219
+msgid "task_type {} not found"
+msgstr "任务类型{}不存在"
+
+#: app/task/service.py:298
+msgid "No related tasks found"
+msgstr "未发现该任务"
+
+#: app/template/service.py:102
+msgid "can not get code template"
+msgstr ""
+
+#: app/template/service.py:229 app/template/service.py:264
+#: app/template/service.py:295 app/template/view.py:71
+msgid "template with id {} does not exists"
+msgstr ""
+
+#: app/template/service.py:232 app/template/service.py:268
+msgid "Built-in template is not allowed to be modified"
+msgstr ""
+
+#: app/template/service.py:237
+msgid "template with name {} already exists"
+msgstr ""
+
+#: app/template/service.py:298
+msgid "Built-in template is not allowed to be deleted"
+msgstr ""
+
+#: app/template/service.py:304
+msgid "the template is using by algorithm {}"
+msgstr ""
+
+#: app/trains_dev/service.py:106
+msgid "trains with name {} can't be null"
+msgstr "训练名称不能为空"
+
+#: app/trains_dev/service.py:108
+msgid " trains with name {} already exists "
+msgstr "训练名称已存在"
+
+#: app/trains_dev/service.py:157
+msgid "the train of this status is not allowed config"
+msgstr "该状态的训练任务不可以进行配置"
+
+#: app/unit_tests/api_view.py:108
+msgid "test exception"
+msgstr ""
+
+#: app/unit_tests/common.py:51
+msgid "database name error"
+msgstr ""
+
+#: app/unit_tests/common.py:127
+msgid "{}:{} not in dict_data {}"
+msgstr ""
+
+#: app/unit_tests/common.py:131
+msgid "{}:{} in dict_data {}"
+msgstr ""
+
+#: app/unit_tests/common.py:159 app/unit_tests/common.py:179
+#: app/unit_tests/common.py:194 app/unit_tests/common.py:210
+#: app/unit_tests/common.py:225
+msgid "http error: {}"
+msgstr ""
+
+#: app/unit_tests/test_database.py:148
+msgid "test_deep_with_session_raise"
+msgstr ""
+
+#: app/unit_tests/test_database.py:172
+msgid "test_deep_with_session_raise_catch"
+msgstr ""
+
+#: app/unit_tests/test_database.py:206
+msgid "test_deep_with_session_commit_manually"
+msgstr ""
+
+#: app/unit_tests/test_database.py:236
+msgid "test_top_with_session_raise"
+msgstr ""
+
+#: app/user/api_key.py:39
+msgid "api token with id {api_key_id} does not exists"
+msgstr ""
+
+#: app/user/server.py:30
+msgid "user already exists with id {user_id}"
+msgstr ""
+
+#: app/user/server.py:32
+msgid "user already exists with username {username}"
+msgstr ""
+
+#: app/user/server.py:34
+msgid " {} Not a valid email address"
+msgstr ""
+
+#: app/user/server.py:36
+msgid "user already exists with email {email}"
+msgstr ""
+
+#: app/user/server.py:39
+msgid "user already exists with phone_number {phone_number}"
+msgstr ""
+
+#: app/user/server.py:105
+msgid "error_platform_must_have_admin"
+msgstr ""
+
+#: app/user/server.py:108
+msgid "you can not frozen yourself"
+msgstr ""
+
+#: app/user/user.py:93
+msgid "user {} doesn't already exists"
+msgstr ""
+
+#: app/user/user.py:95
+msgid "old password for user doesn't match"
+msgstr ""
+
+#: app/user/user_storage_provider/keycloak.py:110
+msgid "config error,can not login to keycloak {}"
+msgstr ""
+
+#: app/user/user_storage_provider/keycloak.py:162
+#: app/user/user_storage_provider/keycloak.py:244
+#: app/user/user_storage_provider/keycloak.py:250
+#: app/user/user_storage_provider/keycloak.py:257
+#: app/user/user_storage_provider/keycloak.py:262
+msgid "update user to keyCloak fail"
+msgstr ""
+
+#: app/user/user_storage_provider/keycloak.py:167
+msgid "update group to keyCloak fail"
+msgstr ""
+
+#: app/user/user_storage_provider/keycloak.py:205
+msgid "update keyCloak user fail,can not find user {}"
+msgstr ""
+
+#: app/user/user_storage_provider/keycloak.py:210
+msgid "update keyCloak user fail,can not find group {}"
+msgstr ""
+
+#: app/user/user_storage_provider/keycloak.py:226
+msgid "update keyCloak user {} to group {}  fail"
+msgstr ""
+
+#: app/utils/common.py:87
+msgid "Invalid query parameter."
+msgstr "无效的请求参数"
+
+#: app/utils/image_tools.py:282
+msgid "file is corrupted"
+msgstr ""
+
+#: app/utils/validator.py:203
+msgid "can not dump {obj}"
+msgstr "无法序列化{obj}"
+
+#: app/utils/validator.py:215
+msgid "need authentication"
+msgstr "当前请求需要认证"
+
+#: app/utils/validator.py:227
+msgid "request data is not a json"
+msgstr "请求体json格式错误"
+
+#: app/utils/validator.py:247
+msgid "can not dump paginate data"
+msgstr ""
+
+#: app/videoframe/service.py:93
+msgid ""
+"videoframe task already exists, if you want to create it, please delete "
+"the old task first"
+msgstr ""
+
+#: app/videoframe/service.py:236 app/videoframe/service.py:306
+#: app/videoframe/service.py:319 app/videoframe/service.py:332
+msgid "not found videoframe task"
+msgstr "任务 {} 未找到"
+
+#: app/videoframe/service.py:406
+msgid "not found data workspace"
+msgstr "工作区不存在"
+
+#: app/zone/zone.py:66 app/zone/zone.py:121
+msgid "AvailableZone already exists with name {}"
+msgstr ""
+
+#: app/zone/zone.py:169
+msgid "zone {} does not exists"
+msgstr ""
+
+#~ msgid "  标签组名称已经存在 "
+#~ msgstr ""
+
+#~ msgid "在标签组下已存在同名标签 "
+#~ msgstr ""
+
+#~ msgid "serving with name {} already exists"
+#~ msgstr "服务名称{}已存在"
+
+#~ msgid "serving name is error, {}"
+#~ msgstr ""
+
+#~ msgid "dir {} is not exist"
+#~ msgstr "路径{}不存在"
+
+#~ msgid "There is no tfserving-compliant structure in {} directory"
+#~ msgstr ""
+
+#~ msgid "deploy framework not found"
+#~ msgstr ""
+
+#~ msgid "serving {} doesn't exist"
+#~ msgstr ""
+
+#~ msgid "you have no access to api {path}"
+#~ msgstr "无权访问该API"
+
+#~ msgid "has an model_service project exists in the space"
+#~ msgstr ""
+

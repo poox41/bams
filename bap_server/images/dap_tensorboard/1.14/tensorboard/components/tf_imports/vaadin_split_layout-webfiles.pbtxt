@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_imports:vaadin_split_layout"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/vaadin-split-layout.html"
+  path: "tensorboard/components/tf_imports/vaadin-split-layout.html"
+  webpath: "/tf-imports/vaadin-split-layout.html"
+}

@@ -1,0 +1,7 @@
+opencv-python
+tensorflow
+seaborn
+coremltools  # CoreML export
+onnx-simplifier  # ONNX simplifier
+albumentations
+thop

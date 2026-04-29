@@ -1,0 +1,13 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/components/tf_imports:vaadin_grid"
+manifest: "org_polymer/org_polymer.pbtxt"
+manifest: "org_polymer_iron_a11y_announcer/org_polymer_iron_a11y_announcer.pbtxt"
+manifest: "org_polymer_iron_a11y_keys_behavior/org_polymer_iron_a11y_keys_behavior.pbtxt"
+manifest: "org_polymer_iron_resizable_behavior/org_polymer_iron_resizable_behavior.pbtxt"
+manifest: "org_polymer_iron_scroll_target_behavior/org_polymer_iron_scroll_target_behavior.pbtxt"
+manifest: "vaadin_vaadin_grid/vaadin_vaadin_grid.pbtxt"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/tf_imports/vaadin_grid-webfiles.pbtxt"

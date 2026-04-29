@@ -1,0 +1,82 @@
+// base color
+$blue:#324157;
+$light-blue:#3A71A8;
+$red:#C03639;
+$pink: #E65D6E;
+$green: #30B08F;
+$tiffany: #4AB7BD;
+$yellow:#FEC171;
+$panGreen: #30B08F;
+
+// sidebar
+$menuText:#bfcbd9;
+$menuActiveText:#409EFF;
+$subMenuActiveText:#E4E7ED;
+
+$menuHover: rgba(89, 95, 105, 0.16);
+$menuBg: #373B41;
+
+$menuActiveBg: rgba(89, 95, 105, 0.3);
+$menuHoverBg: rgba(89, 95, 105, 0.16);
+
+$menuActiveColor: #E4E7ED;
+$menuHoverColor: #E4E7ED;
+
+$subMenuBg: $menuBg;
+$subMenuHover: rgba(89, 95, 105, 0.16);
+
+$sideBarWidth: 200px;
+$padding: 16px;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+}
+
+// luqing
+$primary:#4496FF;  // 品牌色  $--color-primary
+$secondary: #FD8644; // 辅助色
+$success: #6FC643; // 成功  $--color-success
+$warning: #FFA033; // 警告   $--color-warning
+$danger: #F16046; // 失败   $--color-danger
+$info: #B2B3B4; // 提示信息
+$white: #fff;
+$bgColor: #FAFAFA; // $--background-color-base
+
+$textPrimary: #333; // 标题色  $--color-text-primary
+$textPriSec: #666; // $--icon-color
+// $textSecondary: #999; // $--select-dropdown-empty-color
+$textRegular: #5E5E5E; // 正文  $--color-text-regular #55575D
+$textSecondary: #A2A2A2; // 辅助文字  如 备注 提示文字  $--color-text-secondary
+$textSecondary: #A2A2A2; // 辅助文字  如 备注 提示文字  $--color-text-secondary
+$textTile:#3D444F;
+$textLabelColor: #55575d;
+
+$textPlaceholder: #E5E5E5;  // $--color-text-placeholder
+$borderBase: #E2E2E2; // $--border-color-base
+$borderLight: #E6E9F0; // $--border-color-light
+$borderLighter: #F2F2F2; // $--border-color-lighter
+$borderExtraLight: #FAFAFA; // $--border-color-extra-light
+$borderBgc: #F5F7FA;
+$borderTab: #E4E7ED;
+$borderPrimary: #E3E7EE;
+
+$iconRm: #9BA3AF;
+$menuItemText: $iconRm; // TODO: 记得更换成变量
+
+$formContentWidth: 420px;
+
+$bgGrayColor: #F1F3F6;
+$bgWhiteColor: #fff;
+$borderPrimaryColor: #3890FF;
+$borderSecondColor: #F56E25;
+
+

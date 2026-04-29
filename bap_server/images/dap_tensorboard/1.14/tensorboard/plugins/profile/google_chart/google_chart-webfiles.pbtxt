@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/profile/google_chart:google_chart"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/google_chart/google-chart.html"
+  path: "tensorboard/plugins/profile/google_chart/google-chart.html"
+  webpath: "/google-chart/google-chart.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/google_chart/google-chart-loader.html"
+  path: "tensorboard/plugins/profile/google_chart/google-chart-loader.html"
+  webpath: "/google-chart/google-chart-loader.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/google_chart/google-chart-styles.html"
+  path: "tensorboard/plugins/profile/google_chart/google-chart-styles.html"
+  webpath: "/google-chart/google-chart-styles.html"
+}

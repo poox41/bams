@@ -1,0 +1,21 @@
+label: "//tensorboard/components/vz_line_chart:dragZoomInteraction"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/dragZoomInteraction.html"
+  path: "tensorboard/components/vz_line_chart/dragZoomInteraction.html"
+  webpath: "/vz-line-chart/dragZoomInteraction.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/dragZoomInteraction.ts"
+  path: "tensorboard/components/vz_line_chart/dragZoomInteraction.ts"
+  webpath: "/vz-line-chart/dragZoomInteraction.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/dragZoomInteraction.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart/dragZoomInteraction.js"
+  webpath: "/vz-line-chart/dragZoomInteraction.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_line_chart/dragZoomInteraction.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_line_chart/dragZoomInteraction.d.ts"
+  webpath: "/vz-line-chart/dragZoomInteraction.d.ts"
+}

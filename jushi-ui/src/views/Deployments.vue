@@ -1,0 +1,5 @@
+<template><PageTitle title="部署实例管理" icon="▤">POST /api/deploy/list</PageTitle><DeployTable :items="deployments" @reset="onReset" @release="onRelease"/><div v-if="toast" class="toast">{{ toast }}</div></template>
+<script setup>
+import { onMounted,ref } from 'vue';import PageTitle from '@/components/PageTitle.vue';import DeployTable from '@/components/DeployTable.vue';import { listDeployments, resetDeploy, releaseDeploy } from '@/api/deploy';import { mockDeployments } from '@/stores/mockData';
+const deployments=ref([]);const toast=ref('');const normalize=c=>Array.isArray(c)?c:mockDeployments;async function load(){try{deployments.value=normalize((await listDeployments()).content)}catch{deployments.value=mockDeployments}}async function onReset(name){if(confirm(`确认重启实例 ${name}？`)){await resetDeploy(name).catch(()=>null);toast.value='已触发重启：'+name}}async function onRelease(name){if(confirm(`确认释放实例 ${name}？`)){await releaseDeploy(name).catch(()=>null);deployments.value=deployments.value.filter(d=>d.name!==name);toast.value='已释放：'+name}}onMounted(load)
+</script>

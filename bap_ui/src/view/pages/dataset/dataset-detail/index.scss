@@ -1,0 +1,55 @@
+.dataset_list_box {
+  section {
+    margin-top:20px;
+    padding: 0 20px;
+    background: #fff;
+    h3 {
+      font-weight: 500;
+      color: #000000;
+      font-size: 16px;
+      line-height:54px;
+    }
+    .grid_content {
+      display: flex;
+      flex-wrap: wrap;
+      div {
+        margin-bottom:15px;
+        display: flex;
+        margin-right:3%;
+        align-items: center;
+        width:30%;
+        // justify-content: space-between;
+        p {
+          font-weight: 500;
+          color: #000000;
+          font-size: 14px;
+          width:100px;
+          margin-right:10px;
+        }
+        span {
+          font-weight: 400;
+          color: rgba(0, 0, 0, 0.65);
+          font-size: 14px;
+          white-space: nowrap;
+          text-overflow: ellipsis;
+          overflow: hidden;
+          word-break: break-all;
+          max-width:200px;
+        }
+      }
+      .div-align {
+        display: flex;
+        align-items: center;
+        width:60%;
+        margin-top: -10px;
+        .info-content {
+          margin-top: 15px;
+        }
+      }
+    }
+    .img_list {
+      display: flex;
+      overflow-x: auto;
+    }
+  }
+}

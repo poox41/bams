@@ -1,0 +1,11 @@
+label: "//tensorboard/plugins/image/tf_image_dashboard:tf_image_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/image/tf_image_dashboard/tf-image-dashboard.html"
+  path: "tensorboard/plugins/image/tf_image_dashboard/tf-image-dashboard.html"
+  webpath: "/tf-image-dashboard/tf-image-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/image/tf_image_dashboard/tf-image-loader.html"
+  path: "tensorboard/plugins/image/tf_image_dashboard/tf-image-loader.html"
+  webpath: "/tf-image-dashboard/tf-image-loader.html"
+}

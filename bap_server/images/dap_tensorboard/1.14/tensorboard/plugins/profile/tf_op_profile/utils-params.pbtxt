@@ -1,0 +1,7 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/plugins/profile/tf_op_profile:utils"
+manifest: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_op_profile/utils-webfiles.pbtxt"

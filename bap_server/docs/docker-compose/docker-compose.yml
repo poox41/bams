@@ -1,0 +1,15 @@
+mysql:
+  image: daocloud.io/mysql:5.7.22
+  ports:
+   - "3306:3306"
+  volumes:
+   - ./my.cnf:/etc/mysql/my.cnf
+  environment:
+   - MYSQL_ROOT_PASSWORD=dangerous
+redis:
+   image: daocloud.io/daocloud/dao-redis
+   ports:
+     - 6379:6379
+   environment:
+#     - REDIS_PASS=**None**
+     - REDIS_PASS="dangerous"

@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_markdown_view:tf_markdown_view"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_markdown_view/tf-markdown-view.html"
+  path: "tensorboard/components/tf_markdown_view/tf-markdown-view.html"
+  webpath: "/tf-markdown-view/tf-markdown-view.html"
+}

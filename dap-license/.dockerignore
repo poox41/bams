@@ -1,0 +1,5 @@
+.vscode
+**/target
+source-code/config/license/license.lic
+source-code/config/license/privateKeys.keystore
+source-code/config/license/tmp

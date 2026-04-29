@@ -1,0 +1,6 @@
+label: "//tensorboard/components/tf_line_chart_data_loader:tf_line_chart_data_loader"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_line_chart_data_loader/tf-line-chart-data-loader.html"
+  path: "tensorboard/components/tf_line_chart_data_loader/tf-line-chart-data-loader.html"
+  webpath: "/tf-line-chart-data-loader/tf-line-chart-data-loader.html"
+}

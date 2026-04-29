@@ -1,0 +1,105 @@
+.tenant-monitor {
+  padding: 20px 20px 0;
+  .icon-item {
+    margin-right: 3px;
+  }
+  .status-algorithm {
+    display: flex;
+    align-items: center;
+  }
+  .monitor-header {
+    display: flex;
+    justify-content: space-between;
+    color: #737476;
+    .el-cascader {
+      width:200px;
+    }
+  }
+  .text{
+    color: #000000;
+    font-size: 20px;
+  }
+  .manage-title {
+    margin: 20px 0;
+  }
+  .check_box {
+    display: flex;
+    div:nth-of-type(1),div:nth-of-type(2) {
+      margin-right: 10px;
+    }
+  }
+  // 指标显示
+  .indicators-show {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    
+  }
+  .content-search {
+    display: flex;
+    align-items: center;
+    height: 72px;
+    padding-right: 15px;
+    background-color: #fff;
+    border-bottom: 1px solid #E6E9EE;
+  }
+  .btn-operate {
+    width: 150px;
+    display: flex;
+    margin-left: 10px;
+  }
+  /deep/ .content-search .search-form {
+    height: 100%;
+    display: flex !important;
+    align-items: center;
+    .el-form-item {
+      margin-bottom: 0;
+    }
+  }
+  .pagination {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  // 动态设置
+  @media only screen and (max-width: 768px) {
+    .indicators-show .indicators-item {
+      width: 100%;
+      margin-right: 0px;
+    }
+  }
+  @media screen and (min-width: 768px) and (max-width: 1300px) {
+    .indicators-show .indicators-item {
+      width: calc(50% - 5px);
+    }
+    .indicators-show .indicators-item:nth-of-type(2n) {
+      margin-right: 0;
+    }
+  }
+  @media screen and (min-width: 1300px) and (max-width: 1600px) {
+    .indicators-show .indicators-item {
+      width: calc(33.33% - 6.7px);
+    }
+    .indicators-show .indicators-item:nth-of-type(3n) {
+      margin-right: 0;
+    }
+  }
+  @media screen and (min-width: 1600px) and (max-width: 1900px) {
+    .indicators-show .indicators-item {
+      width: calc(25% - 7.8px);
+    }
+    .indicators-show .indicators-item:nth-of-type(4n) {
+      margin-right: 0;
+    }
+  }
+  @media screen and (min-width: 1900px) {
+    .indicators-show .indicators-item {
+      width: calc(20% - 8px);
+    }
+    .indicators-show .indicators-item:last-child {
+      margin-right: 0;
+    }
+  }
+}

@@ -1,0 +1,11 @@
+label: "//tensorboard/components/tf_imports:plottable_js_css"
+src {
+  longpath: "com_palantir_plottable/package/plottable.css"
+  path: "external/com_palantir_plottable/package/plottable.css"
+  webpath: "/tf-imports/plottable.css"
+}
+src {
+  longpath: "com_palantir_plottable/package/plottable.js"
+  path: "external/com_palantir_plottable/package/plottable.js"
+  webpath: "/tf-imports/plottable.js"
+}

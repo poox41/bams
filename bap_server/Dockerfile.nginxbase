@@ -1,0 +1,8 @@
+FROM nginx:latest
+
+# RUN sed -i 's/deb.debian.org/mirrors.aliyun.com/g' /etc/apt/sources.list
+RUN sed -i 's|deb.debian.org|mirrors.aliyun.com|g' /etc/apt/sources.list.d/debian.sources
+RUN apt update && apt-get install -y supervisor bash curl libgl1-mesa-glx imagemagick&& apt-get install -y locales && \
+    sed -ie 's/# zh_CN.UTF-8 UTF-8/zh_CN.UTF-8 UTF-8/g' /etc/locale.gen && \
+    locale-gen
+ENV LANG=zh_CN.UTF-8

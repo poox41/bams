@@ -1,0 +1,16 @@
+label: "//tensorboard/plugins/pr_curve/tf_pr_curve_dashboard:tf_pr_curve_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/pr_curve/tf_pr_curve_dashboard/tf-pr-curve-card.html"
+  path: "tensorboard/plugins/pr_curve/tf_pr_curve_dashboard/tf-pr-curve-card.html"
+  webpath: "/tf-pr-curve-dashboard/tf-pr-curve-card.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/pr_curve/tf_pr_curve_dashboard/tf-pr-curve-dashboard.html"
+  path: "tensorboard/plugins/pr_curve/tf_pr_curve_dashboard/tf-pr-curve-dashboard.html"
+  webpath: "/tf-pr-curve-dashboard/tf-pr-curve-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/pr_curve/tf_pr_curve_dashboard/tf-pr-curve-steps-selector.html"
+  path: "tensorboard/plugins/pr_curve/tf_pr_curve_dashboard/tf-pr-curve-steps-selector.html"
+  webpath: "/tf-pr-curve-dashboard/tf-pr-curve-steps-selector.html"
+}

@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/profile/tf_op_profile:tf_op_details"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/tf_op_profile/tf-op-details.html"
+  path: "tensorboard/plugins/profile/tf_op_profile/tf-op-details.html"
+  webpath: "/tf-op-profile/tf-op-details.html"
+}

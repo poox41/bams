@@ -1,0 +1,21 @@
+label: "//tensorboard/components/vz_sorting:vz_sorting"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_sorting/sorting.ts"
+  path: "tensorboard/components/vz_sorting/sorting.ts"
+  webpath: "/vz-sorting/sorting.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_sorting/sorting.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_sorting/sorting.js"
+  webpath: "/vz-sorting/sorting.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_sorting/sorting.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/vz_sorting/sorting.d.ts"
+  webpath: "/vz-sorting/sorting.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/vz_sorting/vz-sorting.html"
+  path: "tensorboard/components/vz_sorting/vz-sorting.html"
+  webpath: "/vz-sorting/vz-sorting.html"
+}

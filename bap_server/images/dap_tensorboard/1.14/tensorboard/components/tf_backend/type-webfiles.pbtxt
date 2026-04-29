@@ -1,0 +1,16 @@
+label: "//tensorboard/components/tf_backend:type"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/type.ts"
+  path: "tensorboard/components/tf_backend/type.ts"
+  webpath: "/tf-backend/type.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/type.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/type.js"
+  webpath: "/tf-backend/type.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_backend/type.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_backend/type.d.ts"
+  webpath: "/tf-backend/type.d.ts"
+}

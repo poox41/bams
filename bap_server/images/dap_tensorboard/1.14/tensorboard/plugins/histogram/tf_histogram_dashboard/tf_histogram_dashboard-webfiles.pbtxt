@@ -1,0 +1,31 @@
+label: "//tensorboard/plugins/histogram/tf_histogram_dashboard:tf_histogram_dashboard"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/tf_histogram_dashboard/histogramCore.ts"
+  path: "tensorboard/plugins/histogram/tf_histogram_dashboard/histogramCore.ts"
+  webpath: "/tf-histogram-dashboard/histogramCore.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/tf_histogram_dashboard/histogramCore.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/histogram/tf_histogram_dashboard/histogramCore.js"
+  webpath: "/tf-histogram-dashboard/histogramCore.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/tf_histogram_dashboard/histogramCore.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/histogram/tf_histogram_dashboard/histogramCore.d.ts"
+  webpath: "/tf-histogram-dashboard/histogramCore.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/tf_histogram_dashboard/tf-histogram-core.html"
+  path: "tensorboard/plugins/histogram/tf_histogram_dashboard/tf-histogram-core.html"
+  webpath: "/tf-histogram-dashboard/tf-histogram-core.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/tf_histogram_dashboard/tf-histogram-dashboard.html"
+  path: "tensorboard/plugins/histogram/tf_histogram_dashboard/tf-histogram-dashboard.html"
+  webpath: "/tf-histogram-dashboard/tf-histogram-dashboard.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/tf_histogram_dashboard/tf-histogram-loader.html"
+  path: "tensorboard/plugins/histogram/tf_histogram_dashboard/tf-histogram-loader.html"
+  webpath: "/tf-histogram-dashboard/tf-histogram-loader.html"
+}

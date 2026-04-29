@@ -1,0 +1,137 @@
+llm:
+  # OpenAI 兼容接口配置（可改为本地或代理服务，例如 vLLM/Ollama/fastchat 等）
+  base_url: "http://localhost:11434/v1"
+  api_key: ""
+  model: "alibayram/Qwen3-30B-A3B-Instruct-2507:latest"
+  request_timeout: 3600
+  max_retries: 3
+
+chunking:
+  # 分块策略（会作为系统提示传给 LLM）
+  max_chars: 1800            # 软上限，LLM 可按语义调整
+  min_chars: 400             # 过短段落会尝试合并
+  overlap_chars: 120         # 相邻块的语义重叠
+  prefer_headings: true      # 优先按标题层级断块
+  keep_toc: false            # 是否把目录（目次/TOC）单独成块
+  normalize_whitespace: true # 归一化空白字符
+  language_hint: "zh_en"     # 文本语言提示：zh/en/zh_en
+
+relations:
+  # 关系抽取的标签集合，可按需扩展
+  relation_types:
+    - references      # 直接条文/章节引用
+    - depends_on      # 依赖/前置条件
+    # 忽略注释的关系
+    # - elaborates      # 解释、细化
+    # - contradicts     # 冲突/矛盾
+    # - same_as         # 等价/同义
+    # - supersedes      # 取代/修订
+    # - overlaps        # 概念重叠
+
+# 多标准体系配置
+standards:
+  lunwen:
+    language: "en"                    # 论文主要语言（根据实际情况调整）
+    original_language: "en"          # 原文档语言
+    vector_collection: "lunwen_chunks"    # 向量索引集合名
+    fulltext_index: "lunwen_fulltext"     # BM25全文索引名
+    description: "学术论文"
+    abbreviation: "LUNWEN"
+    keywords:
+      - "论文"
+      - "学术论文"
+      - "paper"
+    chunk_override: true           # 是否覆盖已有数据
+    rel_override: false
+    virtual_chunk: false
+    enabled: true                   # 启用该标准体系
+
+# 查询翻译配置
+translation:
+  base_url: "http://localhost:11434/v1"
+  api_key: ""
+  model: "alibayram/Qwen3-30B-A3B-Instruct-2507:latest"
+  enabled: true
+  cache_dir: "../translation_cache"  # 翻译结果缓存目录
+
+io:
+  input_dir: "../input"           # Markdown 输入目录（按标准体系分子目录）
+  scan_all: true                   # true: 自动扫描 input_dir 下所有 .md 文件；false: 使用 includes
+  includes:
+    - "[GB 11566-2024][乘用车外部突出物].md"
+    - "[GB 7258-2017][机动车运行安全技术条件].md"
+    # - "rebuild2.md"
+  output_dir: "../out"
+  output_file: "graph.jsonl" # 每行一条记录：chunk 或 relation
+
+chunk:
+  out_dir: "../chunks"   # 分文件输出目录（按标准体系分子目录）
+  override: true         # 若目标文件已存在：false=跳过（增量），true=覆盖重写
+  concurrency: 16        # 章节级别的并发度
+  file_concurrency: 8    # 文件级别的并发度
+
+rel:
+  out_dir: "../rels"     # 关系输出目录（按标准体系分子目录）
+  override: true          # 已存在是否覆盖
+  candidate_concurrency: 32  # 并行提取每个 chunk 的候选引用
+  log_dir: "../out/log"     # 记录每次 LLM 输入/输出的目录
+  model: "gpt-5-nano"
+
+runtime:
+  concurrency: 4
+  log_level: "info"
+  log_file: "./out/run.log"
+  # 将超长文档预切片再发给 LLM，避免上下文超限
+  max_input_chars: 20000
+
+neo4j:
+  uri: "bolt://127.0.0.1:7687"
+  user: "neo4j"
+  password: "yangwenwu"
+  database: "neo4j"
+  edge_unified_label: "LINK"   # 若设置则所有边统一写为此标签，否则使用原始类型
+  batch_size: 1000
+  override: true              # 全局覆盖：清空整个数据库
+
+embeddings:
+  base_url: "http://localhost:11434/v1"
+  api_key: ""
+  model: "alibayram/Qwen3-30B-A3B-Instruct-2507:latest"
+  # 可选：截断策略
+  max_chars: 80000
+  # 并发配置
+  concurrency: 2
+
+chat:
+  use_local_model: true
+  
+  # 本地模型路径
+  local_model_path: "/path/to/ERNIE-4.5-VL-28B-A3B-Thinking"
+  
+  # API配置（如果use_local_model=false时使用）
+  llm_base_url: "https://api.example.com/v1"
+  llm_api_key: "your-api-key"
+  
+  # 生成参数
+  temperature: 0.2
+  max_context_chars: 12000
+  top_k: 6
+  llm_base_url: "http://localhost:11434/v1"
+  llm_api_key: ""
+  llm_model: "alibayram/Qwen3-30B-A3B-Instruct-2507:latest"
+  temperature: 0.2
+  top_k: 20                 # 初始向量检索数量
+  neighbor_hops: 2      # 图邻域扩展层数（0/1/2）
+  max_context_chars: 300000 # 拼接上下文的字符上限
+  system_prompt: |
+    你是一名法规标准与技术规范的助理。请基于提供的上下文材料作答，
+    - 优先引用上下文原文中的编号（如章/条/款/图/附录）与关键句，
+    - 如果上下文不足以回答，请明确说明"根据当前上下文无法确定"，不要编造。
+
+
+# PDF解析配置（MinerU API）
+mineru:
+  api_token: "eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI1MDMwODUxOCIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc2NDg4MDYzOSwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiMTM4NjkwMTIxMTEiLCJvcGVuSWQiOm51bGwsInV1aWQiOiI0ZTMwNDhhNS1lNWNlLTQ0NjYtOGUwMC01MTMyYTcwYmJjYzMiLCJlbWFpbCI6IiIsImV4cCI6MTc2NjA5MDIzOX0.tv6MxsF7VzZPOpdh001piCi5Nl5Ujlm9YlqI7lY7z8sy1evusg7QMZp_3kjRYeRhdAC7q3KGDwEgnB9NFIG_MA"  # MinerU API token，从 https://mineru.net 申请
+  # 如果未配置token，将使用PyMuPDF作为fallback进行PDF解析
+
+

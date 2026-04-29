@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/histogram/vz_histogram_timeseries:vz_histogram_timeseries"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/histogram/vz_histogram_timeseries/vz-histogram-timeseries.html"
+  path: "tensorboard/plugins/histogram/vz_histogram_timeseries/vz-histogram-timeseries.html"
+  webpath: "/vz-histogram-timeseries/vz-histogram-timeseries.html"
+}

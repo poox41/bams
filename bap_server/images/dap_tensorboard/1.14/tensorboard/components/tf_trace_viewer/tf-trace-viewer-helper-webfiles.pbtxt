@@ -1,0 +1,16 @@
+label: "//tensorboard/components/tf_trace_viewer:tf-trace-viewer-helper"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper.ts"
+  path: "tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper.ts"
+  webpath: "/tf-trace-viewer/tf-trace-viewer-helper.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper.js"
+  webpath: "/tf-trace-viewer/tf-trace-viewer-helper.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/components/tf_trace_viewer/tf-trace-viewer-helper.d.ts"
+  webpath: "/tf-trace-viewer/tf-trace-viewer-helper.d.ts"
+}

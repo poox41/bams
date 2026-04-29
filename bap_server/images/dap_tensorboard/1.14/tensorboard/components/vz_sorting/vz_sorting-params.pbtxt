@@ -1,0 +1,7 @@
+bind: "localhost:6006"
+external_asset {
+  path: "."
+  webpath: "/_/runfiles"
+}
+label: "//tensorboard/components/vz_sorting:vz_sorting"
+manifest: "org_tensorflow_tensorboard/tensorboard/components/vz_sorting/vz_sorting-webfiles.pbtxt"

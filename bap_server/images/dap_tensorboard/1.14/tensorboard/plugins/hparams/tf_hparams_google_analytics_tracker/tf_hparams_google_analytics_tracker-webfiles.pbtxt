@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/hparams/tf_hparams_google_analytics_tracker:tf_hparams_google_analytics_tracker"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/hparams/tf_hparams_google_analytics_tracker/tf-hparams-google-analytics-tracker.html"
+  path: "tensorboard/plugins/hparams/tf_hparams_google_analytics_tracker/tf-hparams-google-analytics-tracker.html"
+  webpath: "/tf-hparams-google-analytics-tracker/tf-hparams-google-analytics-tracker.html"
+}

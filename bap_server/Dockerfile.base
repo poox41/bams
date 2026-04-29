@@ -1,0 +1,12 @@
+############################################################
+# dap镜像base镜像,每次有依赖包改动需要更新
+# docker build -f Dockerfile.base -t daocloud.io/daocloud/dap-base:1.0 .
+FROM python:3.6
+
+WORKDIR /usr/src/app
+ENV PYTHONPATH=/usr/src/app
+
+COPY requirements.txt /usr/src/app/requirements.txt
+
+# RUN python -m pip install --upgrade pip -i https://mirrors.aliyun.com/pypi/simple/
+RUN pip install pyinstaller==3.6 setuptools==39.0.1 -i https://mirrors.aliyun.com/pypi/simple/ && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple/

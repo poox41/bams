@@ -1,0 +1,15 @@
+WebfilesValidator
+--dummy
+bazel-out/darwin-fastbuild/bin/tensorboard/plugins/histogram/vz_histogram_timeseries/vz_histogram_timeseries-webfiles.ignoreme
+--target
+bazel-out/darwin-fastbuild/bin/tensorboard/plugins/histogram/vz_histogram_timeseries/vz_histogram_timeseries-webfiles.pbtxt
+--direct_dep
+bazel-out/darwin-fastbuild/bin/tensorboard/components/tf_imports/d3-webfiles.pbtxt
+--direct_dep
+bazel-out/darwin-fastbuild/bin/tensorboard/components/tf_imports/polymer-webfiles.pbtxt
+--direct_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer/org_polymer.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/tensorboard/components/tf_imports/webcomponentsjs-webfiles.pbtxt
+--transitive_dep
+bazel-out/darwin-fastbuild/bin/external/org_polymer_webcomponentsjs/org_polymer_webcomponentsjs.pbtxt

@@ -1,0 +1,276 @@
+label: "//tensorboard/plugins/graph/tf_graph_common:tf_graph_common"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/annotation.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/annotation.ts"
+  webpath: "/tf-graph-common/annotation.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/annotation.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/annotation.js"
+  webpath: "/tf-graph-common/annotation.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/annotation.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/annotation.d.ts"
+  webpath: "/tf-graph-common/annotation.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/colors.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/colors.ts"
+  webpath: "/tf-graph-common/colors.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/colors.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/colors.js"
+  webpath: "/tf-graph-common/colors.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/colors.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/colors.d.ts"
+  webpath: "/tf-graph-common/colors.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/common.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/common.ts"
+  webpath: "/tf-graph-common/common.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/common.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/common.js"
+  webpath: "/tf-graph-common/common.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/common.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/common.d.ts"
+  webpath: "/tf-graph-common/common.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/contextmenu.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/contextmenu.ts"
+  webpath: "/tf-graph-common/contextmenu.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/contextmenu.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/contextmenu.js"
+  webpath: "/tf-graph-common/contextmenu.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/contextmenu.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/contextmenu.d.ts"
+  webpath: "/tf-graph-common/contextmenu.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/edge.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/edge.ts"
+  webpath: "/tf-graph-common/edge.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/edge.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/edge.js"
+  webpath: "/tf-graph-common/edge.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/edge.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/edge.d.ts"
+  webpath: "/tf-graph-common/edge.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/externs.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/externs.ts"
+  webpath: "/tf-graph-common/externs.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/externs.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/externs.js"
+  webpath: "/tf-graph-common/externs.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/externs.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/externs.d.ts"
+  webpath: "/tf-graph-common/externs.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/graph.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/graph.ts"
+  webpath: "/tf-graph-common/graph.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/graph.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/graph.js"
+  webpath: "/tf-graph-common/graph.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/graph.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/graph.d.ts"
+  webpath: "/tf-graph-common/graph.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/hierarchy.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/hierarchy.ts"
+  webpath: "/tf-graph-common/hierarchy.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/hierarchy.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/hierarchy.js"
+  webpath: "/tf-graph-common/hierarchy.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/hierarchy.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/hierarchy.d.ts"
+  webpath: "/tf-graph-common/hierarchy.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/layout.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/layout.ts"
+  webpath: "/tf-graph-common/layout.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/layout.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/layout.js"
+  webpath: "/tf-graph-common/layout.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/layout.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/layout.d.ts"
+  webpath: "/tf-graph-common/layout.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/minimap.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/minimap.ts"
+  webpath: "/tf-graph-common/minimap.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/minimap.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/minimap.js"
+  webpath: "/tf-graph-common/minimap.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/minimap.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/minimap.d.ts"
+  webpath: "/tf-graph-common/minimap.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/node.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/node.ts"
+  webpath: "/tf-graph-common/node.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/node.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/node.js"
+  webpath: "/tf-graph-common/node.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/node.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/node.d.ts"
+  webpath: "/tf-graph-common/node.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/op.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/op.ts"
+  webpath: "/tf-graph-common/op.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/op.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/op.js"
+  webpath: "/tf-graph-common/op.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/op.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/op.d.ts"
+  webpath: "/tf-graph-common/op.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/parser.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/parser.ts"
+  webpath: "/tf-graph-common/parser.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/parser.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/parser.js"
+  webpath: "/tf-graph-common/parser.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/parser.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/parser.d.ts"
+  webpath: "/tf-graph-common/parser.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/proto.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/proto.ts"
+  webpath: "/tf-graph-common/proto.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/proto.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/proto.js"
+  webpath: "/tf-graph-common/proto.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/proto.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/proto.d.ts"
+  webpath: "/tf-graph-common/proto.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/render.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/render.ts"
+  webpath: "/tf-graph-common/render.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/render.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/render.js"
+  webpath: "/tf-graph-common/render.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/render.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/render.d.ts"
+  webpath: "/tf-graph-common/render.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/scene.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/scene.ts"
+  webpath: "/tf-graph-common/scene.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/scene.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/scene.js"
+  webpath: "/tf-graph-common/scene.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/scene.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/scene.d.ts"
+  webpath: "/tf-graph-common/scene.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/template.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/template.ts"
+  webpath: "/tf-graph-common/template.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/template.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/template.js"
+  webpath: "/tf-graph-common/template.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/template.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/template.d.ts"
+  webpath: "/tf-graph-common/template.d.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/tf-graph-common.html"
+  path: "tensorboard/plugins/graph/tf_graph_common/tf-graph-common.html"
+  webpath: "/tf-graph-common/tf-graph-common.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/util.ts"
+  path: "tensorboard/plugins/graph/tf_graph_common/util.ts"
+  webpath: "/tf-graph-common/util.ts"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/util.js"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/util.js"
+  webpath: "/tf-graph-common/util.js"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_common/util.d.ts"
+  path: "bazel-out/darwin-fastbuild/genfiles/tensorboard/plugins/graph/tf_graph_common/util.d.ts"
+  webpath: "/tf-graph-common/util.d.ts"
+}

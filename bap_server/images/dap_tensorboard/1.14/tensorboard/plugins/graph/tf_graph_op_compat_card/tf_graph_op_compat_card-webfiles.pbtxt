@@ -1,0 +1,11 @@
+label: "//tensorboard/plugins/graph/tf_graph_op_compat_card:tf_graph_op_compat_card"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_op_compat_card/tf-graph-op-compat-card.html"
+  path: "tensorboard/plugins/graph/tf_graph_op_compat_card/tf-graph-op-compat-card.html"
+  webpath: "/tf-graph-op-compat-card/tf-graph-op-compat-card.html"
+}
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_op_compat_card/tf-graph-op-compat-list-item.html"
+  path: "tensorboard/plugins/graph/tf_graph_op_compat_card/tf-graph-op-compat-list-item.html"
+  webpath: "/tf-graph-op-compat-card/tf-graph-op-compat-list-item.html"
+}

@@ -1,0 +1,194 @@
+.manual-annotation-detail {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  .detail-container {
+    display: flex;
+    background-color: #fff;
+    .annotation-content {
+      // width: 880px;
+      padding: 20px 0px 0 0;
+      border-right: 1px solid #e4e7ed;
+      box-sizing: border-box;
+      .annotation-check-box {
+        display: flex;
+        align-items: center;
+        margin: 0 20px 10px 0px;
+        .annotation-operate {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          transform: translateX(10%);
+          width: calc(100% - 190px);
+        }
+        .oper-btn {
+          width: 190px;
+          text-align: right;
+        }
+        .annotation-operate-number {
+          margin: 0px 5px 0 10px;
+          font-size: 14px;
+        }
+        .annotation-operate-skip {
+          margin: 0px 10px 0 0;
+        }
+        .input-skip {
+          width: 35px;
+        }
+      }
+
+      .annotation-canvas-container {
+        width: 100%;
+        // height: 100%;
+      }
+      .annotation-canvas {
+        // width: 880px;
+        // height: 600px;
+        // line-height: 600px;
+        // text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #3c3838;
+        position: relative;
+        // float: left;
+        canvas {
+          // transform: translateY(50%);
+          // margin-top: -50%;
+          position: relative;
+        }
+      }
+    }
+    .annotation-label {
+      // width: calc(100% - 880px);
+    }
+    .annotation-title {
+      padding: 0 20px 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e4e7ed;
+    }
+    .content-tags-search {
+      padding: 10px 20px 20px 20px;
+    }
+    .label-list-container {
+      height: calc(100vh - 265px);
+      overflow: hidden;
+      padding-top: 15px;
+      .list-container-scroll {
+        height: 100%;
+        overflow: scroll;
+      }
+    }
+    // 手风琴
+    .label-list-item {
+      width: calc(100% -2px);
+      border: 1px solid #e4e7ed;
+      border-radius: 3px;
+      margin-bottom: 5px;
+      .list-item-top {
+        height: 36px;
+        display: flex;
+        padding: 0 5px;
+        align-items: center;
+        justify-content: space-between;
+        .label-name {
+          display: flex;
+          align-items: center;
+          margin-right: 5px;
+          font-size: 14px;
+          width: calc(100% - 80px);
+          /deep/ .el-radio__label {
+            display: none;
+          }
+          .label-tag-name {
+            width: calc(100% - 10px);
+            margin-left: 10px;
+            color: #606266;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+          }
+        }
+        .label-checked {
+          margin-right: 5px;
+        }
+        .label-expend {
+          width: 70px;
+          font-size: 13px;
+          user-select: none;
+          color: #656a72;
+          cursor: pointer;
+        }
+      }
+      .label-annotation-content {
+        padding: 15px;
+        .annotation-content-list {
+          // margin-top: 10px;
+          font-size: 14px;
+          line-height: 26px;
+          color: #272727;
+          overflow: hidden;
+          margin:0;
+          padding:0;
+          .item {
+            width: 100%;
+            padding: 0;
+            box-sizing: border-box;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+          }
+          .item:hover {
+            background-color: #eff4ff;
+          }
+          .del {
+            display: inline-block;
+            width: 16px;
+            color: #ef4646;
+            text-align: center;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+  // 文本检测
+  .text-detect-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 100px;
+    background-color:#fff;
+    padding: 10px 10px;
+    border: 1px solid #eee;
+    .text-detect-txt {
+      font-size: 14px;
+      margin-bottom: 10px;
+      position: relative;
+      .icon-close-item {
+        position: absolute;
+        right: -2px;
+        top: -4px;
+        cursor: pointer;
+        color: #000;
+      }
+    }
+    .text-detect-error {
+      font-size: 12px;
+      color: red;
+      margin-top: 8px;
+    }
+  }
+  /deep/ .text-detect-container .el-input--small {
+    width: 200px;
+  }
+  /deep/ .text-detect-container .el-form-item__label {
+    width: 0 !important;
+  }
+  /deep/ .text-detect-container .el-form-item__content {
+    margin-left: 0 !important;
+  }
+}

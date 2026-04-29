@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/graph/tf_graph_info:tf_graph_icon"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/graph/tf_graph_info/tf-graph-icon.html"
+  path: "tensorboard/plugins/graph/tf_graph_info/tf-graph-icon.html"
+  webpath: "/tf-graph-info/tf-graph-icon.html"
+}

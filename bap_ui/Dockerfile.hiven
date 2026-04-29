@@ -1,0 +1,18 @@
+FROM node:14.13.0 AS build-stage
+WORKDIR /app
+COPY ./package.json /app/
+RUN npm config set disturl https://npmmirror.com/dist --global
+RUN npm config set sass_binary_site https://npmmirror.com/mirrors/node-sass/
+RUN npm config set phantomjs_cdnurl http://npmmirror.com/mirrors/phantomjs
+RUN npm config set ELECTRON_MIRROR http://npmmirror.com/mirrors/electron/
+RUN npm config set registry https://registry.npmmirror.com/
+RUN npm install
+COPY . /app/
+ENV APP_DEBUG=false VUE_APP_API_URL="."
+RUN npm run build
+
+FROM 153.35.82.15:31500/dap-image/dap-ui-test-chengdu:test 
+COPY --from=build-stage /app/dist /usr/share/nginx/html
+# copy nginx相关的配置文件
+COPY default.conf /etc/nginx/conf.d/dap-default.conf
+CMD ["/bin/bash", "-c", "nginx -g 'daemon off;'"]

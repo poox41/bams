@@ -1,0 +1,76 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{APP_ID}}
+  namespace: {{NAMESPACE}}
+  labels:
+    app: {{APP_ID}}
+    dap_job_id: {{JOB_ID}}
+spec:
+  replicas:
+  selector:
+    matchLabels:
+      app: {{APP_ID}}
+  template:
+    metadata:
+      labels:
+        app: {{APP_ID}}
+        dap_job_id: {{JOB_ID}}
+    spec:
+      containers:
+      - name: {{APP_ID}}-psdashboard
+        image: {{TENSORBOARD_IMAGE}}
+        workingDir: {{CONTAINER_RESULT_DIR}}
+        resources:
+          limits:
+            cpu: "{{TB_LIMIT_CPU}}"
+            memory: "{{TB_LIMIT_MEMORY}}"
+          requests:
+            cpu: "{{TB_REQUEST_CPU}}"
+            memory: "{{TB_REQUEST_MEMORY}}"
+        command: ["{{TENSORBOARD_COMMANDS}}"]
+        args: [{{TENSORBOARD_ARGS}}]
+        env:
+        - name: {{GPU_NAME}}
+          value: "{{GPU_VALUE}}"
+        - name: WORKER_HOSTS
+          value: "{{WORKER_HOSTS}}"
+        - name: PS_HOSTS
+          value: "{{PS_HOSTS}}"
+        - name: JOB_NAME
+          value: "{{JOB_NAME}}"
+        - name: TASK_INDEX
+          value: "{{TASK_INDEX}}"
+        volumeMounts:
+          - name: {{APP_ID}}code
+            mountPath: {{CONTAINER_CODE_DIR}}
+          - name: {{APP_ID}}result
+            mountPath: {{CONTAINER_RESULT_DIR}}
+{{DATASET_VOLUME_MOUNTS}}
+        ports:
+        - containerPort: 6006
+          hostPort: {{TENSORBOARD_PORT}}
+      restartPolicy: Always
+      volumes:
+      - name: {{APP_ID}}code
+        hostPath:
+          path: {{HOST_CODE_DIR}}
+      - name: {{APP_ID}}result
+        hostPath:
+          path: {{HOST_RESULT_DIR}}
+{{DATASET_VOLUMES}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{APP_ID}}
+  labels:
+    app: {{APP_ID}}
+    dap_job_id: {{JOB_ID}}
+spec:
+  selector:
+    app: {{APP_ID}}
+  ports:
+  - protocol: TCP
+    port: 2222
+    targetPort: 2222

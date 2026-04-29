@@ -1,0 +1,6 @@
+label: "//tensorboard/plugins/profile/google_chart:google_chart_demo"
+src {
+  longpath: "org_tensorflow_tensorboard/tensorboard/plugins/profile/google_chart/google-chart-demo.html"
+  path: "tensorboard/plugins/profile/google_chart/google-chart-demo.html"
+  webpath: "/google-chart/google-chart-demo.html"
+}
